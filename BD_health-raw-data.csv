@@ -1,0 +1,2001 @@
+Patient_ID,Age,Gender,Medical_Condition,BMI,Blood_Pressure_Systolic,Blood_Pressure_Diastolic,Heart_Rate,Glucose,Cholesterol,Admission_Type,Length_of_Stay_Days,Outcome
+P100000,24,Female,Healthy,21.5,130,71,64,118.3,162.6,Emergency,5,Discharged
+P100001,73,Female,,24.3,97,75,72,102.3,195.9,Elective,4,Discharged
+P100002,65,Female,Hypertension,28.4,124,80,97,161.6,183.6,Emergency,8,Discharged
+P100003,49,Female,Healthy,23.9,142,69,87,80.7,229.2,Elective,5,Follow-up
+P100004,49,Male,Diabetes,25.6,121,100,67,113.7,230.2,Emergency,1,Discharged
+P100005,79,Female,Healthy,29.2,124,87,75,126.8,128.3,Emergency,12,Follow-up
+P100006,24,Male,Asthma,25.3,131,103,75,84.4,237.7,Urgent,2,Follow-up
+P100007,68,Female,Diabetes,28.1,126,79,72,91.7,174.8,Emergency,3,Follow-up
+P100008,32,Male,Diabetes,35,109,74,57,89.2,207,Emergency,14,Follow-up
+P100009,,Female,Healthy,26.1,127,102,70,157.3,162.3,Emergency,11,Discharged
+P100010,55,Male,Hypertension,32.9,146,74,95,173.3,212.1,Urgent,9,Discharged
+P100011,88,Male,Kidney Disease,29.8,109,79,73,115.7,295,Elective,2,Discharged
+P100012,70,Female,Healthy,19.7,121,90,77,103.4,202.8,Emergency,4,Discharged
+P100013,72,Male,Healthy,21.5,103,66,80,92.8,180.5,Elective,3,Discharged
+P100014,69,Female,Hypertension,22.8,145,90,105,112.1,189.2,Elective,9,Discharged
+P100015,74,Female,Healthy,22.7,126,88,78,94.4,142.2,Elective,8,
+P100016,54,Male,Kidney Disease,26.5,113,96,91,108.9,253.1,Emergency,6,Transferred
+P100017,27,Male,Diabetes,30.1,130,92,71,125.2,209.9,Urgent,11,Discharged
+P100018,78,Female,Hypertension,33.3,106,97,75,99,158.1,Urgent,11,Discharged
+P100019,50,Female,Hypertension,28.5,109,80,78,105.9,159.4,Urgent,11,Discharged
+P100020,54,Male,Hypertension,24.8,102,71,69,106.1,198.6,Urgent,2,Discharged
+P100021,44,Male,Healthy,16.6,109,106,76,101.8,233.4,Emergency,9,Discharged
+P100022,-5,Male,Heart Disease,27.4,152,63,89,97.9,154.3,Elective,3,Discharged
+P100023,84,Female,Asthma,27.1,115,64,68,136.4,240.3,Urgent,4,Discharged
+P100024,74,Male,Hypertension,27.9,136,88,78,55.3,194.5,Elective,14,Discharged
+P100025,64,Female,Diabetes,37.5,113,100,87,162.4,162.7,Urgent,6,Discharged
+P100026,46,Male,Hypertension,33.2,142,83,68,116.3,180.2,Elective,12,Discharged
+P100027,77,Female,Healthy,30.9,110,93,91,131.5,264.4,Urgent,4,Discharged
+P100028,57,Male,Asthma,22.2,129,57,79,135.2,145.2,Emergency,14,Follow-up
+P100029,49,Female,Hypertension,24.4,129,75,76,89.3,170.2,Urgent,4,Discharged
+P100030,50,Male,Healthy,26.5,170,59,54,82.7,234.2,Urgent,3,Follow-up
+P100031,34,Male,Diabetes,23.1,139,90,74,79,206.2,Emergency,5,Discharged
+P100032,24,Female,Hypertension,,117,62,82,104.1,167.9,Urgent,3,Discharged
+P100033,57,Male,Hypertension,28.8,140,66,99,134.4,234.7,Emergency,9,Follow-up
+P100034,81,Female,Kidney Disease,21.6,166,87,85,93.3,236.5,Urgent,3,Discharged
+P100035,22,Male,Healthy,33,99,94,92,131.5,210.6,Urgent,3,Discharged
+P100036,79,Female,Asthma,27.5,113,79,63,36.2,174.7,Emergency,10,Discharged
+P100037,77,male,Diabetes,18.4,124,88,76,99.7,180.6,Elective,1,Discharged
+P100038,37,Female,Diabetes,26.7,120,87,93,149.3,208.8,Elective,7,Transferred
+P100039,63,Female,Asthma,28.4,122,78,67,106.5,148.1,Urgent,10,Discharged
+P100040,29,Female,Hypertension,31.9,105,68,90,,248.5,Emergency,7,Transferred
+P100041,72,Male,Kidney Disease,25.3,153,88,87,91,262.6,Urgent,1,Follow-up
+P100042,68,Male,Healthy,31.1,102,88,81,15.1,,Emergency,3,Transferred
+P100043,43,Male,Heart Disease,27.9,124,92,74,79.6,211.5,Emergency,14,Discharged
+P100044,22,Female,Healthy,20.4,147,85,66,145.8,243.1,Urgent,11,Discharged
+P100045,87,Female,Kidney Disease,19.9,127,67,99,93.4,,Elective,5,Discharged
+P100046,50,Female,Heart Disease,32.6,110,89,86,97.1,257.2,Urgent,13,
+P100047,82,Male,Asthma,33,104,81,82,,132,Urgent,1,Follow-up
+P100048,66,Male,Kidney Disease,28.6,124,75,73,59.8,186,Urgent,1,Discharged
+P100049,74,Female,Hypertension,,114,77,78,150.1,217,Emergency,13,Discharged
+P100050,72,Male,Kidney Disease,32.3,132,73,80,131.8,179.2,Emergency,10,Transferred
+P100051,32,Female,Diabetes,30.4,103,92,83,70.5,265.7,Urgent,9,Discharged
+P100052,44,Female,Asthma,22.4,143,64,87,91.8,259.9 mg/dL,Urgent,5,Transferred
+P100053,51,,Healthy,35.7,130,69,69,111.1,167,Urgent,12,Transferred
+P100054,53,Female,Asthma,29.7,131,77,60,73.7 mg/dL,191.8,Urgent,9,Discharged
+P100055,21,Male,diabetes,25.1,154,100,79,47.9,169.5,Emergency,7,Discharged
+P100056,57,Male,Asthma,23.7,120,94,57,,190.6,Urgent,6,Discharged
+P100057,29,Female,Diabetes,28.3,115,61,74,130.3,189.4,Emergency,5,Discharged
+P100058,71,Female,Hypertension,18.6,118,97,72,130.9,234.3,Urgent,9,Follow-up
+P100059,67,Male,Hypertension,30.5,125,97,84,140,164.2,Elective,10,Discharged
+P100060,84,Male,Asthma,22.2,126,67,102,62.3,98.6,Emergency,12,Discharged
+P100061,71,Male,Heart Disease,28.9,113,51,55,113.9,137,Urgent,6,Discharged
+P100062,44,Female,,24.4,92,80,105,103.4,158.9,Urgent,4,Transferred
+P100063,87,Male,Kidney Disease,25.7,118,94,75,109.2,173.1,Elective,8,Discharged
+P100064,47,Female,Hypertension,23.2,134,100,82,105.2,205.1,Urgent,9,
+P100065,41,Male,Heart Disease,26.2,130,71,61,,157,Emergency,4,Follow-up
+P100066,83,Female,Hypertension,36.4,150,102,90,15.4,152,Emergency,2,Discharged
+P100067,44,Male,Diabetes,33.9,163,54,78,149.2,162.7,Emergency,5,Discharged
+P100068,23,Female,Healthy,,142,77,77,122.6,155.6,Emergency,1,Discharged
+P100069,51,Female,Heart Disease,26.9,153,76,55,64.5,176.9,Elective,2,Follow-up
+P100070,75,Male,Diabetes,31.2,142,95,79,127.1,175.3,Elective,14,Discharged
+P100071,31,female,N/A,32.6,159,97,88,97.7,224.2,Emergency,11,Follow-up
+P100072,51,,Healthy,22.9,161,92,75,98.6,160.4,Elective,1,Follow-up
+P100073,27,Male,Healthy,26.6,145,65,92,87.4,184.4,Emergency,5,Discharged
+P100074,67,M,Healthy,17.9,141,91,92,129.2,177.3,Elective,4,
+P100075,52,Female,Kidney Disease,32.6,124,87,70,,228.7,Urgent,14,Follow-up
+P100076,41,Female,Hypertension,,127,61,97,76.9,192.1,Elective,7,Discharged
+P100077,34,Female,Asthma,27.4,122,56,79,,237.9,Emergency,4,Discharged
+P100078,,Male,Asthma,16.4,139,93,79,106.3,154.2,Emergency,9,Discharged
+P100079,66,Female,Hypertension,30,115,79,79,107.3,,Urgent,7,Discharged
+P100080,85,Female,Hypertension,22.5,125,66,79,134.2,176.1,Emergency,3,Discharged
+P100081,49,,Diabetes,23.7,86,79,46,90.6,151.4,Urgent,5,Follow-up
+P100082,29,Male,Asthma,30.1,159,85,76,97,195.4,Emergency,2,Discharged
+P100083,77,Male,Healthy,28.3,124,80,62,121.8,263.9,Elective,10,Transferred
+P100084,63,Male,Healthy,24.6,136,62,98,62.7,165.6,Elective,14,Discharged
+P100085,68,Male,Hypertension,23.8,154,104,97,119.1,193.2,Elective,12,Transferred
+P100086,25,Male,Hypertension,27.6,133,93,88,87.8,148.1,Urgent,6,Discharged
+P100087,40,Male,Heart Disease,25,154,77,75,139.4,142.5,Emergency,7,Discharged
+P100088,73,Female,Heart Disease,21.5,106,77,66,129.5,168.1,Elective,1,Discharged
+P100089,77,Female,Kidney Disease,,171,85,70,125.3,180.9,Elective,6,Follow-up
+P100090,49,Female,Kidney Disease,28.7,148,67,101,60.6,182.6,Emergency,1,Discharged
+P100091,75,Male,Kidney Disease,26.1,132,85,70,,189.4,Elective,11,
+P100092,78,Female,Healthy,19.9,154,65,50,74.3,135.4,Urgent,13,Discharged
+P100093,45,Female,Kidney Disease,31.9,107,80,90,110.8,174.2,Emergency,3,Discharged
+P100094,82,Male,Heart Disease,13.3,123,67,96,37.9,217.1,Emergency,10,Discharged
+P100095,38,Female,Diabetes,24.8,154,68,98,62.7,146.4,Elective,9,Discharged
+P100096,35,Female,Diabetes,23.9,94,101,90,150,184.5,Emergency,6,Discharged
+P100097,67,Male,Hypertension,27.7,138,82,92,123.8,209.1,Emergency,11,Discharged
+P100098,63,Male,,29.8,138,83,79,100.7,168.3,Urgent,10,Discharged
+P100099,28,Female,Diabetes,32.6,163,57,53,82.9,211,Emergency,4,Discharged
+P100100,77,Female,Kidney Disease,23.4,100,74,78,77.3,140.2,Emergency,12,Discharged
+P100101,32,Female,Diabetes,29.9,157,87,85,118.4,231.8,Elective,10,Discharged
+P100102,75,Male,Kidney Disease,28,118,83,76,101,211.9,Elective,5,Transferred
+P100103,18,Male,Healthy,18.4,120,55,76,161.5,200.1,Elective,11,Discharged
+P100104,75,Female,Asthma,36.5,106,83,66,,240.7,Elective,9,Discharged
+P100105,74,Male,Asthma,19.8,108,85,66,113.9,185.5,Emergency,2,Follow-up
+P100106,74,Female,Hypertension,29.1,135,96,100,67.6,174.5,Urgent,3,Discharged
+P100107,65,Female,Asthma,28.9,108,73,100,,250.2,Emergency,5,Discharged
+P100108,51,Male,Diabetes,28.4,141,54,78,117.7,267.9,Elective,1,Discharged
+P100109,68,Female,Kidney Disease,24.5,116,69,81,100.1,171.6,Emergency,6,Transferred
+P100110,37,Female,Hypertension,31.1,106,68,66,96.5,193.7,Elective,7,Transferred
+P100111,74,Female,Hypertension,19.2,118,90,86,122.5,237.7,Elective,11,Discharged
+P100112,58,Male,Healthy,26.7,134,48,99,160.5,195,Elective,3,Discharged
+P100113,51,Male,Asthma,24.2,123,76,60,116.6,220.6,Elective,8,Follow-up
+P100114,54,Male,Heart Disease,23.6,129,98,84,148.6,227.7,Emergency,10,Transferred
+P100115,58,Female,Asthma,29.1,141,81,84,131.9,176.6,Emergency,7,Discharged
+P100116,20,Female,Diabetes,32.4,147,92,84,,213.9,Urgent,13,Discharged
+P100117,28,Male,Asthma,25.3,122,61,98,92.5,197.8,Elective,5,Discharged
+P100118,35,Female,Hypertension,30.9,109,62,102,105.4,151.8,Elective,6,Discharged
+P100119,26,Male,Hypertension,27.2,129,98,75,105.5,160.4,Urgent,1,Discharged
+P100120,49,Male,Diabetes,22.5,136,82,86,129.5,173.2,Urgent,6,Discharged
+P100121,66,Female,Hypertension,25.7,102,82,79,137.4,233.3,Elective,1,
+P100122,65,Male,,25.5,112,68,70,116,234.5,Urgent,14,Discharged
+P100123,51,Female,Diabtes,23.5,115,82,81,140.1,226.5,Elective,4,Transferred
+P100124,79,,Diabetes,29.1,124,67,86,94,214.7,Emergency,12,Follow-up
+P100125,58,Male,Diabetes,28.2,114,95,81,140.3,213.7,Elective,2,Transferred
+P100126,23,Female,Heart Disease,19,141,114,67,144.5,208.5,Urgent,4,Follow-up
+P100127,73,Male,Diabetes,18.7,99,87,72,133.7,213.5,Urgent,2,Follow-up
+P100128,59,Male,Asthma,29.1,100,73,73,116.3,216.1,Elective,6,Discharged
+P100129,63,Male,Kidney Disease,22.9,122,51,68,134.8,144.6,Urgent,9,Discharged
+P100130,58,Male,Heart Disease,28.5,125,61,82,83.4,168,Emergency,6,Transferred
+P100131,57,Female,Kidney Disease,30.9,102,100,83,118.3,158.9,Emergency,9,Discharged
+P100132,24,Female,Diabetes,20.6,117,69,90,121.6,240.1,Elective,12,Discharged
+P100133,58,Male,Diabetes,19.9,121,77,68,69.5,260.9,Emergency,1,Follow-up
+P100134,75,Male,Healthy,35.4,121,89,71,127.2,115.6,Urgent,6,Discharged
+P100135,39,Female,Healthy,28.8,131,99,97,72,257.5,Emergency,9,Follow-up
+P100136,61,Female,Healthy,24.9,116,79,76,98.3,201.3,Elective,8,Discharged
+P100137,20,Female,Diabetes,22.3,155,76,78,113.3,236.5,Urgent,3,Discharged
+P100138,43,Female,Healthy,24.4,137,82,76,88.6,217.2,Emergency,3,Follow-up
+P100139,49,Male,Hypertension,21,113,73,92,114.6,252.7,Emergency,6,Discharged
+P100140,88,Female,Hypertension,31.4,130,74,92,114.1,206,Elective,10,Discharged
+P100141,33,Male,Diabetes,23.1,130,86,91,85.8,146.2,Urgent,14,Discharged
+P100142,37,Male,Kidney Disease,32.5,150,83,78,130.2,194,Emergency,6,Discharged
+P100143,47,Male,Diabetes,25,117,107,68,,217.6,Emergency,8,Discharged
+P100144,89,Female,diabetes,21.8,142,86,101,185.2,189.8,Urgent,5,Discharged
+P100145,,Female,,24.9,129,95,88,,223,Elective,1,Discharged
+P100146,20,,Healthy,13.9,155,68,73,74.5,195.5,Urgent,6,Discharged
+P100147,34,Male,Healthy,26.4,151,87,95,80.5,175.4,Emergency,5,Discharged
+P100148,77,Female,Healthy,26.1,132,72,72,148.7,156.7,Emergency,3,Discharged
+P100149,22,Male,Diabetes,31.1,123,86,95,98.9,183.1,Elective,10,Discharged
+P100150,79,Female,Diabetes,17.6,137,89,96,68.4,,Emergency,4,Discharged
+P100151,38,Male,Asthma,32.8,125,82,67,139.3,123.5,Elective,4,Discharged
+P100152,84,Female,Hypertension,31.1,158,110,85,98.7,168.4,Urgent,6,Follow-up
+P100153,39,Female,Diabetes,33.3,129,98,87,132.9,122.1,Urgent,14,Follow-up
+P100154,49,Female,Diabetes,,121,95,109,,174.6,Urgent,9,Transferred
+P100155,65,Female,Hypertension,32.1,120,90,0,120.8,243.5,Elective,6,Discharged
+P100156,27,Female,Diabetes,19.6,106,102,95,188.7,152.9,Urgent,12,Discharged
+P100157,58,,Diabetes,unknown,138,64,78,56.8,224.7,Elective,1,Discharged
+P100158,54,Female,Kidney Disease,23.1,113,97,63,85.8,306.3,Elective,5,Discharged
+P100159,74,Male,Hypertension,18.7,148,69,77,103.8,253.2,Urgent,8,Follow-up
+P100160,89,Female,DIABETES,21.4,105,74,78,184.4,203.1,Urgent,7,Discharged
+P100161,65,Male,Kidney Disease,27,130,88,65,169.5,230.6,Urgent,10,Follow-up
+P100162,47,female,Diabetes,22.9,149,96,82,153.2,146,Emergency,10,Discharged
+P100163,47,Female,Healthy,28.9,89,67,89,86.6,138.2,Urgent,7,Discharged
+P100164,48,Female,Asthma,18.0 kg/m2,164,75,81,90.3,199.1,Urgent,14,Discharged
+P100165,76,Male,Healthy,16.4,120,82,71,85.5,213.1,Urgent,13,Transferred
+P100166,41,Male,Diabetes,,131,79,76,86.9,239.6,Emergency,7,Discharged
+P100167,30,Female,Diabetes,31.5,138,91,78,159.8,176.4,Elective,13,Discharged
+P100168,42,Male,Diabetes,21.8,141,122,81,,205.3,Urgent,9,Discharged
+P100169,19,Female,Asthma,27,133,86,91,108.4,,Urgent,2,Follow-up
+P100170,25,Female,Kidney Disease,32.1,146,72,81,,193,Emergency,2,
+P100171,24,Male,Asthma,29.1,137,65,61,58.8,195.2,Elective,2,
+P100172,,Female,Healthy,27.7,160,77,71,113.7,165.5,Urgent,3,Discharged
+P100173,70,Male,Kidney Disease,32.5,137,70,80,76.9,208.6,Urgent,5,Discharged
+P100174,68,Female,Asthma,23.3,163,87,91,102.6,205.4,Emergency,1,Discharged
+P100175,51,Male,Diabetes,27.2,144,86,94,93.2,181.3,Urgent,9,Discharged
+P100176,69,Female,Healthy,26.9,95,75,99,91.6,223.3,Urgent,6,Discharged
+P100177,29,,Hypertension,25.6,175,105,80,119.2,237.1,Emergency,9,Discharged
+P100178,82,Female,Diabetes,25.1,118,72,87,119.1,223.7,Emergency,8,Discharged
+P100179,54,Female,Heart Disease,27.4,155,80,61,105,158.4,Emergency,4,Follow-up
+P100180,85,Male,Kidney Disease,27.2,128,89,83,123.9,201.8,Emergency,9,Discharged
+P100181,28,Female,Hypertension,,147,92,65,84.2,163.4,Urgent,14,Discharged
+P100182,53,Female,Heart Disease,31,116,96,77,133.8,201.7,Elective,5,Discharged
+P100183,68,Female,Diabetes,,139,86,114,105.4,163.5,Urgent,5,Discharged
+P100184,53,Female,Diabetes,,123,94,82,96.5,246.5,Emergency,8,Transferred
+P100185,50,Male,Diabetes,25.5,156,73,68,86.6,227.8,Elective,12,Discharged
+P100186,29,Female,Healthy,28.8,136,92,83,104.3,241.8,Urgent,8,Follow-up
+P100187,45,Male,Healthy,16.4,145,92,72,,238,Urgent,12,Transferred
+P100188,35,Female,Diabetes,31.5,89,99,66,110,187.7,Emergency,2,Discharged
+P100189,39,Male,Hypertension,,126,61,103,75.4,181.8,Elective,2,Follow-up
+P100190,67,Female,Diabetes,33.1,135,70,91,141.4,264.2,Elective,6,Discharged
+P100191,63,Female,Diabetes,24.6,132,91,82,96.9,191.7,Elective,4,Discharged
+P100192,61,Male,Heart Disease,26.8,145,49,73,121.1,146.5,Elective,1,Discharged
+P100193,44,Male,Healthy,36.6,121,87,74,92.6,236.3,Elective,4,Follow-up
+P100194,87,Male,Asthma,25.6,129,94,97,153,203.5,Urgent,4,Discharged
+P100195,24,Female,Hypertension,,149,74,82,93.1,,Emergency,13,Transferred
+P100196,42,Female,Heart Disease,27.2,87,76,41,156.7,207.2,Emergency,11,Discharged
+P100197,26,Male,Diabetes,29.1,139,68,107,,197.2,Elective,5,Discharged
+P100198,42,Female,Diabetes,27.3,122,75,80,102.6,256,Elective,14,Follow-up
+P100199,87,Male,Kidney Disease,31.2,112,75,82,156.8,139.5,Urgent,12,Discharged
+P100200,44,Male,Healthy,23.6,134,73,91,117.4,175.8 mg/dL,Urgent,4,Discharged
+P100201,83,Male,Kidney Disease,22.1,150,72,84,184.7,164.3,Emergency,7,Transferred
+P100202,53,Male,Kidney Disease,23.8,147,78,87,103.4,114.6,Elective,13,Discharged
+P100203,68,Male,Asthma,27.5,126,78,73,,231.2,Urgent,7,Follow-up
+P100204,50,Female,Kidney Disease,25.9,144,103,63,173,176.8,Urgent,6,Follow-up
+P100205,37,Female,Hypertension,30.6,144,76,81,63.6,232.4,Urgent,13,Discharged
+P100206,73,Male,Diabetes,33.5,126,85,95,,212.8,Elective,10,Discharged
+P100207,87,Female,Diabetes,22.1,116,74,70,86.5,221.1,Emergency,7,Follow-up
+P100208,36,Female,Diabetes,23.3,117,74,69,138,,Emergency,13,Follow-up
+P100209,74,Female,Diabetes,19.8,143,61,93,60.5,169,Urgent,11,Discharged
+P100210,36,Male,Hypertension,37.2,127,62,73,131.1,,Elective,5,Discharged
+P100211,69,Male,Healthy,28.5,109,67,73,128.9,232.9,Urgent,6,Discharged
+P100212,74,Male,Healthy,,98,83,74,176.5,196.1,Emergency,1,Discharged
+P100213,50,Female,Asthma,20.3,143,94,77,145.5,171.3,Elective,2,Discharged
+P100214,71,Female,Diabetes,27,118,60,59,123.6,152.4,Urgent,14,Discharged
+P100215,37,Female,Healthy,29.5,134,74,72,,205.8,Emergency,1,Discharged
+P100216,23,FEMALE,Hypertension,25.7,150,65,81,129.2,176.9,Emergency,12,Discharged
+P100217,24,Male,Diabetes,32.4,104,78,81,97.3,195.3,Emergency,3,Transferred
+P100218,50,Male,Hypertension,38.6,127,94,92,75.4,188.9,Emergency,8,Discharged
+P100219,82,Female,Hypertension,22.3,125,76,100,93.8,181.1,Elective,11,Discharged
+P100220,27,Female,Hypertension,21.9,135,80,96,110.7,209.2,Emergency,14,Discharged
+P100221,50,Female,Healthy,22.6,150,98,89,117.6,219.1,Emergency,6,Discharged
+P100222,68,,Healthy,35,104,86,76,43.7,272.7,Elective,13,Follow-up
+P100223,32,Male,Healthy,32.2,138,72,71,105,226.8,Emergency,7,Discharged
+P100224,69,Female,Diabetes,26.3,147,-10,78,112.9,258.6,Elective,13,Discharged
+P100225,40,Male,Healthy,27.2,125,71,85,129.5,166.9,Urgent,2,Follow-up
+P100226,76,Female,Asthma,22.9,126,86,88,164.1,137.2,Urgent,4,Discharged
+P100227,59,Female,Diabetes,,136,87,85,117.9,197.5,Urgent,9,Discharged
+P100228,57,Male,Asthma,25.1,134,65,77,82.9,230.6,Urgent,10,Transferred
+P100229,30,Female,Heart Disease,25.7,138,83,87,53.8,224.6,Urgent,12,Discharged
+P100230,51,Female,Diabtes,30,138,80,93,134,244,Emergency,6,Discharged
+P100231,79,Male,Diabetes,26.1,110,88,89,84.2,,Urgent,9,Discharged
+P100232,19,Female,Heart Disease,25.8,146,91,78,139.7,245.6,Elective,9,Discharged
+P100233,72,Male,Diabetes,27.1,149,87,68,156.7,210.7,Emergency,14,Discharged
+P100234,53,Female,Diabetes,31,131,77,68,62.6,139.3,Elective,2,Discharged
+P100235,69,Female,Diabetes,35.2,101,92,70,129.7,225.5,Emergency,1,Transferred
+P100236,65,Female,Kidney Disease,,126,71,81,,204.4,Elective,9,Discharged
+P100237,49,Female,Hypertension,31,131,65,84,144.6,-,Elective,1,Discharged
+P100238,40,Female,Hypertension,26,107,43,61,44.9,236,Emergency,3,Follow-up
+P100239,63,Female,Hypertension,23.5,122,80,72,84.7,214.4,Elective,8,Transferred
+P100240,28,Male,Kidney Disease,30.3,103,71,81,71,142,Emergency,4,Transferred
+P100241,60,Female,Heart Disease,27.9,139,86,67,128.8,192.6,Emergency,4,Discharged
+P100242,24,Female,Kidney Disease,19.9,131,57,83,,136.5,Emergency,5,Discharged
+P100243,64,Female,Hypertension,25.4,98,73,74,25.7,222.7,Urgent,10,Discharged
+P100244,63,Female,Diabetes,26.6,134,87,69,102.4,251.1,Elective,6,Discharged
+P100245,24,Female,Heart Disease,24.4,127,69,79,137.6,150.8,Emergency,12,Discharged
+P100246,72,Male,N/A,34.4,137,86,83,116.7,172.5,Urgent,3,Discharged
+P100247,47,Female,Healthy,,121,74,68,116.7,164.5,Elective,2,Discharged
+P100248,74,Male,Kidney Disease,33.9,114,81,75,100.3,180.8,Emergency,3,Discharged
+P100249,20,Male,Heart Disease,,114,88,84,78.1,213.7,Elective,13,Follow-up
+P100250,30,Female,Kidney Disease,27.4,118,92,69,,181.2,Emergency,4,Discharged
+P100251,53,Female,Heart Disease,22.3,128,82,58,113.7,222.8,Elective,1,Discharged
+P100252,31,Female,Hypertension,27.1,131,71,60,131.7,238.5,Urgent,5,Discharged
+P100253,41,Male,Heart Disease,27.1,125,76,73,134.3,239.9,Emergency,10,Discharged
+P100254,65,Female,Diabetes,20.2,120,89,62,114.7,155.5,Urgent,6,Discharged
+P100255,28,Male,Healthy,24.3,122,69,74,147,250.7,Emergency,6,Discharged
+P100256,66,Male,Diabetes,25.4,173,79,98,100,253.7,Elective,2,Discharged
+P100257,25,Male,Hypertension,,114,76,61,65.8,257,Urgent,10,Discharged
+P100258,30,Female,Heart Disease,29.3,118,80,75,127.3,192,Emergency,4,Discharged
+P100259,60,Male,Diabetes,24.1,187,69,104,116,169.4,Urgent,2,Discharged
+P100260,75,Female,Diabetes,29.3,136,59,83,127.9,160.6,Emergency,11,Discharged
+P100261,30,Female,Healthy,26.1,103,87,74,71.5,156.1,Elective,14,Follow-up
+P100262,39,Female,Diabetes,12.7,143,93,76,,198.4,Emergency,9,Transferred
+P100263,84,Male,Heart Disease,,112,59,83,134.7,230.2,Emergency,14,Discharged
+P100264,89,Male,Hypertension,32.4,144,85,98,,247.6,Elective,6,Discharged
+P100265,59,Male,Hypertension,18.6,124,94,72,82.1,179.5,Elective,8,Transferred
+P100266,50,Female,Diabetes,,120,88,69,146.5,196.5,Urgent,6,Discharged
+P100267,42,Male,Healthy,34.9,157,76,61,76.7,194,Emergency,8,Discharged
+P100268,62,Female,Kidney Disease,23.2,138,70,79,184.4,173.9,Elective,13,Discharged
+P100269,60,Female,Diabetes,27,146,82,61,92.4,226,Emergency,9,Discharged
+P100270,39,Male,Kidney Disease,,136,84,72,167.1,,Urgent,1,Follow-up
+P100271,19,Female,Asthma,35.1,120,82,67,106.1,203.4,Emergency,9,
+P100272,28,Female,diabetes,26.6,139,79,91,162.6,211.6,Urgent,6,Follow-up
+P100273,87,Male,Healthy,27.2,150,68,72,88.5,221.4,Emergency,8,Follow-up
+P100274,48,female,Healthy,33.8,130,86,83,112.6,221,Elective,8,Follow-up
+P100275,52,Female,Healthy,30.3,160,87,59,,166.1,Emergency,9,Discharged
+P100276,51,Female,Heart Disease,22.6,143,83,80,133.2,232.1,Urgent,13,Transferred
+P100277,74,Female,Heart Disease,23.8,132,82,64,147.2,207.7,Emergency,13,Discharged
+P100278,22,Male,Hypertension,29.5,133,101,73,96.4,181.5,Urgent,14,Follow-up
+P100279,23,Male,Diabetes,23.9,130,74,105,114.7,206.9,Urgent,9,Discharged
+P100280,37,Female,Diabtes,16.4,105,96,89,151.9,211.1,Elective,4,Discharged
+P100281,53,Female,Diabetes,26.7,126,72,76,,239.1,Elective,3,Discharged
+P100282,66,Female,Hypertension,19.6,132,94,116,130.3,158.2,Elective,12,Discharged
+P100283,53,Male,Diabetes,35.1,121,96,67,105,248.3,Elective,13,Discharged
+P100284,49,Male,Diabetes,27.9,134,77,92,118.6,198.9,Elective,1,Discharged
+P100285,85,Male,Asthma,22.5,128,101,60,114.7,178.8,Emergency,4,Discharged
+P100286,29,Female,Asthma,23.5,142,87,75,86.8,177.6,Emergency,10,Discharged
+P100287,59,Female,Heart Disease,,140,70,62,103.7,,Urgent,3,Discharged
+P100288,57,Female,Diabetes,21.5,131,77,81,116.6,131.8,Urgent,1,Discharged
+P100289,52,Male,Heart Disease,32.1,103,95,79,108.7,223.7,Emergency,14,Discharged
+P100290,76,Female,Hypertension,38.2,160,92,74,162.3,,Urgent,2,Discharged
+P100291,37,Male,Healthy,30.6,125,68,91,144.3,136.5,Emergency,3,Discharged
+P100292,86,Male,Asthma,26.5,127,79,71,,161.9,Elective,14,Discharged
+P100293,41,Female,Heart Disease,24.8,122,83,82,,226.6,Elective,2,
+P100294,57,Female,Heart Disease,22.2,119,75,450,85.6,196.3,Urgent,12,Discharged
+P100295,55,Female,Kidney Disease,37.3,156,109,60,175.2,229.7,Urgent,8,Follow-up
+P100296,79,Female,Healthy,26.1,153,84,69,79.7,194.1,Urgent,8,Discharged
+P100297,49,,Heart Disease,37.6,136,80,79,115.6,175.9,Urgent,12,Discharged
+P100298,38,Male,Heart Disease,34,126,95,86,123.6,189.4,Elective,1,Discharged
+P100299,19,Female,Diabetes,18.3,139,77,95,102,107.5,Elective,1,Transferred
+P100300,44,Female,Kidney Disease,23.7,129,93,75,79.9,154.5,Elective,3,Discharged
+P100301,77,Male,Hypertension,23.7,125,61,74,86.9,234,Elective,7,Discharged
+P100302,18,Male,Hypertension,26.6,134,76,68,94.5,243.3,Elective,14,Discharged
+P100303,82,Female,Kidney Disease,26.7,120,94,82,89.3,251.4,Emergency,1,Discharged
+P100304,57,Male,Healthy,42,133,100,74,154.5,214.8,Emergency,6,Discharged
+P100305,28,Male,Diabetes,21.6,132,72,75,111.7,112.3,Elective,7,Follow-up
+P100306,39,Male,Diabetes,28.1,139,70,77,95.2,173.9,Emergency,3,Follow-up
+P100307,57,Male,Diabetes,30.1,117,88,85,115.4,248.3,Elective,5,Discharged
+P100308,40,Female,Asthma,27,141,74,71,133.4,259.7,Urgent,3,Discharged
+P100309,25,Male,Diabetes,,112,78,69,101,249.8,Emergency,2,
+P100310,65,Female,Kidney Disease,21.8,118,92,83,140.9,unknown,Emergency,8,Follow-up
+P100311,66,Male,Kidney Disease,27.5,118,74,42,71.3,148.4,Emergency,14,Follow-up
+P100312,26,Male,Heart Disease,29.6,109,57,71,149.5,196.5,Urgent,6,Discharged
+P100313,38,Female,Asthma,28.6,146,65,64,111.7,198.6,Urgent,9,Discharged
+P100314,35,Female,Hypertension,29.9,111,81,92,110.5,257.5,Urgent,10,Discharged
+P100315,65,Male,HYPERTENSION,34.1,115,59,73,89.8,206.7,Emergency,12,Transferred
+P100316,70,Male,,31.7,151,77,71,72.7,198.6,Elective,12,Discharged
+P100317,70,Female,Diabetes,27.4,118,64,77,58.7,,Emergency,13,Discharged
+P100318,85,Male,Diabetes,,125,101,71,87.6,213.2,Emergency,12,Discharged
+P100319,73,,Hypertension,24,110,107,73,130.8,221.8,Urgent,14,Discharged
+P100320,41,Female,Diabetes,25.9,143,68,79,81.2,170.5,Urgent,14,Follow-up
+P100321,25,Female,Heart Disease,28.3,143,84,73,62.4,157.8,Urgent,11,Discharged
+P100322,62,Female,Diabtes,24.6,141,69,73,82.9,250.1,Elective,7,Discharged
+P100323,83,Male,Healthy,22.3,138,77,66,99.7,135.6,Elective,5,Discharged
+P100324,88,Female,Asthma,21.1,129,103,64,100.9,260.2,Urgent,8,Discharged
+P100325,34,Male,Healthy,18.7,119,75,79,107.9,125.4,Elective,12,Discharged
+P100326,35,Female,Hypertension,25.8,113,78,82,,175.8,Elective,11,Transferred
+P100327,20,Male,Healthy,,151,70,61,152,234.9,Emergency,8,Discharged
+P100328,28,Female,Heart Disease,22,142,95,87,176.2,198,Urgent,2,Discharged
+P100329,57,Female,Hypertension,25,116,42,87,60,148,Urgent,4,Discharged
+P100330,57,Male,Kidney Disease,20.3,129,76,90,84.6,214.2,Elective,9,Discharged
+P100331,44,Female,Hypertension,28.9,123,80,82,134.4,200.5,Emergency,6,Follow-up
+P100332,40,Female,Diabetes,30.7,108,73,86,97.5,189.8,Urgent,7,
+P100333,77,Male,Hypertension,24.3,131,91,104,-20,,Urgent,5,Transferred
+P100334,51,Male,Hypertension,,121,95,74,118.6,196.7,Elective,2,Discharged
+P100335,76,Male,Hypertension,29.7,111,64,65,162.5,175.9,Emergency,7,Follow-up
+P100336,87,Female,Heart Disease,23.4,101,106,60,145.4,290.5,Urgent,7,Discharged
+P100337,40,Male,Kidney Disease,23.1,100,64,99,146,188.9,Elective,11,Discharged
+P100338,32,Male,Hypertension,33,121,96,99,,183.8,Urgent,2,Discharged
+P100339,86,Female,Heart Disease,,126,83,67,108.9,177.4,Elective,7,Transferred
+P100340,63,Female,Hypertension,30,112,75,69,102.2,265.5,Elective,12,Discharged
+P100341,38,,Healthy,31.6,140,76,74,63.8,135.7,Emergency,4,
+P100342,62,Female,Diabetes,17.1,127,81,93,,211.7,Elective,5,Discharged
+P100343,55,,Diabetes,33.8,138,84,63,,188.9,Elective,2,Discharged
+P100344,83,Male,Heart Disease,29,125,70,54,101,143.9,Emergency,9,Discharged
+P100345,36,Male,Asthma,32.1,114,78,104,153.7,166.9,Urgent,12,Discharged
+P100346,,Female,Healthy,28.9,130,72,82,91.8,210,Elective,7,Discharged
+P100347,85,Female,,27.2,105,66,83,53.2,165.2,Emergency,6,Discharged
+P100348,31,FEMALE,Healthy,25.6,138,71,76,144.2,207.9,Urgent,11,Discharged
+P100349,29,Female,Hypertension,28.8,111,67,84,71.1,263.7 mg/dL,Urgent,7,Discharged
+P100350,,F,Diabetes,25.4,145,76,60,105.7,204.5,Elective,6,Follow-up
+P100351,21,Male,Diabetes,31.3,122,86,68,118.6,142.8,Emergency,11,Discharged
+P100352,39,Female,Diabetes,19.1,147,82,79,124.3,,Emergency,4,Discharged
+P100353,49,Female,Hypertension,24.3,108,105,51,139.1,187.2,Elective,12,Discharged
+P100354,87,Male,Heart Disease,37.2,116,54,74,130.6,184.6,Elective,4,Discharged
+P100355,89,,Hypertension,23.9,135,87,74,129.6,203.8,Elective,8,Discharged
+P100356,28,Female,Heart Disease,25.8,149,81,74,86.7,209.9,Urgent,4,Discharged
+P100357,82,Female,,22.6,158,91,71,121.4,263.8,Elective,9,Follow-up
+P100358,24,Male,Asthma,28.7,129,90,66,63.8,197.9,Urgent,7,Discharged
+P100359,71,Female,Asthma,23.3,161,79,56,162,154.2,Elective,4,Discharged
+P100360,78,Male,Hypertension,26.1,123,83,80,67.1,241.8,Urgent,11,Discharged
+P100361,82,Female,Hypertension,31.2,148,72,74,100.9,,Urgent,14,Discharged
+P100362,34,Male,Asthma,23.5,111,88,61,69.8,206.8,Emergency,1,Discharged
+P100363,82,Female,Asthma,30.9,136,58,79,88.6,188.6,Elective,8,Discharged
+P100364,26,Female,Hypertension,31.1,86,90,74,112.4,221.7,Urgent,11,Discharged
+P100365,55,Female,Hypertension,32.3,108,81,72,95.1,,Elective,11,Follow-up
+P100366,51,Female,Healthy,,136,75,52,148.6,119.9,Elective,4,Discharged
+P100367,40,Female,Asthma,43.2,104,78,86,119.3,,Elective,2,Discharged
+P100368,19,Female,Diabetes,32.3,136,79,63,97.2,231.9,Elective,8,Discharged
+P100369,73,Female,Heart Disease,28.6,144,97,79,107.7,252.8,Elective,9,Discharged
+P100370,42,Female,Kidney Disease,22.6,119,120,68,151,170.2,Urgent,5,
+P100371,65,Male,Diabetes,26.5,111,96,73,141.1,206.6,Emergency,6,Discharged
+P100372,47,Female,Healthy,34.1,119,74,92,,207.4,Urgent,8,Discharged
+P100373,44,Male,Diabetes,35.5,111,89,84,90.2,201.2,Emergency,7,Discharged
+P100374,81,Male,Heart Disease,34.4,126,89,92,127.2,202.4,Emergency,7,Discharged
+P100375,24,Female,Heart Disease,30.9,130,70,82,123.3,,Elective,10,Discharged
+P100376,71,Male,Diabetes,20.7,122,66,83,78.4,206,Elective,14,Follow-up
+P100377,71,Male,Kidney Disease,29.4,158,80,57,136,226.1,Urgent,12,Discharged
+P100378,45,Male,Heart Disease,20.8,115,91,74,83.5,,Emergency,1,Discharged
+P100379,36,Female,Kidney Disease,19.6,153,62,75,153.7,169.3,Emergency,5,Discharged
+P100380,18,Female,Hypertension,28.2,109,72,93,128.9,191.5,Emergency,1,Discharged
+P100381,85,Female,Healthy,29.6,129,88,72,75.8,181.9,Elective,13,Discharged
+P100382,86,Female,Kidney Disease,,149,82,81,95.1,176.5,Elective,10,Discharged
+P100383,35,Male,Heart Disease,29.5,148,98,81,94.5,136.6,Emergency,4,Discharged
+P100384,20,Male,Hypertension,29.7,120,64,92,117.1,198.9,Urgent,12,
+P100385,26,Female,Asthma,22.1,138,109,76,105.5,216.2,Elective,8,Follow-up
+P100386,22,Male,Heart Disease,26.5,136,63,88,75.3,192.1,Urgent,1,Discharged
+P100387,77,,Kidney Disease,19.5,118,57,58,67.4,197.7,Urgent,3,Discharged
+P100388,82,Male,HYPERTENSION,17,139,80,59,129.6,213.9,Elective,12,Discharged
+P100389,29,Female,Hypertension,30.7,162,67,51,121.2,251.6,Urgent,5,Discharged
+P100390,71,Male,Diabetes,23.2,136,81,87,115.4,,Urgent,8,Discharged
+P100391,30,female,Healthy,31.4,138,80,86,120.7,153.5,Urgent,13,Discharged
+P100392,44,Female,Kidney Disease,32.5,140,79,89,92.2,194.6,Emergency,5,Discharged
+P100393,61,Female,Diabetes,23.9 kg/m2,102,71,70,117.9,269.6,Urgent,1,Discharged
+P100394,69,Male,Healthy,30,136,86,71,193.2,,Emergency,2,Discharged
+P100395,80,Female,Kidney Disease,23.7,110,77,77,149.6,222.7,Emergency,13,Follow-up
+P100396,21,Female,Diabetes,17.8,117,94,95,102.8,242,Elective,9,Discharged
+P100397,32,Male,Diabetes,27.6,167,79,98,95.3,108.1,Elective,5,Discharged
+P100398,38,Male,Healthy,24.6,123,69,88,20.5,213.6,Elective,2,
+P100399,40,Female,Asthma,,115,61,82,146.2,220.9,Emergency,10,Discharged
+P100400,89,,Diabetes,36.9,149,79,94,137.2,187.8,Emergency,1,Discharged
+P100401,73,Female,Healthy,19.4,111,66,75,94.6,173.4,Urgent,2,Discharged
+P100402,41,Male,Heart Disease,28.9,120,65,73,66.2,175.6,Emergency,9,Discharged
+P100403,87,,Kidney Disease,22,150,87,76,75,185.5,Urgent,9,Discharged
+P100404,53,Female,Kidney Disease,31.5,129,60,66,126.2,186.5,Emergency,8,
+P100405,54,Female,Healthy,28.5,100,98,76,,179.4,Emergency,13,Discharged
+P100406,49,Male,Heart Disease,28.9,138,83,65,134.1,184.9,Emergency,4,Discharged
+P100407,28,Female,Hypertension,22.3,121,80,90,114.8,243.3,Emergency,8,Discharged
+P100408,85,Male,Heart Disease,23.2,156,69,85,142.9,151.9,Urgent,5,Discharged
+P100409,19,Male,Diabetes,31.6,117,90,95,123.8,131.5,Elective,6,Discharged
+P100410,,Male,Asthma,35.9,147,81,58,138.5,243.9,Urgent,3,Discharged
+P100411,34,Male,Diabetes,29.4,160,73,101,45.1,190.7,Urgent,12,Transferred
+P100412,38,Male,Heart Disease,22.5,113,83,59,72.5,183.2,Emergency,10,Discharged
+P100413,27,Male,Diabetes,28.7,125,61,64,100.3,193.8,Emergency,10,Transferred
+P100414,19,Female,hypertension,39.1,135,61,71,146.5,206,Urgent,2,Discharged
+P100415,66,Male,Hypertension,27.5,113,68,94,172.2,178.1,Elective,2,Discharged
+P100416,87,Female,Asthma,34.3,133,85,81,106.7,217.2,Elective,11,Discharged
+P100417,26,Female,,23.3,124,81,75,92.4,161.4,Elective,10,Discharged
+P100418,39,Male,Diabetes,26.8,124,94,68,49.4,186.5,Urgent,1,Discharged
+P100419,54,Male,Healthy,,129,70,61,139.6,113.8,Elective,10,Discharged
+P100420,84,Male,Healthy,29,129,88,92,,242.5,Emergency,14,Transferred
+P100421,67,Female,Hypertension,23.2,131,80,88,206.7,191.3,Elective,11,Follow-up
+P100422,73,Female,Asthma,23,117,70,94,88.3,223.5,Emergency,4,Follow-up
+P100423,59,Female,Hypertension,31.9,118,86,83,179.4,216.1,Emergency,5,Discharged
+P100424,48,Female,,33,126,80,46,135.9,218.9,Emergency,11,Discharged
+P100425,32,Female,Heart Disease,,127,73,63,79.1,197.7,Urgent,6,Transferred
+P100426,,Female,Diabetes,36,120,82,84,119.4,,Urgent,11,Discharged
+P100427,75,Female,Kidney Disease,27.7,134,79,74,136.7,161.5,Emergency,14,Discharged
+P100428,19,Male,Kidney Disease,25.4,95,79,71,104.8,153.5,Urgent,6,Discharged
+P100429,69,,Healthy,33.8,115,76,65,138.8,194.2,Urgent,9,Discharged
+P100430,24,Male,Heart Disease,30.6,123,65,89,138.1,172.2,Elective,7,Discharged
+P100431,71,Male,Heart Disease,22.1,113,82,83,131.1,252.2,Emergency,8,Discharged
+P100432,77,Female,Kidney Disease,21.8,157,71,84,111.5,212.3,Elective,2,Discharged
+P100433,27,Female,Hypertension,29.5,128,69,70,74.4,170.8,Elective,14,Discharged
+P100434,,Female,Diabetes,26.1,131,78,80,109.5,,Elective,8,Discharged
+P100435,26,Male,Heart Disease,26.9,119,90,62,117.6,203.1,Elective,4,Discharged
+P100436,58,Female,Hypertension,32.4,128,83,76,52,-,Emergency,9,Discharged
+P100437,84,Female,Hypertension,30.8,106,75,48,117.4,208.3,Elective,6,Follow-up
+P100438,23,Male,Diabetes,33.6,125,74,59,108.9,200.6,Urgent,12,Discharged
+P100439,46,Male,Asthma,17.3,111,89,74,70.5,145.2,Emergency,11,Discharged
+P100440,88,Female,Hypertension,28.3,123,52,107,101.3,116.3,Elective,6,Discharged
+P100441,39,Female,Diabetes,30.5,82,91,56,102,183.8,Elective,10,Follow-up
+P100442,27,Female,Diabetes,19.4,108,59,63,173.8,219.3,Elective,1,Discharged
+P100443,53,M,Hypertension,23.7,154,64,81,119,184.2,Emergency,14,Discharged
+P100444,54,Female,Kidney Disease,22.8,143,75,99,145.2,245,Emergency,8,Discharged
+P100445,65,Male,Hypertension,27.1,152,107,80,108.2,196.2,Elective,10,Transferred
+P100446,40,Male,Asthma,35.1,153,101,86,52,249.6,Urgent,10,Discharged
+P100447,86,Female,Healthy,37.1,140,89,74,133.5,241.8,Urgent,5,Discharged
+P100448,55,Male,Hypertension,22.9,120,85,72,90.9,237.9,Urgent,10,Discharged
+P100449,38,Female,Healthy,29.6,109,59,79,101.3,152.3,Elective,6,Discharged
+P100450,87,Male,Healthy,29.8,149,83,70,78.3,198.7,Emergency,10,Discharged
+P100451,84,Male,Heart Disease,28.9 kg/m2,129,74,87,114.3,244.5,Elective,2,Discharged
+P100452,53,Male,Diabetes,29,173,71,59,146.1,208.3,Urgent,3,Discharged
+P100453,19,Male,Diabetes,28.5,121,83,89,141.8,,Elective,13,Discharged
+P100454,60,Female,Kidney Disease,35.4,164,75,78,162.8,145.3,Elective,11,Discharged
+P100455,57,Female,Healthy,32.5,125,91,75,167.3,270.9,Elective,2,Discharged
+P100456,28,Female,Kidney Disease,21.7,152,58,58,46.5,167.9,Urgent,3,Discharged
+P100457,63,Female,Kidney Disease,31,159,82,66,73.8,122.2,Urgent,8,Follow-up
+P100458,78,Male,Diabetes,31.5,110,70,92,54.1,184.7,Urgent,1,Discharged
+P100459,25,Female,Healthy,28.6,119,76,75,132.2,105,Elective,6,Discharged
+P100460,70,Male,Heart Disease,32.7,109,85,81,89.8,156.8,Urgent,5,Discharged
+P100461,28,Female,Healthy,27.9,106,68,67,96.3,295.2,Urgent,2,Discharged
+P100462,71,Female,Diabetes,28,140,83,78,,183.6,Urgent,5,Discharged
+P100463,48,Female,Hypertension,27.6,124,78,62,124.2,143.7,Urgent,5,Discharged
+P100464,18,Male,Healthy,16.9,129,73,79,64.5,199,Emergency,1,Discharged
+P100465,87,Male,Healthy,26.6,138,75,82,71.7,163.9,Elective,9,Discharged
+P100466,29,Female,Asthma,23.7,95,79,82,112,230.9,Emergency,4,Discharged
+P100467,60,Female,Hypertension,21.1,151,72,67,,164.2,Elective,1,Transferred
+P100468,31,Male,Hypertension,34.2,122,81,74,111.2,208.3,Urgent,1,Discharged
+P100469,85,Female,Kidney Disease,29.5,138,78,84,86.7,154.4,Urgent,14,Follow-up
+P100470,71,Male,Heart Disease,26.9,139,74,75,43.3,296.8,Emergency,2,Discharged
+P100471,75,Female,Heart Disease,24.2,153,100,75,142.5,217.1,Urgent,13,Discharged
+P100472,49,Female,Heart Disease,28.5,126,86,101,88.5,192.5,Emergency,3,Discharged
+P100473,51,Female,Hypertension,32,90,76,67,75.3,186.9,Emergency,2,Discharged
+P100474,,Female,Heart Disease,22.9,129,83,91,57.1,177,Elective,8,Discharged
+P100475,74,Female,Heart Disease,27,132,69,64,65.9,169.1,Emergency,13,Discharged
+P100476,78,Female,hypertension,31.3,109,76,86,81.2,168,Urgent,2,Discharged
+P100477,19,Male,Kidney Disease,17.3,131,77,86,104.4,261.8,Emergency,5,Discharged
+P100478,65,Female,Kidney Disease,,122,66,72,73.3,,Emergency,11,Discharged
+P100479,25,Female,Heart Disease,24.9,104,86,63,117.9,117.1,Urgent,1,Discharged
+P100480,38,Female,Heart Disease,26.3 kg/m2,140,75,54,104.1,153.7,Emergency,3,Discharged
+P100481,77,Female,Healthy,24.5,118,77,71,183.1,233.3,Urgent,5,Discharged
+P100482,36,Male,Healthy,27.7,121,74,84,57.5,188.4,Urgent,12,Discharged
+P100483,75,Female,Heart Disease,36.6,120,117,65,117.2,192.9,Emergency,12,Discharged
+P100484,51,Male,Healthy,25.4,150,73,79,117.6,242.5,Elective,10,Transferred
+P100485,34,Female,Healthy,28.5,127,56,60,,,Elective,10,Discharged
+P100486,42,Male,Asthma,37,129,62,75,115,222,Emergency,1,Discharged
+P100487,,Female,Healthy,24.2,120,90,64,136.6,172.6,Urgent,4,Discharged
+P100488,73,Male,Hypertension,36.1,136,97,77,115.1,219.9,Urgent,13,Discharged
+P100489,61,Female,Heart Disease,27,152,73,72,156.3,183.1,Urgent,11,Discharged
+P100490,85,male,Asthma,,140,96,64,,188.8,Emergency,4,Discharged
+P100491,80,Male,Diabetes,30.8,140,90,70,85,229.2,Emergency,10,Follow-up
+P100492,72,Male,Healthy,28.5,139,79,67,159.2,226.4,Urgent,11,Discharged
+P100493,61,Male,Asthma,26.7,103,78,62,141.2,191.7,Emergency,11,Discharged
+P100494,38,Female,Diabetes,23.9,112,83,91,129.3,180.1,Elective,14,Discharged
+P100495,47,Male,Healthy,27.4,124,92,74,151.5,,Elective,8,Discharged
+P100496,26,Male,Healthy,31.5,115,86,52,50.7,220.4,Emergency,1,Follow-up
+P100497,44,Male,Healthy,26.9,109,73,71,137.5,183.1,Elective,12,Discharged
+P100498,84,Female,Hypertension,25.4,94,79,89,146.1,173.2,Emergency,1,Transferred
+P100499,48,F,Healthy,,104,105,69,90.9,236.9,Emergency,9,Discharged
+P100500,26,Male,Hypertension,unknown,123,84,96,196.1,202.4,Elective,12,Discharged
+P100501,64,Male,Asthma,33.1,127,91,68,118.3,191.8,Emergency,2,Discharged
+P100502,87,,Diabetes,23.7,114,87,84,41.8,202.4,Emergency,12,Discharged
+P100503,80,Female,Asthma,23.7,129,84,90,124.2,210.8,Urgent,12,Discharged
+P100504,37,Male,Healthy,28.9,120,82,83,89,195.8,Elective,10,Discharged
+P100505,50,Female,Heart Disease,34.6,148,92,62,149.3,243.7,Elective,5,Discharged
+P100506,56,Male,Heart Disease,32.7,125,90,67,129.5,245.9,Emergency,3,Discharged
+P100507,35,Female,Healthy,20.7,141,84,92,,218.2,Emergency,10,Discharged
+P100508,37,Female,Asthma,25.7,132,73,68,160.1,250.2,Elective,3,Discharged
+P100509,35,Male,Hypertension,22.3,103,86,90,,198.3,Elective,10,Discharged
+P100510,89,Female,Kidney Disease,25.7,126,80,73,85.5,224.2,Elective,3,Discharged
+P100511,71,Female,Healthy,35,106,77,80,107.1,236.2,Emergency,5,
+P100512,78,Male,Kidney Disease,19.9,126,113,61,128.5,236.7,Urgent,8,Discharged
+P100513,76,Male,Kidney Disease,18.9,115,63,71,,232.8,Elective,3,Discharged
+P100514,87,Male,Kidney Disease,22.9,135,93,67,101.3,222,Urgent,12,Discharged
+P100515,25,Female,Healthy,28.4,104,71,81,113.2,272.4,Elective,10,Follow-up
+P100516,81,Female,Asthma,30.1,128,83,79,77.9,177.5,Elective,1,Discharged
+P100517,22,Male,Diabetes,29.2,138,112,84,,192.1,Emergency,12,Discharged
+P100518,52,Female,Heart Disease,32.9,144,69,72,119.7,,Urgent,11,Discharged
+P100519,60,Female,Healthy,18.2,114,72,67,48.4,184,Emergency,12,Discharged
+P100520,,Female,Heart Disease,32.9,128,81,80,80.2,122.4,Urgent,9,Discharged
+P100521,28,Female,Healthy,25.4,131,71,66,,250.2,Urgent,9,Discharged
+P100522,31,Male,Diabetes,30.7,156,92,91,59.2,159,Elective,6,Discharged
+P100523,77,Male,Hypertension,20.4,101,75,77,125.6,204.5,Urgent,4,Follow-up
+P100524,40,Male,Heart Disease,27,112,89,74,104.9,144,Urgent,4,Follow-up
+P100525,40,Female,Heart Disease,,178,65,84,103.7,221.6,Emergency,5,Discharged
+P100526,84,Female,Diabetes,32.8,123,59,77,69.9,168.2,Emergency,5,Discharged
+P100527,28,Female,Diabetes,19.1,94,78,58,91,154.8,Elective,11,Transferred
+P100528,83,Female,Healthy,27.2,118,62,65,124,205.4,Urgent,8,Discharged
+P100529,84,Female,Heart Disease,21.6,78,99,91,110.3,171.4,Emergency,6,Discharged
+P100530,61,Female,Diabetes,29.5,132,63,79,138.3,176.2,Urgent,11,Follow-up
+P100531,29,Female,Diabetes,30.9,143,69,58,142.9,204.5,Urgent,11,Discharged
+P100532,29,male,Heart Disease,33.4,112,86,82,103.9,228.4,Emergency,14,Discharged
+P100533,38,Male,Diabetes,24.3,120,74,71,52.7,166.9,Urgent,5,Follow-up
+P100534,59,Female,Healthy,31.6,145,63,68,87.8,,Elective,4,Discharged
+P100535,29,Female,Healthy,33.8,96,105,64,108.9,198.9,Elective,1,Follow-up
+P100536,50,Male,Hypertension,18.8,104,69,90,87.2,,Emergency,3,Discharged
+P100537,26,Male,Asthma,30.1,124,79,54,78.3,253.6,Elective,9,Discharged
+P100538,56,Male,Diabetes,31.8,114,78,68,114.2,157.3,Elective,12,Transferred
+P100539,19,Female,Hypertension,25.7,123,90,79,189.8,185.9,Elective,9,Discharged
+P100540,69,Male,Kidney Disease,20.9,105,87,97,96.4,242.7,Urgent,14,Follow-up
+P100541,21,Female,Heart Disease,31.7,132,71,85,111.9,273,Emergency,9,Discharged
+P100542,32,Female,Kidney Disease,21,125,77,68,70,160.3,Emergency,13,Discharged
+P100543,30,Female,Hypertension,26.1,138,78,96,151.8,169.9,Elective,4,Discharged
+P100544,77,,Hypertension,26.8,132,90,62,140,212.5,Urgent,5,Discharged
+P100545,21,Female,Heart Disease,30.6,132,67,81,137.8,176,Emergency,12,Follow-up
+P100546,48,Female,Heart Disease,23.9,102,105,84,155.5,169.1,Urgent,10,Follow-up
+P100547,60,Male,Kidney Disease,23.6,137,72,67,,207.3,Urgent,7,Discharged
+P100548,55,Female,Diabetes,27.5,122,81,86,102.3,256.9,Urgent,14,Follow-up
+P100549,67,Female,Healthy,32,125,67,72,,148.2,Elective,11,Discharged
+P100550,75,Female,Healthy,38.4,147,65,86,132.2,254.9,Emergency,5,Transferred
+P100551,46,Female,Heart Disease,19.5,115,71,56,41,176.2,Emergency,9,Discharged
+P100552,77,Female,-,28.6,152,69,82,126.6,211.1,Elective,6,Discharged
+P100553,40,Female,DIABETES,21.6,154,76,73,93.4,258.5,Elective,6,Discharged
+P100554,88,Female,Hypertension,32.1,142,69,92,140.7,210.4,Urgent,12,Discharged
+P100555,54,Male,Healthy,22.3,110,89,77,125.1,186.7,Urgent,10,Transferred
+P100556,70,Male,Heart Disease,23.6,89,72,93,56.3,,Urgent,1,Discharged
+P100557,81,Female,Kidney Disease,24.1,147,70,84,120.6,191.4,Elective,9,Transferred
+P100558,75,Male,Asthma,26.6,130,76,76,118.7,217.8,Emergency,10,Discharged
+P100559,79,,Heart Disease,28.6,115,93,87,123.6,190.2,Elective,8,Discharged
+P100560,56,Male,Healthy,29.4,149,84,88,130.4,230.7,Urgent,5,Discharged
+P100561,21,Male,Heart Disease,27,112,80,84,159.9,145,Urgent,10,Discharged
+P100562,53,Male,Kidney Disease,20.4,120,64,50,125.2,159.5,Urgent,14,Follow-up
+P100563,31,Male,Diabetes,30.6,137,67,66,112.7,144.5,Emergency,2,Discharged
+P100564,82,Male,Kidney Disease,26.7,108,66,95,148.7,195.9,Elective,9,Discharged
+P100565,35,Female,Healthy,32.8,126,97,63,183.8,139.9,Elective,13,Discharged
+P100566,34,Female,Healthy,23.5,148,87,89,141.3,171.7,Emergency,6,Follow-up
+P100567,35,Female,Heart Disease,19,132,71,86,118.6,155.9,Elective,5,Follow-up
+P100568,64,Female,Healthy,26.8,150,74,69,125.8,254.2,Emergency,4,Transferred
+P100569,59,Female,Hypertension,,148,71,54,120.2,160.4,Emergency,4,Discharged
+P100570,86,Female,DIABETES,27.8,128,70,71,112.6,149.1,Emergency,6,Follow-up
+P100571,47,Male,Diabetes,26,86,87,103,181.3,207.4,Urgent,11,Discharged
+P100572,38,Male,Hypertension,22.6,0,78,68,88,262.1,Urgent,3,Follow-up
+P100573,21,Male,Heart Disease,35.8,142,106,68,149,193.6,Elective,4,Discharged
+P100574,18,Female,Hypertension,21.9,100,96,66,108,196.5,Emergency,14,Discharged
+P100575,,Female,Hypertension,23.4,122,97,93,64.6,247,Elective,14,Discharged
+P100576,84,Male,Healthy,29.9,134,89,75,106,231.4,Elective,4,Transferred
+P100577,55,Male,Diabtes,17.7,154,76,70,94.5,214.2,Emergency,6,Discharged
+P100578,82,Male,Healthy,33.4,118,88,95,,175.9,Elective,6,Discharged
+P100579,25,Male,Diabetes,30.1,116,77,85,114.9,215.3,Urgent,5,Discharged
+P100580,24,Male,Healthy,31.5,127,101,67,79.3,,Urgent,3,Follow-up
+P100581,78,Female,Healthy,29.8,134,86,63,159.1,174.3,Urgent,1,Discharged
+P100582,25,Female,Hypertension,26.2,125,84,92,146.9,252.4,Urgent,9,Discharged
+P100583,21,Female,Healthy,21.7,147,83,78,162.8,247.5,Emergency,1,Discharged
+P100584,47,Male,Kidney Disease,26.3,114,102,59,119.6,214.6,Elective,9,
+P100585,84,Male,Healthy,22.1,130,64,57,110.9,124.7,Elective,2,Discharged
+P100586,67,Female,Hypertension,29.4,136,103,65,134.5,152.1,Emergency,3,Discharged
+P100587,25,Male,Heart Disease,31,121,79,63,93.5,172.2,Emergency,1,Discharged
+P100588,78,Female,Healthy,34.4,143,64,53,116.2,191.5,Elective,6,Discharged
+P100589,78,Female,Hypertension,28.9,131,72,65,,150.5,Urgent,5,Discharged
+P100590,75,Female,Healthy,31.6,142,61,67,65.2 mg/dL,188.6,Emergency,5,Discharged
+P100591,82,Female,Hypertension,25.5,131,89,72,116.1,265.2,Elective,5,Discharged
+P100592,35,Male,Healthy,24.6,135,69,98,97.9,213.2,Emergency,14,Discharged
+P100593,88,Female,Diabetes,29.4,117,83,75,104.2,206.3,Emergency,7,Discharged
+P100594,41,Male,Diabetes,25.1,117,95,76,123.6,159.3,Elective,12,Discharged
+P100595,,Male,Kidney Disease,28.3,150,73,84,152.7,135.7,Elective,4,Discharged
+P100596,59,Female,Healthy,21.7,139,78,75,84.8,151.3,Urgent,7,Transferred
+P100597,74,Female,Kidney Disease,22.6,110,65,83,101.2,134.2,Urgent,1,Discharged
+P100598,63,Male,Kidney Disease,30.2,131,76,81,87.5,200.9,Emergency,4,Discharged
+P100599,64,Female,Heart Disease,31.4,85,112,79,85.4,212.6,Elective,1,Transferred
+P100600,62,Male,Hypertension,22.1,118,90,111,93,161.3,Urgent,1,Discharged
+P100601,74,Female,Diabetes,N/A,145,78,89,105.7,203.6,Emergency,3,Discharged
+P100602,71,Male,Heart Disease,24.3,126,74,65,130.7,253.8,Urgent,3,Discharged
+P100603,27,Male,Hypertension,27.1,130,80,82,,272.4,Urgent,5,Discharged
+P100604,77,Female,Kidney Disease,34.1,74,83,68,78.2,227.3,Emergency,11,Discharged
+P100605,56,Female,Diabetes,31,121,76,83,153.4,191.4,Emergency,3,Discharged
+P100606,41,Male,HYPERTENSION,31,134,87,61,142.2,226,Urgent,9,Follow-up
+P100607,55,Female,Hypertension,36.5,136,70,65,83.2,249.4,Elective,6,Discharged
+P100608,87,Female,Diabetes,23.5,145,69,82,151.2,121.7,Urgent,6,Discharged
+P100609,79,Female,Hypertension,22.1,124,85,90,122.5,254.3,Elective,13,Follow-up
+P100610,78,Female,Asthma,23.4,125,67,84,107,177.3,Elective,7,Discharged
+P100611,51,Male,Hypertension,25.7,104,90,88,123.5,177.7,Emergency,4,Discharged
+P100612,74,Male,Asthma,15.2,124,81,82,111.2,184.5,Emergency,4,Follow-up
+P100613,45,Female,Kidney Disease,26,105,59,80,129.4,210.2,Emergency,3,Discharged
+P100614,67,Male,Asthma,24.3,95,82,72,118,155.8,Emergency,12,Discharged
+P100615,64,Female,Healthy,30.9,108,61,88,101.2,187.2,Emergency,10,Discharged
+P100616,35,Female,Hypertension,28.8,155,89,90,47.2,,Urgent,4,Discharged
+P100617,37,Male,Diabetes,24,123,78,77,128.9,206.3,Emergency,7,Transferred
+P100618,22,Male,Hypertension,,132,103,77,100,212.5,Elective,8,Discharged
+P100619,28,Female,Kidney Disease,30.6,119,94,97,136.9,185.7,Elective,1,Transferred
+P100620,49,Female,Asthma,23.2,96,68,78,127.4,224.4,Emergency,13,Discharged
+P100621,52,Female,Hypertension,24.5,145,57,79,100.9,238.1,Urgent,12,Follow-up
+P100622,29,Male,Heart Disease,15.9,89,72,84,144.7,235.9,Elective,8,Discharged
+P100623,48,Female,Healthy,21.5,118,66,77,118.6,214.2,Emergency,11,Follow-up
+P100624,61,Female,Asthma,23.3,127,103,68,117.2,233.7,Emergency,2,Discharged
+P100625,34,Male,Heart Disease,27.4,132,81,83,107.6,231.1,Urgent,14,Follow-up
+P100626,42,Female,Kidney Disease,22.3,115,92,78,165.9,299.7,Elective,9,Transferred
+P100627,44,Female,Asthma,24.4,95,78,100,89.2,244.3,Elective,14,Discharged
+P100628,54,Female,,20.9,114,79,87,101.7,194.6,Elective,13,Discharged
+P100629,44,Female,Diabetes,27.9,115,81,71,72.4,163.4,Emergency,9,Discharged
+P100630,71,Female,Heart disease,29.1,114,94,87,,,Emergency,5,Discharged
+P100631,41,Male,,29,145,85,82,93.4,185.4,Elective,10,Discharged
+P100632,49,Male,Asthma,27.1,106,68,94,97,217.4,Elective,8,Discharged
+P100633,45,Male,Hypertension,19.3,133,100,72,95.5,171.4,Emergency,6,Follow-up
+P100634,31,Male,N/A,23.9,131,77,80,114,243.3,Elective,10,Follow-up
+P100635,67,Female,Diabetes,25,145,76,77,72,145.2,Elective,13,Discharged
+P100636,34,Female,Healthy,25,126,47,79,40.2,136,Emergency,3,Discharged
+P100637,39,Male,Hypertension,27.4,142,89,67,126.6,192.9,Elective,8,Discharged
+P100638,75,Female,Healthy,34.1,125,82,85,,166,Emergency,11,Discharged
+P100639,86,,Heart Disease,31.1,136,82,83,139.3,150.2,Elective,5,Follow-up
+P100640,66,Male,Hypertension,22.1,101,76,93,161.9,173.8,Emergency,5,Discharged
+P100641,83,Female,Diabetes,30.4,81,74,78,106.7,169.1,Urgent,1,Discharged
+P100642,79,Female,Healthy,30.2,135,77,73,153.6,198.4,Elective,5,Discharged
+P100643,,Female,Diabetes,23,136,87,87,111.2,174.4,Emergency,9,Discharged
+P100644,73,Female,Diabetes,31.2,137,89,68,,177.5,Urgent,14,Follow-up
+P100645,41,Female,Healthy,26.2,119,78,91,97.4,197.8,Urgent,8,Discharged
+P100646,51,Female,Hypertension,20,155,92,91,36.3,236.5,Emergency,5,Discharged
+P100647,56,Male,Hypertension,29.3,120,80,93,109.4,253.9,Emergency,12,Discharged
+P100648,87,Male,Hypertension,28.1,136,75,83,166.7,203.6,Emergency,3,Discharged
+P100649,79,Male,Healthy,25.9,139,83,72,129.1,206.6,Emergency,3,Discharged
+P100650,53,Female,Hypertension,26.8,159,65,79,95.5,191,Urgent,8,Discharged
+P100651,64,Female,Hypertension,23.4,122,84,83,122.5,216.3,Emergency,12,Discharged
+P100652,32,Female,Hypertension,30.1,116,62,71,143.1,212.8,Elective,3,Discharged
+P100653,75,Female,Hypertension,26.8,101,69,94,109.3,248.4,Urgent,1,Follow-up
+P100654,57,Male,Hypertension,27.8,156,57,85,196,126.2,Elective,11,Transferred
+P100655,56,Female,Diabetes,28.8,136,79,67,95.4,189.1,Urgent,9,Discharged
+P100656,73,Female,Diabetes,21.2,136,100,101,144.1,210.9,Emergency,10,Discharged
+P100657,63,Male,Hypertension,22.5,184,80,79,136.4,197,Urgent,6,Follow-up
+P100658,23,Female,Kidney Disease,16,134,89,65,89.6,162.3,Emergency,2,Discharged
+P100659,38,Female,HYPERTENSION,29.8,105,109,68,98.4,148.6,Urgent,5,Follow-up
+P100660,30,Female,Hypertension,20.9,124,86,96,144.6,228.6,Elective,7,Discharged
+P100661,70,,Kidney Disease,27.7,110,72,100,116.6,169.2,Elective,7,Discharged
+P100662,20,Male,Kidney Disease,28.9,121,73,90,122.8,131.3,Urgent,13,Discharged
+P100663,32,Female,Asthma,30,121,81,94,59.6,230.5,Urgent,4,Follow-up
+P100664,61,Male,Hypertension,21,117,73,93,133,215.4,Emergency,5,Discharged
+P100665,,Male,Hypertension,26.7,103,74,85,121.2,193.6,Urgent,3,Discharged
+P100666,54,Male,Hypertension,35.4,157,93,82,110,163.2,Emergency,8,Follow-up
+P100667,,Female,Diabetes,N/A,133,93,84,123.5,193.7,Urgent,12,Follow-up
+P100668,84,Female,Hypertension,31.9,124,61,87,98.9,244.2,Urgent,13,Discharged
+P100669,27,Male,Asthma,28.7,142,71,69,93.1,136.6,Elective,4,Discharged
+P100670,86,Female,Hypertension,22,136,75,87,104.3,138.6,Urgent,7,Discharged
+P100671,62,Male,Asthma,30.6,133,88,96,97.1,174.1,Urgent,11,Discharged
+P100672,63,Male,Hypertension,26.2,140,95,76,181.8,197,Elective,1,Discharged
+P100673,24,Female,Hypertension,29.8,130,113,74,141.2,179.1,Emergency,10,Discharged
+P100674,62,Male,Healthy,23.8,140,75,84,81,222.4,Elective,2,Follow-up
+P100675,70,Male,,26.1,142,76,70,177.2,239.4,Urgent,1,Transferred
+P100676,59,Male,Hypertension,27.8,131,88,62,98.1,208.6,Emergency,2,Follow-up
+P100677,24,Female,Asthma,28.2,124,73,92,112.9,219.3,Urgent,13,Discharged
+P100678,55,Male,Hypertension,29.5,156,79,73,140.7,208.3,Emergency,10,Discharged
+P100679,85,Female,Diabetes,24.1,119,76,78,49,198.4,Elective,12,
+P100680,70,Male,Healthy,20.3,135,50,71,104.4,148.8,Elective,10,Discharged
+P100681,27,Male,Diabetes,35.1,135,82,93,93.7,,Emergency,12,Discharged
+P100682,87,Male,Heart Disease,39.4,117,79,88,118.6,146.7,Elective,7,Discharged
+P100683,87,Female,Heart Disease,29.2,113,96,75,123.8,192.4,Emergency,12,Discharged
+P100684,30,Female,Diabetes,20.4,122,81,64,109.5,206.8,Elective,1,Discharged
+P100685,75,Female,Diabetes,23.1,119,66,74,,142.9,Urgent,9,Discharged
+P100686,47,Female,Hypertension,29.5,102,78,85,146.1,200.8,Emergency,11,Discharged
+P100687,60,Female,Kidney Disease,33.7,116,56,80,121.6,164.7,Urgent,14,Discharged
+P100688,50,Male,Asthma,20.9,133,66,79,113.3,157.4,Urgent,6,Discharged
+P100689,74,Female,Hypertension,26.4,151,89,81,116.7,174.2,Urgent,3,Discharged
+P100690,89,Male,Diabetes,,138,78,87,170.7,155.4,Emergency,11,Discharged
+P100691,75,Male,Asthma,31.3,81,92,77,117.5,221.1,Urgent,2,Discharged
+P100692,85,Female,Diabetes,25.3,140,57,83,95.5,191.6,Emergency,11,Discharged
+P100693,86,Male,Heart Disease,19.2,118,78,66,50.9,229,Elective,10,Discharged
+P100694,24,Male,Healthy,30.1,136,75,109,66.1,181.1,Emergency,10,Discharged
+P100695,36,Female,Heart Disease,32.6,128,92,75,97.1,182.6,Urgent,5,Discharged
+P100696,69,Female,,26.6,125,89,80,108.5,269.2,Urgent,2,Discharged
+P100697,60,,Diabetes,29,126,89,85,94.2,136.3,Emergency,9,Discharged
+P100698,21,Male,Diabetes,24.6,128,99,73,123.2,-,Elective,6,Follow-up
+P100699,24,Male,Heart Disease,22.8,152,77,78,93.8 mg/dL,260.9,Emergency,6,Transferred
+P100700,,Male,Kidney Disease,32.1,128,97,78,82.7,227.1,Elective,3,Discharged
+P100701,62,Male,Hypertension,28.9,148,68,67,131.6,185.4,Elective,5,Transferred
+P100702,30,Female,DIABETES,29.5,145,68,83,155.8,252.2,Urgent,12,Discharged
+P100703,30,FEMALE,Asthma,34.5,140,90,58,76.6,,Emergency,13,Discharged
+P100704,27,Female,Diabetes,21.7,96,63,99,119.8,171.2,Emergency,5,Discharged
+P100705,58,Male,Diabetes,24.2,148,88,88,51,183.2,Elective,2,Follow-up
+P100706,18,Female,Heart disease,27.8,120,82,86,64.8,176.3,Urgent,1,Discharged
+P100707,59,Female,Asthma,24.2,141,94,57,93.2,162,Urgent,3,Discharged
+P100708,,,Heart Disease,30.9,110,80,68,148.3,240.2,Emergency,1,Discharged
+P100709,51,Female,Healthy,26.1,107,82,95,87.1,168.6,Emergency,10,Discharged
+P100710,66,Male,Healthy,22,164,87,128,85.9,196.9,Urgent,9,Discharged
+P100711,55,Female,Healthy,27.3,111,73,92,,143.1,Urgent,11,Discharged
+P100712,70,Male,Kidney Disease,,149,73,90,113.2,199.2,Elective,5,Transferred
+P100713,73,Male,Healthy,31.7,130,87,84,86.9,154.1,Emergency,12,Discharged
+P100714,84,Female,Healthy,29,120,81,68,175.6,153.1,Emergency,3,Discharged
+P100715,75,Male,Healthy,29.3,127,76,90,103.5,193.8,Urgent,4,Follow-up
+P100716,55,Female,Healthy,28.6,105,80,65,115.6,238.2,Emergency,13,Discharged
+P100717,53,Male,Healthy,26.1,128,100,63,99.1,,Emergency,13,Discharged
+P100718,34,Male,Kidney Disease,23.4,109,76,63,126.1,217.3,Elective,9,Discharged
+P100719,61,Male,Heart Disease,,121,75,90,151.5,193.1,Urgent,9,Discharged
+P100720,28,Female,Asthma,25.3,145,61,77,,185.2 mg/dL,Urgent,10,Discharged
+P100721,85,Female,Heart Disease,35.4,133,80,79,87.6,228.1,Elective,12,Discharged
+P100722,78,Male,Healthy,33.7,101,89,78,147.2,176.6,Elective,4,Discharged
+P100723,26,Male,Heart Disease,30.2,143,91,64,129.6,229.7,Elective,1,Discharged
+P100724,74,Female,Healthy,28.9,128,82,70,143.2,245,Emergency,3,Follow-up
+P100725,26,Female,Healthy,26.6,118,92,71,109.1,166,Emergency,5,Transferred
+P100726,69,Female,Kidney Disease,20.7,141,90,61,,171.6,Emergency,4,Discharged
+P100727,24,Male,Hypertension,25.9,125,94,72,141.9,177.3,Emergency,8,Discharged
+P100728,53,Female,Healthy,27.5,107,93,65,142.6,142.3,Urgent,2,Transferred
+P100729,65,Female,Healthy,28.1,161,100,85,,180.2,Elective,9,Discharged
+P100730,70,Male,Kidney Disease,29.3,128,79,86,118.4,247.5,Elective,10,Discharged
+P100731,48,Female,Kidney Disease,31.6,127,65,62,108.6,158.3 mg/dL,Emergency,2,Discharged
+P100732,84,Male,Asthma,23.5,121,89,74,33.3,248.4,Elective,5,Discharged
+P100733,73,Female,Asthma,23.6,149,90,100,60.4,181.5,Emergency,8,Discharged
+P100734,32,Male,Diabetes,34.3,119,100,66,99.4,278.3,Urgent,1,Discharged
+P100735,66,Male,Kidney Disease,30.9,100,96,83,76.8,172.1,Urgent,10,Discharged
+P100736,70,Male,Hypertension,25,116,104,79,138.1,192.5,Emergency,11,Discharged
+P100737,42,Female,Healthy,26.5,152,88,91,70.1,163.4,Emergency,6,Discharged
+P100738,71,Female,Healthy,26.5,143,84,82,96,171.9,Urgent,1,Discharged
+P100739,82,Male,Heart Disease,27.2,123,64,73,97.2,248.9,Emergency,8,Discharged
+P100740,76,,Hypertension,29.4,153,85,79,150.6,216,Emergency,13,Discharged
+P100741,72,Female,Diabetes,39.7,141,74,79,92.5,237.1,Elective,5,Discharged
+P100742,63,Female,Healthy,27.9,123,84,77,126.5,148,Urgent,12,Discharged
+P100743,37,Male,Heart Disease,30.3,125,82,62,118.3,222.9,Elective,13,Discharged
+P100744,75,Male,Diabetes,18.6,134,87,93,140.9,161.1,Emergency,4,Follow-up
+P100745,44,Male,Healthy,24.6,113,80,91,139.2,147.2,Elective,9,Discharged
+P100746,56,Male,Hypertension,33.1,128,92,65,110.9,207.1,Elective,1,Follow-up
+P100747,40,Female,Kidney Disease,29,134,48,74,57.7,206.7,Elective,8,Discharged
+P100748,40,Female,Hypertension,5.1,98,83,75,104.6,200.0 mg/dL,Elective,13,Discharged
+P100749,29,Female,Hypertension,30.4,125,95,64,111.4,225.3,Elective,14,Discharged
+P100750,87,Male,Diabetes,,123,103,56,121.2,231.2,Elective,3,Transferred
+P100751,28,Female,Heart Disease,17,147,90,70,88.4,253.8,Elective,10,Discharged
+P100752,24,Male,Heart Disease,34.6,95,101,74,,152.8,Elective,1,Discharged
+P100753,85,Male,Healthy,13.1,121,83,61,112.4,255.1,Elective,4,Discharged
+P100754,57,Female,Heart Disease,31.7,119,81,80,82.5,269.5,Urgent,12,Discharged
+P100755,49,Male,Hypertension,27,145,87,92,97.3,184.1,Emergency,9,Discharged
+P100756,71,,Hypertension,15.3,127,81,88,173.7,134.6,Urgent,6,Transferred
+P100757,45,Male,Hypertension,29.2,160,72,76,133.3,145.4,Urgent,14,Discharged
+P100758,27,Male,Kidney Disease,32.8,140,75,56,145.6,180.4,Elective,11,Transferred
+P100759,70,Male,Diabetes,28.8,121,68,87,78.7,274.5,Emergency,1,Discharged
+P100760,30,Female,Kidney Disease,,132,87,80,90,198.6,Elective,2,Follow-up
+P100761,57,Female,Hypertension,24.9,122,81,83,90.2,174.5,Urgent,9,Follow-up
+P100762,86,Female,Diabetes,17.7,143,77,101,117.9,172,Emergency,13,Discharged
+P100763,85,Female,Hypertension,,104,74,68,,147.7,Elective,3,Follow-up
+P100764,43,Female,Diabetes,35.7,113,87,44,96.3,231.2,Urgent,8,Transferred
+P100765,74,Female,Healthy,32.6,136,90,65,100.3,194.5,Elective,12,Discharged
+P100766,62,Male,Heart Disease,17.1,150,67,84,86.6,277.8,Emergency,13,Discharged
+P100767,52,Female,Hypertension,19.4,88,66,78,106.2,221.9,Elective,9,Discharged
+P100768,28,Female,Asthma,22.8,153,92,63,147.6,229.5,Emergency,14,Discharged
+P100769,45,Male,,19,125,64,61,63.6,188.8,Urgent,14,Discharged
+P100770,64,Male,Kidney Disease,,94,88,74,123.1,156.5,Elective,12,Discharged
+P100771,89,Male,Kidney Disease,29,74,100,63,156.2,164.8,Elective,10,Discharged
+P100772,18,Male,Asthma,19.8,100,100,84,106.1,146,Urgent,14,Discharged
+P100773,69,Male,Healthy,30.9,128,90,73,95.1,232.6,Elective,1,Discharged
+P100774,78,Male,Healthy,30,127,90,70,141.6,183.4,Emergency,2,Discharged
+P100775,86,Female,Heart Disease,,139,108,69,80.5,234.2,Urgent,8,Follow-up
+P100776,48,Male,Healthy,26.1,118,53,81,111.3,203.2,Elective,10,Discharged
+P100777,26,Female,Diabetes,N/A,108,75,79,78.7,186.9,Elective,13,Discharged
+P100778,37,Female,Healthy,25.3,121,91,80,52.2,153.6,Emergency,10,Discharged
+P100779,79,Female,Kidney Disease,,129,77,80,107.1,209.5,Elective,4,Follow-up
+P100780,81,F,Diabetes,27.8,132,96,77,71.6,189.7,Elective,13,Discharged
+P100781,63,Male,Healthy,28.9,114,81,66,111.6,232.3,Emergency,2,Discharged
+P100782,26,Female,Kidney Disease,28.2,144,83,69,147.7,170.8,Elective,2,Discharged
+P100783,26,Female,Hypertension,25.7,117,78,73,171.3,221.4,Emergency,11,Discharged
+P100784,,Female,Heart Disease,28.4,112,75,103,,260.4,Elective,14,Discharged
+P100785,60,Male,Kidney Disease,32,118,74,62,144.6,208.4,Urgent,8,Discharged
+P100786,20,Female,Kidney Disease,26.5,147,84,73,124.8,227.8,Urgent,2,Discharged
+P100787,67,Male,Diabetes,28.6,126,72,79,99.7,219.7,Emergency,1,Discharged
+P100788,57,Male,Hypertension,26.1,115,92,74,50.4,270.1,Emergency,14,Follow-up
+P100789,18,male,Healthy,23.8,145,89,91,164,212.1,Emergency,4,Discharged
+P100790,24,Male,Hypertension,29.6,167,94,74,78.4,224.6,Elective,9,Follow-up
+P100791,50,Female,,24.2,132,67,75,156.2,196.6,Emergency,5,Discharged
+P100792,70,Female,Diabetes,28.9,150,61,88,,168.6,Emergency,4,Discharged
+P100793,77,Male,Diabetes,27.1,147,81,100,80.8,152.1,Urgent,10,Discharged
+P100794,49,Male,Heart Disease,25.5,117,116,95,122,246.1,Urgent,11,Discharged
+P100795,39,Female,Asthma,25.4,128,96,76,180.3,159.7,Elective,7,Discharged
+P100796,87,Male,Asthma,24.5,105,74,77,161.1,226.3,Urgent,8,Discharged
+P100797,51,Female,Healthy,18.8,124,86,79,95.6,213.8,Elective,7,Discharged
+P100798,40,female,Hypertension,28.9,117,90,80,89.2,232.9,Elective,9,Discharged
+P100799,49,Male,Hypertension,28.2,121,65,68,115.2,178.4,Urgent,12,Discharged
+P100800,18,Male,Diabetes,31.2,115,97,89,106.7,168,Emergency,10,Transferred
+P100801,39,Male,Hypertension,24.3,123,79,80,150.4,212.4,Elective,4,Discharged
+P100802,55,,Hypertension,36.5,138,80,77,135.7,186.9,Emergency,4,Discharged
+P100803,,Male,Diabetes,120,126,81,63,57.8,151.2,Urgent,10,
+P100804,71,Male,Diabetes,22.6,94,95,79,126.7,271.7,Urgent,10,Discharged
+P100805,74,Male,Diabetes,22,115,72,55,106.3,167.9,Urgent,6,Follow-up
+P100806,57,Female,Asthma,18.3,101,61,71,,160.2,Elective,12,Discharged
+P100807,25,Female,Asthma,34.7,132,85,71,120,188.8,Elective,6,Follow-up
+P100808,46,Female,Kidney Disease,33.9,137,56,81,150.4,,Emergency,5,
+P100809,89,Female,Healthy,30,133,77,101,143.3,115.7,Urgent,8,Discharged
+P100810,21,,Heart Disease,22.5,114,95,85,,242.5,Urgent,3,Discharged
+P100811,81,Female,Diabetes,36.1,132,88,95,110.1,163.4,Urgent,10,Discharged
+P100812,67,Male,Heart Disease,25.2,120,94,86,97.6,208.1,Elective,13,Discharged
+P100813,38,Female,Diabetes,25.7,108,88,92,58.2,172.3,Emergency,14,Discharged
+P100814,74,,Heart Disease,34.2,141,110,100,108.5,273.7,Elective,7,Follow-up
+P100815,78,Female,,30.3,143,74,69,171,202.7,Emergency,4,Discharged
+P100816,21,Male,Heart Disease,38,145,86,68,57.2,171.1,Emergency,7,Discharged
+P100817,25,Female,Hypertension,28.2,117,76,86,111.2,186.6,Urgent,2,Discharged
+P100818,65,Female,Asthma,25,149,92,78,110.2,201.4,Urgent,10,Discharged
+P100819,89,Male,diabetes,23.9,119,80,81,121.2,204.8,Elective,7,Discharged
+P100820,19,Male,Healthy,17.8,140,102,75,81.2,null,Elective,2,Discharged
+P100821,65,Female,Asthma,25.6,119,75,71,66.4,197.9,Elective,8,Discharged
+P100822,27,Female,Heart Disease,32.7,124,98,97,67.9,145.7,Emergency,11,Discharged
+P100823,64,Male,Diabetes,30,84,88,65,154.6,185.1,Emergency,4,Discharged
+P100824,62,Male,Healthy,27.1,123,81,86,80.6,221.1,Emergency,6,Transferred
+P100825,24,Female,Heart Disease,22,130,88,84,96,172.5,Urgent,13,Discharged
+P100826,67,Female,Hypertension,28.1,121,84,59,179.3,223.6,Elective,10,Follow-up
+P100827,82,Female,Hypertension,32.1,160,85,68,88.5,199.2,Urgent,12,Discharged
+P100828,80,Male,Kidney Disease,29.2,107,79,70,123,189.7,Emergency,7,Discharged
+P100829,20,Female,Asthma,27.8,118,73,85,,243.4,Urgent,7,Follow-up
+P100830,35,Female,Heart Disease,23,112,77,74,144.5,132,Urgent,7,Discharged
+P100831,35,Male,Asthma,31.3,118,61,77,,,Elective,7,Discharged
+P100832,50,Female,Hypertension,11.3,147,91,61,89.2 mg/dL,244.8,Emergency,3,Discharged
+P100833,28,Female,Heart Disease,28.9,155,66,106,121.7,267.5,Urgent,1,Discharged
+P100834,79,Female,Heart disease,39.9,115,78,79,173.7,284.9,Urgent,12,Discharged
+P100835,73,Female,Heart Disease,19.5,115,89,84,87.6,199.9,Elective,8,Discharged
+P100836,76,Female,Asthma,,107,91,72,96.2,215.4,Emergency,8,Transferred
+P100837,32,Female,Diabetes,27,152,60,70,,229.1,Elective,9,Discharged
+P100838,19,Male,Healthy,24.7,148,80,101,131.8,246.5,Elective,6,Discharged
+P100839,83,Male,Hypertension,32.2,126,87,55,133.8,209.9,Urgent,13,Discharged
+P100840,38,Female,Asthma,29.4,103,82,81,84.9,,Urgent,7,Discharged
+P100841,65,Male,Asthma,27.8,104,97,63,95,215.5,Elective,8,Discharged
+P100842,83,Female,Asthma,31,131,71,73,118.9,217.8,Emergency,8,Discharged
+P100843,20,Male,Asthma,27.1,138,56,70,152.4,163.1,Elective,3,Discharged
+P100844,18,Female,Kidney Disease,42.9,91,91,66,104.4,185.5,Urgent,3,Discharged
+P100845,18,,Heart Disease,27.8,122,75,78,111.3,178.1,Emergency,3,Discharged
+P100846,29,Female,Healthy,28,157,60,47,79.2,152.8,Urgent,4,Discharged
+P100847,21,Male,Healthy,18.4,124,79,74,171.6,135.2,Elective,3,Transferred
+P100848,77,Female,Hypertension,24.3,155,96,77,116.9,181.9,Urgent,4,Discharged
+P100849,61,Male,,32.7,140,66,62,146.5,188,Urgent,14,Discharged
+P100850,88,Female,Heart Disease,20.3,108,109,96,113,202,Emergency,6,Discharged
+P100851,75,Male,Hypertension,16.2,123,71,71,114.7,219.1,Emergency,12,Discharged
+P100852,87,Female,Hypertension,27.2,126,82,75,64,205.1,Urgent,6,Discharged
+P100853,35,Male,Hypertension,33.9,111,66,71,43.2,188.2,Urgent,12,Follow-up
+P100854,38,Male,Asthma,27.2,111,81,77,152.1,163.2,Elective,11,Discharged
+P100855,79,Male,Hypertension,25.3,155,79,94,114.5,231.3,Emergency,12,Discharged
+P100856,35,Female,Healthy,17.7,110,63,108,118.6,194.1,Emergency,5,Follow-up
+P100857,22,Female,Heart Disease,null,147,115,87,72,,Emergency,2,Transferred
+P100858,66,Female,Healthy,30.3,120,75,91,83.1,190.9,Elective,5,Discharged
+P100859,75,Female,Diabetes,18.1,128,75,99,146,170.2,Urgent,10,Transferred
+P100860,87,M,Heart Disease,32.7,138,93,81,167.7,177.8,Emergency,10,Discharged
+P100861,84,Male,Diabetes,30.8,117,103,97,,176.6,Emergency,10,Discharged
+P100862,26,Male,Asthma,32.7,138,95,88,133.5,187.1,Emergency,14,Discharged
+P100863,73,Female,Hypertension,29.9,91,67,80,118.1,222.9,Urgent,4,Follow-up
+P100864,78,Male,Kidney Disease,30.3,136,84,82,108.1,213.5,Elective,7,Discharged
+P100865,68,Male,Hypertension,29.6,84,58,56,171.3,256.8,Urgent,7,Discharged
+P100866,77,Male,,31.3,124,92,82,97.5,244,Emergency,3,Discharged
+P100867,78,Female,Hypertension,17.9,143,61,59,151.7,272.3,Elective,10,Discharged
+P100868,50,Female,Asthma,19.5,139,71,58,124.2,219.2,Elective,1,Discharged
+P100869,20,Male,Heart Disease,23.3,105,81,80,111.5,218.6,Elective,13,Discharged
+P100870,50,Female,Hypertension,26.4,107,86,65,155.9,179.5,Elective,2,Discharged
+P100871,32,Female,Hypertension,28.9,116,78,78,121.3,229.4,Emergency,2,Discharged
+P100872,26,Male,Diabetes,28.6,131,99,80,108.9,173.1,Emergency,3,Discharged
+P100873,26,Male,Diabetes,32.6,91,90,80,156.1,142.1,Urgent,13,Discharged
+P100874,68,Male,,32.7,128,89,67,152,256,Elective,13,Discharged
+P100875,54,,Hypertension,22.6,134,66,89,150.5,150.5,Emergency,13,Follow-up
+P100876,56,Female,Diabetes,28.2,123,101,77,-12.4,214.7,Elective,12,Discharged
+P100877,71,Female,Kidney Disease,22.8,137,71,83,126.1,164.5,Urgent,13,Discharged
+P100878,57,Female,Diabetes,26.1,132,102,64,118.8,,Elective,7,Discharged
+P100879,63,Male,Hypertension,28.6,118,105,76,110.9,246,Urgent,1,Follow-up
+P100880,24,Female,Healthy,10,93,87,91,131.5,218.1,Emergency,7,Discharged
+P100881,79,Male,Kidney Disease,39.1,130,93,90,,245.4,Emergency,4,Transferred
+P100882,50,Female,Healthy,29.8,111,44,68,133.7,198.3,Elective,4,Discharged
+P100883,29,Male,Heart Disease,24,118,79,71,103.4,282.9,Urgent,10,Discharged
+P100884,76,Female,Kidney Disease,36.6,137,94,66,159.9,226.4,Urgent,3,Discharged
+P100885,70,Female,,25.3,154,92,70,136.9,163.8,Elective,5,Discharged
+P100886,21,Female,Kidney Disease,27.7,127,66,61,129.4,200.6,Emergency,6,Follow-up
+P100887,31,Female,Healthy,24.6,138,77,76,127.8,192.2,Elective,1,Follow-up
+P100888,19,Male,Kidney Disease,35.3,102,51,86,,188.5,Emergency,10,Discharged
+P100889,37,Female,Hypertension,26.5,132,86,69,144.7,135,Emergency,11,Transferred
+P100890,25,Female,Diabetes,27.7,127,58,77,108.4,212.7,Emergency,8,Discharged
+P100891,69,Male,Asthma,33,150,95,75,143.7,,Urgent,1,Discharged
+P100892,55,Male,Heart Disease,,118,95,91,117.6,102,Elective,12,Discharged
+P100893,88,Female,Heart Disease,26.7,124,75,71,173.3,184.9,Emergency,7,Discharged
+P100894,71,Female,Kidney Disease,32.6,147,87,71,147.1,169.3,Elective,4,Discharged
+P100895,62,Female,Asthma,39.7,126,78,68,92,165.3,Urgent,14,Discharged
+P100896,54,Male,hypertension,28.6,108,84,64,186.6,80.1,Urgent,13,Discharged
+P100897,21,Female,Hypertension,27.6,174,67,84,44.7,165.7,Elective,7,Discharged
+P100898,23,Female,Diabetes,27.9,109,88,76,132.4,191.4,Emergency,7,Discharged
+P100899,62,Female,Diabetes,33.6,127,61,79,89.7,173.9,Elective,13,Discharged
+P100900,18,Male,Diabetes,24,134,59,93,172.2,212.7,Elective,3,Discharged
+P100901,21,Female,Healthy,25.6,133,80,94,120.1,250.9,Urgent,6,Discharged
+P100902,33,Male,Healthy,19.3,125,78,58,86.6,217.6,Elective,8,Discharged
+P100903,81,Female,Heart Disease,21.1,125,84,86,,237,Urgent,5,Discharged
+P100904,51,Male,Hypertension,24.4,124,73,81,89.2,240.1,Elective,5,
+P100905,69,Female,Asthma,26.7,108,104,72,102.2,159.3,Elective,2,Discharged
+P100906,47,Female,Healthy,35.8,167,83,82,101.5,214.7,Emergency,4,Follow-up
+P100907,30,Female,Kidney Disease,29.7,124,84,57,88,235.8,Elective,6,Follow-up
+P100908,44,Male,Heart Disease,22.4,139,83,96,120.6,181.4,Emergency,12,Discharged
+P100909,24,Male,,23.4,122,93,84,124.5,168,Elective,5,Transferred
+P100910,73,Female,Heart Disease,33.9,122,88,68,80.1,218.2,Urgent,3,Follow-up
+P100911,31,Female,Heart Disease,,120,86,71,58.9,141.7,Elective,12,Discharged
+P100912,45,Male,Healthy,27.1,999,90,58,122,156.7,Elective,5,Discharged
+P100913,88,Female,Hypertension,24.8,125,59,74,129,172.7,Urgent,13,Discharged
+P100914,60,Female,Hypertension,32.6,121,60,72,135.4,215.1,Emergency,2,Follow-up
+P100915,51,Female,,22,149,80,62,129.6,206.3,Emergency,1,Discharged
+P100916,57,Male,Heart Disease,29,106,79,87,162.3,237.2,Elective,13,Discharged
+P100917,74,Male,Heart Disease,38.4,118,88,93,143.9,163,Elective,2,Follow-up
+P100918,36,Male,Asthma,28,112,81,78,197.8,,Elective,1,Discharged
+P100919,63,Male,,23.1,154,88,74,211.2,217.9,Urgent,10,Discharged
+P100920,80,Female,Hypertension,29.1,112,66,83,55.7,167.7,Elective,5,Follow-up
+P100921,59,Female,Healthy,24.6,138,81,78,41.7,175.1,Elective,7,Discharged
+P100922,50,Female,Hypertension,20,145,65,65,111.8,127.4,Elective,6,Transferred
+P100923,28,Female,Kidney Disease,30.5,125,86,70,,209.1,Urgent,5,Follow-up
+P100924,35,Female,Hypertension,32.6,103,58,74,109.6,256.6,Urgent,7,Discharged
+P100925,86,Female,Heart Disease,25.4,103,85,81,134.5,,Emergency,4,Discharged
+P100926,56,Female,Heart Disease,25.1,143,63,78,103.4,236.8,Emergency,4,Discharged
+P100927,,Male,Healthy,22.2,105,76,81,89.8,195.7,Emergency,4,Follow-up
+P100928,48,Female,Diabetes,26.3,135,92,60,94.6,130.9,Elective,2,Follow-up
+P100929,59,Female,Kidney Disease,24.2,130,84,86,105.6,164,Elective,8,
+P100930,56,Male,Heart Disease,21.9,135,61,78,139,unknown,Emergency,8,Discharged
+P100931,68,Male,Asthma,36.5,136,73,109,96.4,186,Elective,1,Transferred
+P100932,36,Male,Heart Disease,29.3,111,63,73,102.8,213.9,Elective,7,Discharged
+P100933,64,Male,Diabetes,29.9,110,61,82,130.2,,Urgent,11,Discharged
+P100934,49,Male,Heart Disease,31.4,141,82,112,,143.6,Elective,1,Discharged
+P100935,85,Female,Hypertension,30.9,117,88,80,147.7,179.6,Elective,5,Transferred
+P100936,29,Female,Hypertension,24.9,78,86,77,82.6,164,Elective,14,Discharged
+P100937,28,Male,Asthma,28.4,140,88,66,75.6,149.8,Emergency,6,Discharged
+P100938,51,Female,Heart Disease,25.7,109,81,96,121.7,201.6,Elective,1,Discharged
+P100939,54,Female,Diabetes,29.2,136,78,64,124.9,198.1,Emergency,8,Discharged
+P100940,67,Female,Diabetes,28.7,153,68,83,84.3,129.1,Emergency,6,Discharged
+P100941,47,,Diabetes,25.1,128,76,72,155,198.7,Elective,3,Follow-up
+P100942,83,Female,Diabetes,20.4,146,65,76,173.6,,Elective,2,Follow-up
+P100943,52,Female,Asthma,27.7,131,71,61,,198.4,Elective,13,Discharged
+P100944,27,Male,Diabetes,26,157,82,94,159.6,246.2,Urgent,12,Transferred
+P100945,26,Male,Kidney Disease,17.5,109,80,75,35.8,215.6,Emergency,10,Discharged
+P100946,88,Female,Hypertension,29.5,128,118,63,146.4,204.7,Urgent,1,Discharged
+P100947,27,Male,Diabetes,31.8,140,65,93,84.6,177.9,Elective,13,Discharged
+P100948,86,Female,Kidney Disease,39.6,125,79,72,143.2,,Urgent,7,Discharged
+P100949,38,Male,Hypertension,25,149,64,82,81.2,219.4,Urgent,7,Discharged
+P100950,24,Male,Heart Disease,24.3,120,76,88,109.8,215.6,Urgent,13,Discharged
+P100951,39,Female,Kidney Disease,21.5,165,77,84,86.1,194.2,Elective,7,Discharged
+P100952,62,Male,Kidney Disease,28,166,91,52,105.2,,Elective,4,Discharged
+P100953,48,Male,Healthy,28,133,76,86,170.6,148,Elective,4,Discharged
+P100954,74,Male,Diabetes,22.9,138,79,77,108.5 mg/dL,170.1,Urgent,13,Discharged
+P100955,61,Male,Asthma,26.1,149,76,74,179.5,224.9,Emergency,8,Follow-up
+P100956,46,Male,Kidney Disease,17.1,107,64,77,99.7,230,Urgent,9,Discharged
+P100957,63,,Kidney Disease,,104,73,59,159.7,201.6,Urgent,9,Discharged
+P100958,87,Male,Diabetes,23.1,151,76,80,60,,Emergency,4,Discharged
+P100959,47,,Hypertension,,133,82,62,102.8,217.3,Emergency,6,Discharged
+P100960,29,Male,Hypertension,19.9,124,88,75,94.8,189.1,Emergency,14,Discharged
+P100961,47,Female,Diabetes,24.1,128,78,80,161.2,151.6,Elective,3,Discharged
+P100962,78,Male,Healthy,25.6,85,78,91,117.9,252.7,Emergency,14,Discharged
+P100963,33,Female,Hypertension,,125,60,68,45.2,227.3,Emergency,4,Follow-up
+P100964,86,Male,Hypertension,29.4,114,87,95,70.1,266.3,Emergency,5,Transferred
+P100965,60,Female,Diabetes,34.2,145,73,89,79.6,280.3,Emergency,1,Discharged
+P100966,61,Male,Heart Disease,30.7,146,90,73,141.9,149.1,Elective,10,Discharged
+P100967,40,Male,Diabetes,31.8,138,97,65,137.8,149.2,Emergency,5,Transferred
+P100968,84,Female,Heart Disease,34.2,135,79,61,102.4,89.2,Elective,7,Discharged
+P100969,20,Female,Diabetes,29.8,101,69,81,94.4,232.9,Emergency,9,Follow-up
+P100970,39,Female,Kidney Disease,26.8,139,81,69,134.9,222.9,Emergency,9,Discharged
+P100971,48,Male,Diabetes,32,139,85,92,75.9,,Urgent,14,Discharged
+P100972,52,Male,Heart Disease,32.4,150,77,70,,151.4,Urgent,8,Discharged
+P100973,52,Female,Diabetes,30.2,166,74,67,123.9,194.6,Emergency,3,Discharged
+P100974,28,Female,Diabetes,19.7,98,88,81,103.2,205,Emergency,10,Discharged
+P100975,34,Female,Hypertension,22.8,121,87,70,124.7,227.7,Urgent,1,Discharged
+P100976,24,Female,Diabetes,25.6,115,77,78,115.3,208.4,Urgent,12,Discharged
+P100977,,Male,Diabetes,30.9,131,61,90,127.9,223.2,Elective,5,Discharged
+P100978,43,Male,Heart Disease,26.9,128,86,79,69.3,193.3,Urgent,11,Discharged
+P100979,,Female,Asthma,32.7,124,72,79,131.7,242.9,Emergency,3,Discharged
+P100980,60,Male,Diabetes,33.6,146,84,80,144.9,222,Elective,6,Discharged
+P100981,68,Female,Heart Disease,33,108,83,58,122.3,152.9,Elective,10,Discharged
+P100982,57,Male,Asthma,33,109,58,83,131.2,250.8,Urgent,9,Discharged
+P100983,64,Female,Hypertension,21.8,110,82,80,108.5,244.6,Emergency,1,Transferred
+P100984,60,Male,Hypertension,,122,87,89,140.5,215.7,Elective,1,Discharged
+P100985,64,Male,Diabetes,24,106,89,85,114.1,208.7,Urgent,14,Discharged
+P100986,62,Female,Hypertension,18.8,127,82,76,75.3,261,Emergency,8,Discharged
+P100987,40,Male,Heart Disease,25.6,125,57,90,138.2,135.9,Emergency,12,Discharged
+P100988,35,Male,Kidney Disease,33.6,114,96,74,59.7,245.2,Urgent,2,Discharged
+P100989,74,Female,Kidney Disease,29.3,144,86,81,121,,Urgent,7,Discharged
+P100990,42,Female,Kidney Disease,37.1,127,67,74,99.7,239.6,Elective,9,Transferred
+P100991,,Male,diabetes,27.9,147,72,84,97.7,202.6,Emergency,13,Transferred
+P100992,32,Female,diabetes,39.2,124,84,73,117.5,150.8,Elective,10,Transferred
+P100993,49,Female,Hypertension,27.9,128,89,98,89.3,179.1,Emergency,9,Discharged
+P100994,56,Female,Hypertension,27.1,118,75,102,128.4,236.8,Elective,5,Transferred
+P100995,63,Male,Diabetes,20.6,128,91,88,113.8,190,Emergency,14,Discharged
+P100996,55,Female,Diabetes,32.6,141,59,96,,174.4,Urgent,5,
+P100997,43,Female,Heart Disease,24.5,121,68,60,154.8,174.1,Urgent,4,Discharged
+P100998,87,Male,Hypertension,23.8,137,56,61,118.6,222.4,Elective,11,Discharged
+P100999,54,Female,Diabetes,33.4,113,70,74,132.2,264.5,Elective,14,Discharged
+P101000,76,Male,Healthy,32.8,142,99,78,157.3,116.6,Emergency,12,Discharged
+P101001,71,Female,Hypertension,32.7,118,106,76,156.8,304.4,Urgent,3,Follow-up
+P101002,58,Male,Healthy,25.2,143,84,58,130.6,205.7,Emergency,12,Follow-up
+P101003,81,Male,Hypertension,26.7,129,73,92,102.3,220,Elective,5,Discharged
+P101004,27,Female,Heart Disease,26.7,155,78,104,66.2,181.4,Urgent,4,Follow-up
+P101005,84,Male,Diabetes,30.9,107,87,93,118.6,197.9,Emergency,14,Discharged
+P101006,79,Female,Heart Disease,34.8,101,62,91,147,205.3,Emergency,14,Discharged
+P101007,54,Female,Diabetes,28.8,117,74,81,123.3,158.1,Urgent,6,Follow-up
+P101008,70,Female,Diabetes,36.9,103,98,68,1.8,167.4,Elective,1,Discharged
+P101009,55,Male,Asthma,31.5,103,68,79,139.8,243,Elective,3,Discharged
+P101010,37,Female,Hypertension,25.8,139,72,103,141.8,139,Elective,8,Discharged
+P101011,75,Female,Diabetes,31.1,128,81,74,102.4,214.8,Urgent,1,Discharged
+P101012,35,Female,Kidney Disease,35.5,119,84,73,143.6,183.9,Elective,4,Follow-up
+P101013,40,M,Diabetes,37,121,73,91,132.1,161.5,Elective,3,Discharged
+P101014,55,Female,Heart Disease,32.9,117,82,92,90.1,272.9,Elective,14,Discharged
+P101015,78,Female,Heart Disease,,158,88,68,152.7,161.7,Urgent,5,Discharged
+P101016,45,Female,Hypertension,,115,105,75,71.4,155.1,Elective,6,Discharged
+P101017,53,Female,Heart Disease,29.9,104,79,72,110.2,190.9,Emergency,6,Discharged
+P101018,20,Male,Diabetes,35.4,142,81,79,,168.8,Elective,1,Follow-up
+P101019,26,Female,Healthy,29.2,124,99,91,85.6,198.2,Urgent,8,Discharged
+P101020,22,Male,Hypertension,29.3,165,74,68,121.7,203.9,Emergency,13,Follow-up
+P101021,23,Female,Diabetes,27.3,119,65,91,153.9,206.9,Emergency,12,Discharged
+P101022,80,Female,Hypertension,25.4,143,84,79,,193.3,Urgent,4,Discharged
+P101023,78,Female,Kidney Disease,26.2,147,94,106,135.2,171.3,Urgent,1,Discharged
+P101024,77,Female,Healthy,27.7,119,85,82,57.7,222.4,Emergency,11,Discharged
+P101025,22,Female,Kidney Disease,35.6,115,80,77,69.2,193.8,Emergency,12,Follow-up
+P101026,23,Male,Asthma,25.8,141,64,85,117.3,179.2,Urgent,13,Discharged
+P101027,38,Female,Asthma,27.3,138,80,74,110.9,254.2,Urgent,9,Discharged
+P101028,58,Female,,22.7,103,96,56,96.1,193.4,Urgent,7,Follow-up
+P101029,42,Male,Kidney Disease,30.6,108,66,75,173,239.5,Urgent,11,Transferred
+P101030,53,Female,Heart Disease,33.8 kg/m2,82,78,75,115.4,,Elective,10,Discharged
+P101031,30,Female,Hypertension,35.1,139,76,59,129.4,246.9,Urgent,11,Discharged
+P101032,70,Female,Asthma,28,123,73,77,143.6,224.3,Elective,4,Transferred
+P101033,40,Female,Heart Disease,29.9,125,84,53,113.8,198,Elective,13,Transferred
+P101034,22,Female,Diabetes,26.2,98,86,74,194.9,195.6,Elective,1,Discharged
+P101035,71,Male,Hypertension,29.6,108,86,81,81.9,188.7,Elective,2,Discharged
+P101036,83,Male,Hypertension,28.6,119,69,79,92.6,115.7,Elective,10,Discharged
+P101037,19,Female,Healthy,27.3,116,61,73,,225.3,Urgent,9,Discharged
+P101038,49,Male,Hypertension,27.7,130,84,77,162,,Urgent,8,Discharged
+P101039,77,Male,Healthy,29.3,139,75,69,137.7,229.4,Elective,13,Discharged
+P101040,68,Female,Heart Disease,25.5,169,103,78,94.6,193.6,Emergency,13,Discharged
+P101041,79,Male,Healthy,25.8,128,104,79,84.4,223.3,Elective,11,Discharged
+P101042,47,Male,Diabetes,35.5,148,105,67,156.3,145.7,Emergency,3,Discharged
+P101043,44,Male,Kidney Disease,40.6,113,70,81,123.6,153.6,Emergency,2,Discharged
+P101044,69,Male,Heart Disease,21,98,88,81,157.1,103.9,Urgent,2,Discharged
+P101045,29,Female,Hypertension,20.7,122,91,76,110.1,192.9,Elective,9,Transferred
+P101046,35,Female,Hypertension,22.2,99,90,107,128.4,168.6,Urgent,10,Follow-up
+P101047,61,Female,,26.5,128,77,76,121.6,163.7,Elective,12,Discharged
+P101048,66,Female,Hypertension,31.5,114,96,75,92,210.7,Elective,2,Transferred
+P101049,26,Female,Healthy,30,93,81,73,,181.8,Elective,4,Follow-up
+P101050,54,Male,Kidney Disease,27.9,159,83,66,74.1,143.5,Urgent,5,Discharged
+P101051,44,Female,Asthma,29.6,118,63,86,127.8,294.7,Emergency,9,Follow-up
+P101052,54,Female,Heart Disease,,99,89,70,136.4,,Elective,1,Discharged
+P101053,87,Male,Heart Disease,25.8,144,78,71,143.7,156.8,Elective,12,Discharged
+P101054,23,Female,Healthy,26.9,115,87,72,133.3,172.5,Elective,2,Transferred
+P101055,89,Female,Healthy,19.1,148,84,66,107.9,191.4,Urgent,8,Discharged
+P101056,50,Male,Hypertension,21.2,115,83,57,161.7,191.3,Emergency,14,Discharged
+P101057,73,Female,Kidney Disease,21.4,118,80,72,140.6,247.5,Elective,3,Discharged
+P101058,,Female,Hypertension,30.8,134,90,88,156.4,195,Elective,10,Discharged
+P101059,40,M,Healthy,28.2,139,79,80,158.4,268.5,Urgent,8,Discharged
+P101060,73,Male,Kidney Disease,30.1,142,64,97,108,181.6,Emergency,12,Discharged
+P101061,67,Female,Healthy,17.8,126,88,87,124.4,214.2,Emergency,9,Follow-up
+P101062,28,Female,Diabetes,19.6,138,71,84,136.8,236.8,Emergency,12,Discharged
+P101063,68,Female,Asthma,30.3,141,65,101,75.2,243.4,Elective,6,Transferred
+P101064,72,Female,Diabetes,13.1,132,69,77,75.9,247.9,Emergency,3,Discharged
+P101065,45,Male,Healthy,33.1,125,84,79,70.4,187.7,Elective,10,Discharged
+P101066,84,Female,Hypertension,17.9,102,80,78,108.5,197.8,Emergency,14,Follow-up
+P101067,64,Male,Healthy,31.2,139,55,97,101.3,103.8,Elective,7,Discharged
+P101068,42,Female,Kidney Disease,22.6,129,76,78,66.1,190.6,Elective,12,Discharged
+P101069,18,F,Diabetes,32.2,121,95,70,116.8,,Urgent,13,Transferred
+P101070,66,Male,Hypertension,43,151,76,85,108.9,232.1,Emergency,10,Discharged
+P101071,33,Female,Asthma,15.6,102,79,68,149.8,194.7,Emergency,12,Discharged
+P101072,72,Female,Hypertension,30.5,158,94,84,,262.6,Emergency,8,Follow-up
+P101073,55,Male,Diabetes,18,128,91,83,126.6,183.4,Elective,12,Discharged
+P101074,51,Female,Diabetes,29.1,134,93,76,89.7,170.8,Urgent,5,Discharged
+P101075,29,Female,Hypertension,26,121,48,85,132.7,180.2,Emergency,8,Discharged
+P101076,69,Male,Asthma,27.6,98,102,60,112.3,155.3,Emergency,2,Discharged
+P101077,29,Female,Asthma,22.4,125,89,80,104.3,221.7,Elective,3,Discharged
+P101078,48,Female,Diabetes,30.9,134,111,72,84.4,209,Urgent,9,Discharged
+P101079,78,Female,Heart Disease,19.8,140,72,112,97.1,221.2,Urgent,11,Discharged
+P101080,84,Female,Hypertension,33.2,124,60,80,106.3,182.3,Elective,1,Follow-up
+P101081,89,Female,Hypertension,25,89,81,71,137.7,195.8,Emergency,1,Transferred
+P101082,86,Male,Healthy,20,100,78,61,128.4,115.2,Elective,1,Discharged
+P101083,58,Female,Hypertension,35,165,89,94,,212.3,Elective,8,Discharged
+P101084,32,Male,Heart Disease,26.7,350,94,74,133.6,201.8,Elective,5,Discharged
+P101085,78,Female,Kidney Disease,36.5,154,80,69,125.6,156.2,Elective,1,Discharged
+P101086,75,Female,Heart Disease,33.1,111,78,82,102.2,194,Elective,12,Discharged
+P101087,89,Female,Asthma,23,125,87,86,78.8,188.2,Urgent,8,Transferred
+P101088,64,Male,Diabetes,26.6,139,78,86,93.8,265,Emergency,1,Discharged
+P101089,28,,Diabetes,27.6,113,77,78,89.6,157.7,Emergency,10,Follow-up
+P101090,54,Female,Diabetes,34.6,157,93,80,30.1,210.6,Emergency,13,Follow-up
+P101091,50,Male,Healthy,29.2,129,96,81,79.7,156.6,Elective,6,Discharged
+P101092,78,Male,Healthy,27.9,136,94,82,163.3,176.8,Elective,14,Discharged
+P101093,46,Female,Diabetes,26,123,79,83,123.8,208.5,Urgent,6,Discharged
+P101094,41,Male,Hypertension,26.7,140,55,91,100,190,Elective,2,
+P101095,23,Female,Hypertension,33.5,156,79,79,,197.8,Elective,2,Transferred
+P101096,78,Female,Asthma,27,126,72,68,49.5,210.6,Urgent,1,Discharged
+P101097,72,Female,Asthma,25,159,79,76,121,179.2,Urgent,5,Discharged
+P101098,20,Female,Asthma,24.2,117,73,87,152.9,231.6,Urgent,6,Follow-up
+P101099,49,Female,Kidney Disease,24.2,142,81,57,108.1,,Elective,7,Follow-up
+P101100,52,Male,Hypertension,20,137,69,57,,194.3,Emergency,7,Discharged
+P101101,51,Female,Asthma,23.2,109,66,89,98.8,211.7,Urgent,13,Follow-up
+P101102,84,Male,,34.5,132,96,96,152.9,206.6,Elective,1,Discharged
+P101103,28,Male,Hypertension,26,128,69,63,120.3,222.5,Emergency,13,Discharged
+P101104,40,,Kidney Disease,30.5,113,81,79,66.6,210,Elective,4,Discharged
+P101105,31,Male,Diabetes,,134,92,73,187.8,215.8,Emergency,14,Discharged
+P101106,35,Male,Healthy,29.8,131,92,75,71.9,185.6,Urgent,2,Discharged
+P101107,83,Male,,26.2,127,91,82,104.2,157.4,Elective,2,Discharged
+P101108,85,Female,Kidney Disease,24.6,127,85,62,78.8,143.7,Urgent,2,Discharged
+P101109,21,Female,Heart Disease,,126,90,65,78.8,134.5,Elective,5,Follow-up
+P101110,63,Female,Hypertension,24.5,121,97,74,,265,Emergency,14,Discharged
+P101111,34,Female,Healthy,16.4,131,86,76,132.4,113.9,Elective,7,Discharged
+P101112,31,Female,Heart disease,31.6,116,59,64,153.3,243.4,Elective,3,Discharged
+P101113,39,Male,Heart Disease,28.2,176,75,87,99.6,166.8,Emergency,9,Discharged
+P101114,31,Female,Healthy,25.4,103,89,73,79.7,243.1,Urgent,8,Discharged
+P101115,53,Male,Hypertension,22.2,117,73,73,127.3,114.3,Emergency,10,Discharged
+P101116,89,Female,Asthma,19.7,119,100,81,128.3,189.1,Urgent,11,Discharged
+P101117,60,,Healthy,28.1,165,80,76,119.7,253.3,Urgent,12,Follow-up
+P101118,70,Female,Hypertension,35.1,104,82,88,120.8,225.1,Emergency,3,Discharged
+P101119,53,Female,Heart Disease,28,136,94,67,108.4,185.2,Emergency,7,Discharged
+P101120,19,Female,Kidney Disease,20.1,132,79,61,115.1,124.2,Emergency,9,Transferred
+P101121,24,Female,Healthy,28.1,134,83,74,106.2,147.7,Urgent,8,Follow-up
+P101122,37,Female,,26.7,150,92,79,146.2,250.8,Emergency,14,Discharged
+P101123,35,Female,hypertension,,150,63,63,183.3,184.8,Elective,14,Follow-up
+P101124,78,Female,Kidney Disease,30,120,78,61,117.7,195.3,Elective,12,Discharged
+P101125,78,Female,Diabetes,12.1,131,91,80,111.8,208.8,Emergency,4,Discharged
+P101126,79,Female,Heart Disease,29.7,94,82,69,120.2,148.5,Urgent,8,Discharged
+P101127,63,Female,Heart Disease,22,130,99,61,90.9,213.5,Urgent,12,Discharged
+P101128,58,Female,Healthy,19.9,114,62,90,136.5,182.1,Emergency,4,Transferred
+P101129,64,Female,Kidney Disease,26.1,125,61,70,126.1,209.2,Urgent,10,Discharged
+P101130,47,Female,Healthy,29.1,98,90,92,98.5,176,Urgent,4,Transferred
+P101131,66,Male,Asthma,18.8,135,91,78,140.9,138.2,Urgent,2,Transferred
+P101132,75,Male,Heart Disease,30.5,97,79,82,112.6,181.8,Emergency,4,Discharged
+P101133,72,Male,Heart Disease,30.8,131,86,75,81,222.3,Emergency,13,Discharged
+P101134,62,Female,Heart Disease,27.2,106,90,46,123.3,213,Emergency,14,Discharged
+P101135,22,Female,Diabetes,22.7,113,71,64,119.6,199.2,Elective,12,Follow-up
+P101136,70,Female,Heart Disease,22.1,149,73,76,142.7,232.1,Urgent,4,
+P101137,44,Male,Healthy,32.1,139,83,82,138.6,190.3,Urgent,11,Follow-up
+P101138,71,Male,Healthy,19.4,149,92,57,108.5,200.1,Urgent,4,Discharged
+P101139,56,Male,Healthy,32.3,156,67,77,96.9,179.8,Elective,2,Discharged
+P101140,81,Male,Hypertension,26.2,114,79,65,112.1,234.4,Elective,4,Follow-up
+P101141,42,,Heart Disease,26.5,155,78,81,123.6,209.1,Emergency,2,Discharged
+P101142,85,Male,Diabetes,18.5,102,86,78,127.5,176.8,Emergency,9,Discharged
+P101143,78,Male,Hypertension,26.3,141,81,87,121.6,,Emergency,10,Discharged
+P101144,41,Female,Heart Disease,30.1,119,74,91,109.1,240,Emergency,1,Follow-up
+P101145,52,Male,Hypertension,20.3,111,96,84,143.9,169.7,Urgent,2,Transferred
+P101146,56,Female,Diabetes,29.5,139,75,88,90.4,200.7,Elective,7,Discharged
+P101147,73,Male,Healthy,27.4,145,77,74,191.3,287.4,Urgent,2,Discharged
+P101148,67,Male,Heart Disease,23.8,144,62,112,136.4,228.5,Emergency,12,Discharged
+P101149,79,Female,Hypertension,31.3,132,72,63,75.9,259.2,Urgent,6,Discharged
+P101150,44,Male,Hypertension,16,130,87,72,117.9,177.6,Urgent,6,Discharged
+P101151,54,M,Heart Disease,28.7,137,85,89,136.7,238.7,Urgent,1,Discharged
+P101152,49,,Heart Disease,35.1,133,88,87,100.8,199,Elective,10,Transferred
+P101153,83,Male,Heart Disease,34.2,138,88,84,64.2,211.9,Elective,11,Discharged
+P101154,39,Male,Asthma,28.9,132,106,86,78.7,,Elective,11,Transferred
+P101155,60,Male,Diabetes,25.5,143,72,53,129.3,187.4,Elective,8,Discharged
+P101156,26,Female,Kidney Disease,,99,62,97,55.9,198.7,Emergency,4,Discharged
+P101157,79,Female,Diabetes,25.5,126,68,76,65.6,163.7,Emergency,2,Discharged
+P101158,45,Female,Heart Disease,29.7,103,73,93,129.2,231.8,Elective,5,Discharged
+P101159,42,Female,Hypertension,23,133,69,54,104.9,176.7,Emergency,8,Discharged
+P101160,59,Female,Heart Disease,30.8,158,82,81,89.7,236.9,Emergency,2,Follow-up
+P101161,53,Female,Hypertension,37.7,119,96,71,96.2,135.3,Emergency,1,Discharged
+P101162,79,Female,Healthy,26.7,130,99,85,,,Elective,4,Discharged
+P101163,56,Female,Hypertension,20.3,142,87,82,127.5,173.5,Urgent,1,Follow-up
+P101164,55,Male,Asthma,20.3,91,107,82,86.2,225.8,Elective,1,Discharged
+P101165,,Female,Hypertension,30.9,119,77,65,94.9,197.5,Emergency,7,Discharged
+P101166,19,Male,Diabetes,26.7,135,61,77,123.1,177.7,Elective,11,Discharged
+P101167,46,Female,Hypertension,31.4,76,94,76,,183.3,Elective,7,
+P101168,89,Female,Heart Disease,24.3,110,59,84,89.5,165.7,Elective,2,Discharged
+P101169,84,Female,Heart Disease,31.2,148,72,90,48.3,229.8,Elective,5,Discharged
+P101170,63,Female,Kidney Disease,26.2,146,87,80,123.8,158.2,Elective,1,Discharged
+P101171,63,Female,Healthy,23.3,135,80,63,114.5,187.9,Emergency,9,Discharged
+P101172,46,Female,Kidney Disease,25,144,79,79,95.4,211.1,Urgent,4,Follow-up
+P101173,30,Female,,21,132,67,109,78.8,259.3,Elective,6,Discharged
+P101174,18,F,Healthy,36.9,138,81,98,112.4,197.6,Emergency,13,Discharged
+P101175,42,Male,Heart Disease,26.5,122,93,42,127.4,188.8,Emergency,9,Follow-up
+P101176,40,Female,Asthma,30.2,130,81,79,115.1,208.4,Urgent,11,Discharged
+P101177,31,Male,Kidney Disease,24.3,117,71,89,164.4,119.2,Elective,5,Follow-up
+P101178,36,Female,Asthma,21.7,151,66,76,134.6,152.5,Emergency,14,Transferred
+P101179,19,Male,Kidney Disease,25.8,155,71,72,108.6,183.7,Elective,11,Discharged
+P101180,61,Male,Healthy,32.5,153,86,75,135.6,170.9,Elective,8,Follow-up
+P101181,84,Male,Diabetes,24.4,121,85,85,113.6,137.2,Urgent,9,Discharged
+P101182,67,,Healthy,22.6,111,71,64,113.4,230.6,Elective,9,Discharged
+P101183,,Female,Heart Disease,27.8,151,54,92,153.5,207.9,Urgent,3,Discharged
+P101184,48,Female,Kidney Disease,,138,86,77,83.3,203.3,Elective,4,Discharged
+P101185,40,Female,Healthy,35.2,134,70,67,112.7,171.6,Urgent,10,Discharged
+P101186,28,Male,Diabetes,28.8,117,89,91,150.1,201,Emergency,7,Discharged
+P101187,61,Male,Diabetes,null,136,72,59,121.9,217.5,Elective,11,Discharged
+P101188,58,Female,Diabetes,30.6,108,69,71,100.2,,Urgent,8,Transferred
+P101189,18,Male,Heart Disease,21.2,139,83,71,57.4,214.9,Emergency,1,Follow-up
+P101190,47,Female,Diabetes,22.2,153,109,104,39.3,167.7,Elective,10,Follow-up
+P101191,38,Male,Healthy,21.6,157,90,70,178.4,201.7,Elective,9,Discharged
+P101192,30,Male,Heart Disease,20.3,141,83,52,,241.4,Urgent,6,Discharged
+P101193,68,Female,Healthy,31,103,85,71,93.3,244.8,Urgent,12,Discharged
+P101194,55,,Hypertension,28.5,132,60,83,,248.4,Emergency,5,Discharged
+P101195,63,Male,Heart Disease,27.4,167,68,87,81.7,208.9,Emergency,2,Discharged
+P101196,69,Female,Diabetes,14,112,51,105,101.4,199.2,Urgent,2,Discharged
+P101197,88,Female,Kidney Disease,,127,102,95,81.9,180.9,Emergency,13,Follow-up
+P101198,75,Female,Diabetes,22.5,153,99,80,66.8,129.3,Elective,6,Discharged
+P101199,62,Male,Diabetes,37.3,139,86,67,44.6,146.9,Urgent,6,Transferred
+P101200,81,Female,Hypertension,19.8,173,83,97,60.9,191.6,Urgent,5,Follow-up
+P101201,52,Male,Healthy,22.9,115,62,74,144.7,193.9,Urgent,11,Discharged
+P101202,88,Male,Diabetes,16,110,78,70,80.4,251.7,Emergency,9,Discharged
+P101203,72,Female,Asthma,28.8,150,103,73,129.1,248,Emergency,13,Discharged
+P101204,64,Female,Healthy,21.5,106,83,63,,171.9,Emergency,13,Follow-up
+P101205,83,Male,Healthy,21.6,124,74,72,112.5,229.1,Urgent,14,Discharged
+P101206,55,Male,Diabetes,,127,60,75,102.4,179.9,Emergency,5,Discharged
+P101207,69,Female,Diabetes,30.9,147,98,87,116.3,223.9,Elective,9,Follow-up
+P101208,38,Female,Heart Disease,30.6,139,80,73,,228.6,Urgent,5,Discharged
+P101209,87,Female,Hypertension,36.1,136,60,63,150.5,245.2,Elective,10,Discharged
+P101210,62,Male,Healthy,23.6,121,70,59,,179.3,Urgent,11,Discharged
+P101211,74,Female,Hypertension,28.1,150,66,81,158.4,236.5,Elective,4,Discharged
+P101212,51,Male,Heart Disease,20.6,200,79,79,43.1,126.8,Elective,13,Transferred
+P101213,80,Female,Diabetes,25.3,140,83,71,98,247.3,Urgent,5,Discharged
+P101214,23,,Heart Disease,24.4,130,75,72,112.1,197,Elective,14,Discharged
+P101215,26,Female,Diabetes,29.3,105,90,83,126.8,197.9,Emergency,12,Discharged
+P101216,54,Female,Asthma,32.1,117,82,95,,120.6,Elective,1,Discharged
+P101217,,Male,Diabetes,32,124,94,69,56.2,183.2,Urgent,6,Discharged
+P101218,76,Male,Kidney Disease,22.8,118,77,79,153.8,249.5,Urgent,6,Follow-up
+P101219,49,Female,Asthma,32,128,118,89,94.1,181.8,Emergency,12,Discharged
+P101220,64,Female,Diabetes,26.8,160,74,69,64.4,225.1,Emergency,11,Discharged
+P101221,57,Female,Diabetes,,150,70,78,76.7,199.3,Elective,1,Follow-up
+P101222,87,Female,Hypertension,23.5,125,69,78,124.5,238.4,Urgent,12,Follow-up
+P101223,65,Female,Diabetes,24.2,106,78,62,85.7,205.3,Elective,4,Discharged
+P101224,48,Male,Hypertension,,152,60,80,119.7,162.6,Elective,6,Follow-up
+P101225,87,Female,Kidney Disease,28.5,127,85,78,80.7,200.1,Urgent,3,Discharged
+P101226,25,Male,Asthma,27.9,97,58,85,56.2,258.8,Elective,3,Discharged
+P101227,88,Female,Diabetes,25.7,141,83,64,157.6,216.9,Urgent,8,Discharged
+P101228,29,Female,Heart Disease,39.2,146,65,78,124.7,193.6,Elective,2,Discharged
+P101229,38,Male,Hypertension,33.5,84,76,95,101.3,283.7,Urgent,2,Transferred
+P101230,77,Female,Kidney Disease,23.4,113,88,103,95.3,242.1,Emergency,12,Transferred
+P101231,70,Male,Diabetes,25.6,126,109,93,158.9 mg/dL,229,Urgent,5,Discharged
+P101232,87,Female,Healthy,,141,68,64,130.9,210.1,Urgent,10,Discharged
+P101233,71,Male,Healthy,27.7,119,79,83,148.7,225.8,Emergency,14,Follow-up
+P101234,63,Male,Diabetes,23.5,113,72,72,93.3,227,Emergency,1,Discharged
+P101235,42,Male,Diabetes,29.2,141,71,81,,,Urgent,12,Discharged
+P101236,18,Female,Hypertension,34.3,120,72,69,124.9,213,Emergency,2,Discharged
+P101237,26,Female,Healthy,20.4,138,91,57,94.4,191.9,Elective,11,Discharged
+P101238,39,Female,Heart Disease,21.4,108,75,74,108.9,179,Emergency,5,Discharged
+P101239,20,Female,Asthma,,104,108,87,93.3,190.6,Elective,2,Discharged
+P101240,54,Female,Healthy,24.8,142,86,81,124.8,138.9,Urgent,4,Discharged
+P101241,73,Female,Healthy,37,133,69,83,69.7,129.4,Elective,6,Discharged
+P101242,87,Female,Heart Disease,32,145,77,81,130.3,245.4,Emergency,11,Discharged
+P101243,53,Female,Heart Disease,31.7,118,71,83,121.9,215.6,Elective,10,Discharged
+P101244,81,Female,,25.7,114,91,84,105.5,106.3,Emergency,11,Discharged
+P101245,88,Female,Hypertension,25.6,152,61,75,unknown,176.1,Elective,1,Discharged
+P101246,79,Female,Healthy,19.7,101,65,79,100.3,231.5,Emergency,14,Follow-up
+P101247,51,Male,Diabetes,30.9,151,74,99,1500,187.4,Elective,7,Transferred
+P101248,41,Female,Diabetes,29.5,152,89,80,129.4,245.3,Emergency,2,Discharged
+P101249,88,Female,Healthy,33.4,143,96,79,130.8,237.9,Emergency,14,Discharged
+P101250,35,Female,Hypertension,,116,98,79,95.8,146.4,Emergency,12,Discharged
+P101251,47,Male,Diabetes,26.3,113,87,75,93,,Urgent,2,Discharged
+P101252,23,Female,Diabetes,27.9,124,80,73,,181,Urgent,7,Discharged
+P101253,75,Male,Heart Disease,31.5,105,91,81,94.3,145.2,Urgent,13,Follow-up
+P101254,64,Male,Healthy,19.6,111,67,72,160.8,142.7,Urgent,10,Discharged
+P101255,24,Female,Diabetes,30.7,140,59,76,122.1,167.4,Elective,3,Discharged
+P101256,33,Male,Diabetes,26.9,140,86,69,112.5,173.6,Emergency,10,Discharged
+P101257,57,Male,Heart Disease,21.7,109,69,79,82.2,208.8,Urgent,3,Discharged
+P101258,56,Female,Kidney Disease,16.6,140,80,85,135.6,237.7,Urgent,5,Discharged
+P101259,75,Female,Hypertension,26.3,136,82,75,,217.5,Elective,3,Discharged
+P101260,37,Male,Kidney Disease,34.2,155,84,54,91.1,226.5,Emergency,10,Discharged
+P101261,84,Male,Kidney Disease,35.4,138,92,85,136.7,187.9,Elective,14,Discharged
+P101262,50,,Hypertension,28.8,147,91,79,124.4,220.9,Elective,1,Discharged
+P101263,77,Female,Healthy,36.8,137,83,66,31.9,192.4,Urgent,9,Discharged
+P101264,35,Male,Asthma,26.8,146,76,87,107,181.2,Emergency,4,Follow-up
+P101265,20,Female,Heart Disease,31.8,105,82,61,116,270.1,Elective,11,Transferred
+P101266,21,Male,Heart Disease,24.7,126,74,91,101.1,109.4,Urgent,2,Discharged
+P101267,44,Female,Healthy,24.4,127,79,77,117.1,126.8,Urgent,6,
+P101268,86,,Healthy,23.6,124,112,51,54.1,212.5,Emergency,3,Transferred
+P101269,21,,Healthy,16.7,136,83,80,21.4,187.9,Elective,13,Discharged
+P101270,44,Male,Kidney Disease,33.4,139,86,73,80.8,,Elective,2,Discharged
+P101271,25,Male,Heart Disease,23.8,135,73,71,121,null,Elective,9,Discharged
+P101272,85,Male,Healthy,23,125,93,69,8.8,162.9,Emergency,2,Discharged
+P101273,66,Male,Healthy,21.1,115,90,76,85,231.9,Emergency,9,Follow-up
+P101274,72,Male,Hypertension,26,148,90,72,50.5,244.1,Emergency,11,Discharged
+P101275,69,Female,Diabetes,35.8,134,84,56,104.2,260.3,Urgent,11,Discharged
+P101276,65,Male,Hypertension,37.5,110,93,93,174.7,137.6,Elective,1,Discharged
+P101277,,Female,diabetes,18.7,125,96,75,105.1,146,Emergency,11,Transferred
+P101278,18,Male,Hypertension,25.2,97,84,69,108.6,143.4,Urgent,5,Discharged
+P101279,80,Male,Healthy,21.8,129,80,64,138.9,247,Elective,10,Discharged
+P101280,71,Female,Diabetes,31.9,124,92,87,112.7,213.9,Elective,14,Discharged
+P101281,71,Female,Hypertension,28.4,118,70,62,105.1,201,Emergency,2,Discharged
+P101282,46,Female,Asthma,23.8,157,72,80,141.7,206.7,Elective,6,Discharged
+P101283,75,Male,Diabetes,27.4,107,80,71,127.1,195.8,Elective,13,Discharged
+P101284,45,Female,Kidney Disease,24.6,141,60,72,121.2,155.4,Elective,2,Discharged
+P101285,21,Female,Diabetes,35.1,167,91,65,107.6,217.5,Elective,4,Discharged
+P101286,83,Male,Kidney Disease,29.7,147,69,71,100.9,190.9,Elective,8,Discharged
+P101287,34,Male,Hypertension,30.3,127,75,78,141.3,,Urgent,14,Discharged
+P101288,25,Female,Kidney Disease,13.7,108,78,81,101.2,219.8,Urgent,5,Discharged
+P101289,62,Female,Asthma,26.7,103,81,69,151.4,181.8,Elective,6,Discharged
+P101290,34,Male,Diabetes,37.4,121,77,77,78.5,206.6,Emergency,12,Discharged
+P101291,79,Male,Diabetes,33.6,116,80,89,157.9,193.3,Emergency,2,
+P101292,49,Male,Diabetes,17.8,115,80,58,null,231.9,Emergency,5,Discharged
+P101293,18,Female,Asthma,25.4,122,76,78,,206.4,Emergency,5,Discharged
+P101294,86,Female,Healthy,21,126,72,67,128.3,164.4,Elective,6,
+P101295,55,Female,DIABETES,35.6,137,94,65,91.2,210.2,Emergency,9,Discharged
+P101296,36,Male,Heart Disease,28.2,106,56,81,113.1,211.5,Emergency,4,Discharged
+P101297,66,Female,Asthma,23.2,116,79,71,,217.4,Urgent,6,Follow-up
+P101298,56,,Heart Disease,27.2,125,75,63,107.7,237.4,Emergency,13,Discharged
+P101299,20,Male,Asthma,14,124,86,94,142.1,174.6,Urgent,12,Discharged
+P101300,72,FEMALE,Heart Disease,21.6,161,64,89,128.6,223.4,Emergency,14,Follow-up
+P101301,46,Male,,27.2,132,75,55,76,132.5,Elective,10,Discharged
+P101302,68,Female,,31.2,99,80,60,77.8,193.4,Emergency,9,Transferred
+P101303,82,Female,Hypertension,17.3,136,94,85,120.7,187.6,Elective,3,Discharged
+P101304,61,Female,Diabetes,25.1,138,85,75,123,253,Emergency,3,Discharged
+P101305,66,Female,Diabetes,32,126,67,96,90.4,192.1,Emergency,8,Follow-up
+P101306,36,Female,Heart Disease,19.7,106,75,85,162.9,221.1,Urgent,6,Discharged
+P101307,35,Female,Hypertension,,160,92,82,138,131.1,Urgent,12,Follow-up
+P101308,47,Male,Kidney Disease,27.3,109,67,66,92,184.6,Elective,1,Discharged
+P101309,79,Male,Asthma,35.6,140,80,84,88.9,165.8,Urgent,13,Discharged
+P101310,55,Male,Heart Disease,25.8,132,81,63,104.7,292.1,Urgent,3,Discharged
+P101311,43,Female,Healthy,26.1,139,76,94,101.4,172.7,Urgent,6,Discharged
+P101312,74,Female,Hypertension,31.3,159,113,83,152.2,200.8,Urgent,5,Discharged
+P101313,79,Female,Healthy,20.4,138,76,68,143.5,202.8,Emergency,13,Follow-up
+P101314,82,Female,Diabetes,25.9,118,86,88,113.1,137.6,Emergency,11,Discharged
+P101315,39,Female,Asthma,24.7,148,72,105,133.7,178,Elective,1,Follow-up
+P101316,69,Female,diabetes,26.3,117,87,75,138.3,213.4,Elective,12,Discharged
+P101317,60,Male,Healthy,31.2,131,91,85,113.9,,Urgent,10,Discharged
+P101318,50,Female,Healthy,29.8,105,74,73,124.9,110.6,Emergency,1,Discharged
+P101319,46,Male,Hypertension,23.3,109,80,79,131,176.5,Emergency,11,Discharged
+P101320,26,Female,Healthy,27.7,129,70,60,127.6,236.8,Emergency,1,Discharged
+P101321,37,Female,Heart Disease,34.5,135,67,78,87.1,220.4,Urgent,6,Follow-up
+P101322,57,Female,Asthma,,97,93,79,90.3,244.3,Urgent,3,Follow-up
+P101323,81,Female,Diabetes,27.7,137,74,100,102.8,160.5,Urgent,1,Discharged
+P101324,80,Female,Hypertension,26,113,52,56,89.4,246.7,Urgent,8,Discharged
+P101325,31,Male,Heart Disease,26.7,151,102,75,64.9,196.3,Urgent,10,Discharged
+P101326,66,Female,Diabetes,18.8,122,71,93,133.6,258.5,Elective,7,Discharged
+P101327,24,Female,Healthy,34.1,108,78,75,123.1,198.1,Elective,5,Discharged
+P101328,66,Male,Healthy,23.1,129,101,76,69.1,120.2,Emergency,8,Discharged
+P101329,42,Female,Kidney Disease,32.1,112,79,68,104.3,230.3,Elective,3,Discharged
+P101330,50,Male,Diabetes,23.9,151,79,67,106.1,181.1,Emergency,1,Discharged
+P101331,69,Female,Kidney Disease,23.9,128,66,56,117.8,183.7,Urgent,3,
+P101332,48,Male,Diabetes,33.1,125,61,70,,142.8,Elective,1,Discharged
+P101333,76,Female,Heart Disease,32,139,79,66,68.7,259.6,Elective,11,Follow-up
+P101334,56,Female,Healthy,28,110,85,79,128.6,178.2,Elective,9,Discharged
+P101335,89,Male,Diabetes,30.8,105,85,69,62.9,257.9,Urgent,3,Discharged
+P101336,63,Male,Diabetes,25.6,135,75,72,,181.6,Urgent,8,Discharged
+P101337,39,Female,Diabetes,27,108,81,73,101.6,162.7,Elective,7,Follow-up
+P101338,73,Male,Heart Disease,23.7,108,59,77,108.1 mg/dL,248.1,Urgent,2,
+P101339,47,Female,Healthy,31.5,143,87,72,120.1,195.2,Urgent,14,Discharged
+P101340,56,Female,Diabetes,23.5,137,83,65,163.2,195.6,Urgent,14,Discharged
+P101341,27,Female,Diabetes,34.4,105,105,79,60.8,149.3,Urgent,11,Discharged
+P101342,26,Male,Heart Disease,25.4,117,81,91,140.1,180.6,Emergency,12,Discharged
+P101343,59,Female,Hypertension,27.1,112,70,80,31.6,214.3,Elective,8,Discharged
+P101344,31,Male,Healthy,30.8,160,80,71,,148.6,Emergency,12,Transferred
+P101345,89,Female,Kidney Disease,27.1,144,77,77,46.6,177.5,Emergency,8,Follow-up
+P101346,79,Male,Healthy,25.5,120,86,53,190,182,Elective,3,Discharged
+P101347,68,Male,Kidney Disease,26.8,138,81,76,99.5,200.5,Emergency,3,Discharged
+P101348,70,Female,Heart Disease,31.5,104,66,73,153.3,254.2,Emergency,12,Transferred
+P101349,60,Female,Healthy,,116,61,67,146.7,,Urgent,7,Discharged
+P101350,22,Female,Diabetes,26.4,130,84,69,98,171.8,Emergency,11,Transferred
+P101351,46,Male,Diabetes,27.1,136,98,73,100.5,302.4,Elective,3,Discharged
+P101352,53,Female,Asthma,31.3,126,82,90,85.2,181.5,Urgent,7,Discharged
+P101353,83,Female,Diabetes,26.5,132,91,91,137.2,190.8,Emergency,2,Discharged
+P101354,33,Female,Kidney Disease,36,129,93,67,98.4,184.4,Elective,4,Discharged
+P101355,53,M,Healthy,26.2,125,84,72,85.8,187.5,Urgent,2,Discharged
+P101356,42,Female,Kidney Disease,25.8,123,71,72,129.2,201,Urgent,3,Follow-up
+P101357,27,Female,Hypertension,26.1,120,83,88,83.3,233,Urgent,9,Discharged
+P101358,25,Male,Heart Disease,20.4,132,95,80,101.5,213.4,Elective,1,Discharged
+P101359,44,Female,Healthy,21.8,135,87,79,115.4,238.9,Urgent,3,Discharged
+P101360,23,Male,Hypertension,24.3,132,90,84,91.4,237.7,Elective,10,Discharged
+P101361,22,Female,Heart Disease,32.7,107,75,71,96.3,205.9,Elective,3,Discharged
+P101362,43,Female,Asthma,26.8,110,79,94,161.1,212.3,Urgent,8,Discharged
+P101363,32,Male,Kidney Disease,24.6,135,80,78,105.5,240.1,Urgent,13,Discharged
+P101364,57,Male,Healthy,33.1,154,80,68,100.5,155.8,Elective,11,Discharged
+P101365,19,Male,Diabetes,34.8,131,95,75,106.4,292.9,Urgent,2,Discharged
+P101366,,,Heart Disease,33.3,121,53,93,126.5,178.5,Elective,3,Discharged
+P101367,50,Female,Asthma,22.7,132,81,73,78.9,184.7,Emergency,10,Discharged
+P101368,87,Female,diabetes,24.5,108,80,89,125.7,151.9,Elective,5,Follow-up
+P101369,63,Female,Heart Disease,36.1,152,65,70,120.2,153.1,Urgent,6,Transferred
+P101370,81,Female,Hypertension,,131,89,69,54.8,235,Elective,7,Follow-up
+P101371,42,Female,Diabetes,25.7,116,72,86,169.4,284.3,Elective,9,Follow-up
+P101372,50,Female,Heart Disease,30.6,125,77,68,,176.4,Urgent,7,Discharged
+P101373,48,Female,Diabetes,32,119,103,88,86.4,211.2,Urgent,1,Discharged
+P101374,81,Female,Asthma,24.1,152,93,82,76.1,,Elective,2,Discharged
+P101375,87,Female,Diabetes,28.1,124,88,68,119.3,,Urgent,1,Discharged
+P101376,87,Male,Healthy,31.6,131,86,77,66.4,282.3,Elective,4,Follow-up
+P101377,72,Male,Diabetes,21.2,138,79,71,155.7,255.8,Elective,12,Discharged
+P101378,54,Female,Kidney Disease,27.1,115,105,82,97,188.9,Urgent,14,Discharged
+P101379,56,Male,Diabetes,21.4,131,91,101,163.9,218.1,Emergency,7,Discharged
+P101380,88,Male,Heart Disease,,133,72,74,85.6,221.9,Emergency,1,Follow-up
+P101381,38,Female,Hypertension,24.2,100,64,84,108.4,197.2,Emergency,1,Discharged
+P101382,42,Female,Hypertension,29.4,133,88,78,152.6,156.4,Urgent,12,Discharged
+P101383,82,Female,Heart Disease,25.4,127,80,78,101.7,167.6,Emergency,5,Discharged
+P101384,45,Female,Healthy,23.8,130,64,76,120.7,241.6,Urgent,13,Discharged
+P101385,34,Male,Kidney Disease,27.3,129,86,68,147,245.5,Urgent,8,Discharged
+P101386,58,Male,Hypertension,21.3,133,78,82,94.2,190.1,Urgent,13,Discharged
+P101387,41,Female,Diabetes,29.1,152,87,75,71.6,207.9,Urgent,2,Discharged
+P101388,82,Male,Healthy,32.7,107,86,67,65.3,243.5,Urgent,13,Discharged
+P101389,83,Female,Asthma,26.6,122,74,90,130.7,133.2,Emergency,8,Discharged
+P101390,40,Male,Hypertension,26,140,89,79,124.4,181,Urgent,7,Follow-up
+P101391,56,Male,Healthy,28.9,137,75,75,146,274.7,Emergency,8,Discharged
+P101392,88,Female,Heart Disease,,136,76,94,103.2,209.4,Elective,5,Discharged
+P101393,71,Female,Asthma,29.7,178,75,56,66.2,155.1,Urgent,9,Discharged
+P101394,33,Male,Hypertension,42.5,139,95,93,36.7,202.5,Emergency,11,Follow-up
+P101395,60,Male,Heart Disease,26.4,148,78,67,203.8,236.8,Emergency,12,Discharged
+P101396,62,Female,Diabetes,26.4,122,97,81,128.9,101.2,Urgent,14,Discharged
+P101397,65,Female,Healthy,30.7,110,102,71,116.4,204.7,Emergency,6,Follow-up
+P101398,19,Female,Diabetes,35.2,122,72,67,120.9,183.8,Emergency,11,Discharged
+P101399,39,Male,Healthy,31.9,141,46,94,,135.6,Emergency,13,Discharged
+P101400,,Male,Healthy,16.2,135,250,100,86.6,,Emergency,1,Discharged
+P101401,35,Male,Healthy,29.8,135,77,75,167.8,192.8,Elective,7,Discharged
+P101402,,Male,Diabetes,39.9,124,71,82,133.1,197.1,Urgent,10,Follow-up
+P101403,41,Male,Hypertension,30.1,121,74,79,87.6,184.8,Elective,7,Discharged
+P101404,30,Male,Heart Disease,,125,76,99,72.7,159.2,Emergency,2,Follow-up
+P101405,29,Female,Asthma,28.4,141,97,300,95.5,142.7,Urgent,10,Follow-up
+P101406,42,Male,Kidney Disease,20.6,143,83,83,101.9,171.8,Elective,6,Discharged
+P101407,80,Female,Hypertension,33.2,110,96,69,177.6,230.7,Emergency,9,Discharged
+P101408,18,Female,Kidney Disease,22.2,142,87,50,106,206.9,Elective,1,Discharged
+P101409,38,Male,Diabetes,27.4,116,77,74,73.9,195.4,Emergency,1,Transferred
+P101410,22,Male,Hypertension,22.7,136,76,100,110.1,158.5,Elective,9,Discharged
+P101411,58,Male,Diabetes,24.3,125,88,70,120.5,183.8,Urgent,14,Discharged
+P101412,36,Female,Healthy,34.4,156,91,87,71,226,Elective,9,Follow-up
+P101413,75,Female,Diabetes,,120,93,92,124.9,217.2,Urgent,14,Discharged
+P101414,60,Female,Hypertension,24.2,131,78,78,150.7,179.9,Urgent,12,Follow-up
+P101415,74,Female,Healthy,21.3,139,83,79,116.4,98.8,Elective,4,Discharged
+P101416,63,Female,Heart Disease,17.6,112,88,57,86.5,172.4,Urgent,2,Discharged
+P101417,49,Female,Diabetes,20.7,127,76,69,95.1,179.7,Urgent,8,Discharged
+P101418,79,Female,Diabetes,27.6,123,67,89,58.9,163.5,Elective,9,Discharged
+P101419,52,Male,Heart Disease,31.9,119,71,79,107.7,182.3,Urgent,11,Discharged
+P101420,86,Female,Hypertension,,120,78,82,121.9,229,Elective,8,Discharged
+P101421,89,,Diabetes,34.9,148,89,80,null,196.6,Urgent,13,Discharged
+P101422,60,Male,Asthma,23.4,117,96,104,174.1,235.6,Emergency,12,Follow-up
+P101423,66,Female,Hypertension,25.8,138,65,73,137.4,140.7,Elective,9,Discharged
+P101424,36,Male,Asthma,21.6,134,74,97,54.6,186.4,Emergency,8,Discharged
+P101425,76,Male,Hypertension,32,103,77,80,55.3,,Emergency,1,Discharged
+P101426,66,Female,Diabetes,37.5,137,91,98,80.5,181.8,Elective,11,Discharged
+P101427,999,Male,Diabetes,18.2,103,75,63,,158.3,Emergency,10,Discharged
+P101428,37,,Hypertension,25.3,139,76,80,,246.7,Emergency,13,Discharged
+P101429,,Male,Diabetes,33.3,119,64,73,164,213.6,Urgent,2,Discharged
+P101430,51,Male,Hypertension,19.8,128,87,80,112.3,236.6,Emergency,3,Discharged
+P101431,31,Male,Kidney Disease,29.8,105,79,93,105.3,181.7,Urgent,10,Discharged
+P101432,30,Male,Healthy,33.1,130,73,83,72.1,159.3,Emergency,7,
+P101433,58,Female,Hypertension,27.4,145,78,93,123.2,158,Elective,9,Discharged
+P101434,41,Male,Asthma,29.8,113,95,70,,208.1,Emergency,7,Transferred
+P101435,,Male,Heart Disease,,117,69,68,104.5,266.8,Emergency,9,Discharged
+P101436,48,Male,Healthy,36.7,136,71,78,163.8,213.7,Urgent,10,Transferred
+P101437,65,Male,Hypertension,26.7,137,96,78,108,183.8,Emergency,3,Transferred
+P101438,40,Female,Hypertension,,84,82,76,154.6,-,Urgent,11,Discharged
+P101439,86,Male,Hypertension,22.4,164,89,66,61.2,196.8,Elective,7,Discharged
+P101440,74,Male,-,31.9,138,86,92,198,275,Elective,9,Discharged
+P101441,54,Female,Hypertension,20.1,141,81,74,100.1,244.9,Urgent,9,Discharged
+P101442,85,Female,Kidney Disease,25.7,125,77,95,134.6,207.9,Elective,11,Discharged
+P101443,49,Female,Kidney Disease,27.5,95,91,78,139.7,202.2,Elective,5,Discharged
+P101444,28,Female,Diabetes,24.5,140,95,86,96.1,209.4,Elective,1,Discharged
+P101445,20,Male,Heart Disease,28.4,118,94,85,138.2,216.8,Elective,3,Follow-up
+P101446,85,Female,Hypertension,39.8,138,67,68,139.9,182.3,Urgent,14,Discharged
+P101447,87,Female,,26.4,124,97,82,89.2,165.9,Elective,4,Discharged
+P101448,71,Male,Heart Disease,24.8,132,77,101,89.6,237.2,Emergency,4,Discharged
+P101449,25,Male,Diabetes,32.1,114,72,81,113.4,198.8,Urgent,13,Follow-up
+P101450,39,Male,Healthy,28.2,144,79,89,108.3,234.1,Elective,4,Discharged
+P101451,20,Male,Kidney Disease,34.2,107,91,86,156.6,260.6,Urgent,7,Discharged
+P101452,21,Male,,27.8,168,87,82,134.5,217.8,Elective,6,Discharged
+P101453,35,Male,Asthma,25.8,168,78,80,,211.6,Emergency,10,Discharged
+P101454,59,Male,Heart Disease,18.1,157,91,85,131.4,319.6,Urgent,9,Discharged
+P101455,22,Female,Hypertension,18.9,151,83,87,46.5,205.9,Urgent,8,Follow-up
+P101456,88,Male,Diabetes,17.8,126,74,62,92.3,156.6,Emergency,8,Discharged
+P101457,50,Female,Asthma,28.9,149,73,81,121.2,,Urgent,12,Discharged
+P101458,36,Female,Diabetes,20.2,126,86,76,147.7,257,Emergency,9,Discharged
+P101459,55,Female,Healthy,33.3,100,80,73,118.4,148.8,Urgent,8,Discharged
+P101460,74,Male,Heart Disease,,155,64,94,,169.4,Elective,13,Follow-up
+P101461,40,Male,Hypertension,25.8,148,91,69,139.8,240,Elective,2,Discharged
+P101462,21,Female,Hypertension,22.8,127,75,61,96.4,187.7,Emergency,12,Discharged
+P101463,21,Male,Kidney Disease,30.1,106,100,88,107.5,193.8,Emergency,3,Discharged
+P101464,79,Female,Diabetes,23,117,64,61,125.1,238.8,Urgent,5,Discharged
+P101465,26,Male,Diabetes,22.1,95,79,55,97.6,170.8,Elective,1,Follow-up
+P101466,63,Male,Diabetes,32.9,145,73,89,161,142.2,Emergency,8,Discharged
+P101467,45,Male,Asthma,28.8,99,69,80,76.5,145.2,Elective,12,Follow-up
+P101468,73,Male,Kidney Disease,25.8,133,75,84,122.1,220.1,Urgent,6,Discharged
+P101469,22,Female,Hypertension,30.2,113,102,73,135.5,207.8,Emergency,10,Follow-up
+P101470,82,Female,Kidney Disease,27,102,83,61,102,171.7,Urgent,6,Transferred
+P101471,68,Male,Hypertension,28.9,132,71,64,94.8,154,Urgent,11,Discharged
+P101472,50,Male,Asthma,22.9,122,59,75,109.6,187.7,Elective,14,Discharged
+P101473,32,Female,Diabetes,37.4,143,60,63,,240.4,Emergency,11,Transferred
+P101474,88,Female,Heart Disease,24.1,105,75,82,96,166.2,Urgent,5,Discharged
+P101475,39,Female,Asthma,,114,73,72,77.8,172.8,Urgent,12,Discharged
+P101476,53,Female,Heart Disease,26.1,85,78,80,148.8,152.8,Elective,1,Transferred
+P101477,46,Female,,31,89,54,80,124.8,184,Elective,14,Follow-up
+P101478,34,Female,Healthy,30.7,160,80,83,144.3,210.8,Urgent,12,Discharged
+P101479,47,Male,Kidney Disease,32.7,166,93,84,136.3,278.4,Emergency,10,Follow-up
+P101480,28,Female,Heart Disease,22.8,130,100,74,181.8,206.3,Emergency,9,Discharged
+P101481,18,Female,Asthma,32.4,113,58,80,147.7,196,Elective,4,Discharged
+P101482,38,Female,Healthy,36.2,123,71,81,88.8,230.8,Elective,7,Discharged
+P101483,26,Female,Hypertension,25.7,144,71,49,127,224.5,Elective,2,Transferred
+P101484,47,Male,Healthy,27.2,119,83,86,94.2,176,Elective,5,Discharged
+P101485,80,Female,Hypertension,24.4,132,66,80,97.5,285.5,Urgent,9,Discharged
+P101486,29,Male,Healthy,,128,101,85,66.8,197.1,Elective,6,Follow-up
+P101487,18,Male,Diabetes,35.6,118,82,63,102.8,207,Elective,11,Discharged
+P101488,25,Female,Hypertension,unknown,119,80,74,129.4,219,Urgent,12,Discharged
+P101489,54,Male,Heart Disease,22.3,133,100,65,,211.1,Emergency,8,Discharged
+P101490,37,Male,Heart Disease,35.1,110,81,87,76.8,256,Urgent,5,Discharged
+P101491,53,Female,Healthy,30.1,136,86,61,63.3,175.6,Urgent,5,Discharged
+P101492,20,Female,Kidney Disease,37.6,120,72,67,179.6,,Elective,8,Follow-up
+P101493,41,Male,Diabetes,24.7,130,65,84,122.4,204.3,Elective,11,Discharged
+P101494,47,Male,Hypertension,27.6,153,74,70,85.6,235.3,Elective,2,Discharged
+P101495,49,Female,Hypertension,23.7,125,107,67,126.8,189.8,Emergency,7,Discharged
+P101496,57,Male,Heart Disease,27.7,145,89,89,182.1,184.7,Elective,7,Follow-up
+P101497,74,Female,Heart Disease,18.1,96,84,89,131.9,225.8,Urgent,5,Discharged
+P101498,51,Male,Healthy,30.4,120,69,87,22.8,211.6,Elective,4,Discharged
+P101499,78,Female,diabetes,28.6,128,92,88,,166.8,Emergency,12,Discharged
+P101500,56,Female,Diabetes,26.7,163,65,75,52.8,249.1,Elective,7,Discharged
+P101501,36,Male,Heart Disease,,93,62,76,105.4,225.8,Emergency,9,Discharged
+P101502,34,Male,Asthma,22.5,126,74,70,75.7,195.2,Urgent,1,Discharged
+P101503,41,Male,Heart Disease,30.6,154,104,80,88.3,180.2,Elective,4,Discharged
+P101504,61,Female,Diabetes,21.1,114,104,72,121.1,,Emergency,4,Discharged
+P101505,35,Female,Hypertension,29.6,124,76,73,45.7,223.1,Elective,5,Follow-up
+P101506,83,Male,Hypertension,37.4,134,73,85,109.1,137.4,Elective,12,Follow-up
+P101507,52,Male,,34.4,131,61,92,148.7,212.3,Elective,9,Discharged
+P101508,80,Female,Healthy,19.5,156,82,83,85,222.8,Elective,13,Discharged
+P101509,67,Male,Hypertension,24.3,136,83,100,67.5,108.6,Urgent,6,Follow-up
+P101510,42,Female,Asthma,29.1,152,90,70,107.5,205.5,Urgent,11,Discharged
+P101511,34,Female,Heart Disease,26.6,122,92,56,101.2,224.4,Emergency,3,Follow-up
+P101512,71,Female,Kidney Disease,20,115,79,87,93,220.1,Emergency,12,Discharged
+P101513,41,female,Diabetes,28.9,124,88,69,74,228.5,Urgent,9,Discharged
+P101514,35,Female,Diabetes,26.9,107,73,75,128.6,185.6,Elective,1,Discharged
+P101515,84,Male,Hypertension,36.6,137,87,57,131,158.5,Emergency,10,Follow-up
+P101516,52,Female,Heart Disease,25.7,121,75,67,77.9,129.6,Elective,7,Discharged
+P101517,21,Female,Hypertension,32.8,116,87,60,82.3,239.5,Emergency,1,Discharged
+P101518,53,Female,Healthy,20.7,137,86,73,116.4,224.7,Emergency,12,Discharged
+P101519,51,Female,Hypertension,21.9,107,82,73,81.1,242.4,Emergency,8,Follow-up
+P101520,80,Female,Diabetes,30.6,142,91,79,117.7,170.4 mg/dL,Emergency,9,Transferred
+P101521,69,Male,Hypertension,32.4,119,62,93,159,228.5,Emergency,9,Follow-up
+P101522,31,Female,Healthy,22.2,149,68,86,110.1,140.9,Urgent,2,Discharged
+P101523,28,Male,Healthy,27.1,121,78,59,73.2,165,Elective,5,Follow-up
+P101524,61,Male,Healthy,20.1,139,64,85,124.5,202.8,Elective,10,Discharged
+P101525,21,Female,Heart Disease,26.1,131,76,79,106.3,223.2,Urgent,5,Discharged
+P101526,40,Male,Healthy,31.2,141,77,77,107.2,261.8,Urgent,13,Discharged
+P101527,27,Male,Asthma,24.8,130,97,78,127.2,188.9,Urgent,5,Discharged
+P101528,19,Male,Hypertension,,98,83,80,134.1,165.1,Emergency,7,Discharged
+P101529,84,Male,Heart Disease,21.4,146,93,70,113.1,163.1,Urgent,7,Discharged
+P101530,24,Male,Healthy,23.8,126,85,76,110.1,171.9,Urgent,1,Transferred
+P101531,18,Male,Hypertension,35.8,142,75,92,178,282.4,Emergency,12,Transferred
+P101532,85,Male,Asthma,,140,83,70,150.4,226.8,Urgent,2,Discharged
+P101533,31,Female,Heart Disease,22,114,90,66,138.7,240.3,Urgent,7,Follow-up
+P101534,76,Male,Heart Disease,25.4,112,95,77,116.2,188.9,Urgent,13,Discharged
+P101535,20,Male,Diabetes,19,140,79,64,79.8,197.9,Elective,14,Discharged
+P101536,29,Male,Asthma,,123,61,57,148.1,224.6,Emergency,4,Discharged
+P101537,25,Female,hypertension,,145,60,74,116.6,178.8,Urgent,6,Discharged
+P101538,68,Female,Diabetes,26.3,125,77,95,93.5,186.9,Elective,8,Discharged
+P101539,62,Female,Hypertension,36.5,146,53,78,104.2,172.4,Urgent,10,Discharged
+P101540,52,Female,Diabetes,26.5,136,103,80,81.1,,Emergency,4,Transferred
+P101541,35,Female,Diabetes,26.8,133,88,52,145.8,199.9,Emergency,8,Discharged
+P101542,24,Female,Kidney Disease,,121,73,83,133.9,166.8,Urgent,12,Follow-up
+P101543,58,Female,Heart Disease,13.6,132,68,79,117.8,208.9,Elective,11,Follow-up
+P101544,34,Female,,28,149,93,70,110.6,208.8,Urgent,12,Discharged
+P101545,60,Female,Hypertension,26.8,127,68,80,90.2,191.2,Urgent,13,Discharged
+P101546,67,Male,Kidney Disease,34.4,138,69,80,43.8,166.6,Elective,13,Discharged
+P101547,79,Female,Hypertension,31.8,129,72,65,N/A,202,Emergency,8,Discharged
+P101548,53,Female,Healthy,21.3,130,82,82,88.2,178.8,Urgent,14,Discharged
+P101549,18,Female,Hypertension,33.2,159,88,92,83.4,199.8,Urgent,7,Discharged
+P101550,38,Female,Diabetes,25.7,150,95,75,121.3,,Elective,10,Discharged
+P101551,79,Female,Asthma,22.5,129,94,68,138,150.4,Urgent,14,Discharged
+P101552,56,Male,Diabetes,28,132,81,76,107.9,280.6,Emergency,1,Discharged
+P101553,62,Male,DIABETES,26,115,93,88,157.1,195.2,Elective,14,Discharged
+P101554,50,Female,Hypertension,34.7,125,73,63,86.9,213.6,Emergency,12,Discharged
+P101555,,Male,Healthy,,134,59,85,107.7,169.4,Elective,14,Transferred
+P101556,82,Female,Healthy,28,143,73,70,110.4,241.4,Elective,11,Discharged
+P101557,73,Female,Healthy,31.5,141,71,81,146.9,193.2,Elective,3,Discharged
+P101558,89,Female,Diabetes,32.5,108,73,71,115.4,183,Emergency,5,Discharged
+P101559,79,Female,Healthy,30.9,146,69,71,,176.1,Urgent,1,Discharged
+P101560,,Male,Kidney Disease,34.1,126,75,96,59,187.8,Elective,9,Discharged
+P101561,36,Male,Hypertension,30,110,88,61,83.2,213.9,Elective,7,Discharged
+P101562,35,Male,Hypertension,27.8,152,102,84,147.1,204.6,Urgent,7,Discharged
+P101563,84,Female,Healthy,33.2,154,60,99,45.6,196.5,Elective,11,Discharged
+P101564,58,Male,Diabetes,26.5,133,66,86,155,171.0 mg/dL,Urgent,12,Discharged
+P101565,50,Female,Asthma,27.2,141,72,62,128,168.8,Emergency,2,Transferred
+P101566,87,Female,Healthy,35.6,142,90,63,88.1,180.5,Urgent,13,Discharged
+P101567,61,Female,Diabetes,35.1,153,79,69,85.4,215.5,Urgent,6,Discharged
+P101568,83,Male,Heart Disease,27,141,72,80,172.7,223.2,Urgent,11,Discharged
+P101569,88,M,Asthma,24.7,104,90,81,157.2,228.3,Urgent,9,Discharged
+P101570,23,Female,Hypertension,,164,92,63,108.2,,Urgent,7,Discharged
+P101571,44,Male,Kidney Disease,31,147,81,68,116.3,,Elective,3,Discharged
+P101572,70,Male,Diabetes,-3,119,71,68,,191.6,Urgent,3,Discharged
+P101573,76,Male,Hypertension,25.4,109,84,76,116.3,131.8,Urgent,11,Follow-up
+P101574,28,Female,Healthy,28.7,137,78,102,90.4,189.8,Elective,5,Discharged
+P101575,40,Male,Diabetes,26.9,123,78,67,109.5,183.7,Urgent,4,Discharged
+P101576,57,Male,Healthy,23.7,134,75,66,169.9,158.5,Emergency,1,Discharged
+P101577,75,Male,Diabetes,27.6,141,92,64,,176.4,Urgent,12,
+P101578,26,Female,Heart disease,28.3,118,84,86,78.5,203.1,Urgent,6,Discharged
+P101579,61,Male,Diabetes,25.1,108,93,78,68.3,154.9,Emergency,5,Discharged
+P101580,39,Female,Asthma,31.5,135,97,67,116.1,171,Emergency,6,Follow-up
+P101581,33,Male,Healthy,33.4,118,87,74,87.7,256.8,Emergency,9,Follow-up
+P101582,55,Female,Healthy,31.8,131,75,69,119.9,137.1,Emergency,7,Discharged
+P101583,47,Female,Kidney Disease,25.6,104,93,82,60.2,191,Urgent,8,Discharged
+P101584,63,Female,Asthma,30.8 kg/m2,123,87,110,134.1,153.7,Elective,4,Discharged
+P101585,40,Female,Healthy,,141,112,85,78.1,169.4,Elective,5,Discharged
+P101586,77,Female,Heart Disease,20.8,139,85,77,113.5,190.5,Urgent,13,Transferred
+P101587,23,Female,Kidney Disease,30.4,114,89,70,101.2,160.5,Elective,7,Discharged
+P101588,80,Female,Asthma,27.7,107,84,62,167,219.8,Urgent,14,Discharged
+P101589,20,Female,Kidney Disease,40,128,80,87,117.5,249.3,Urgent,12,Discharged
+P101590,70,Male,Hypertension,34.3,138,78,86,174.3,230,Emergency,10,Discharged
+P101591,42,Male,Diabtes,30.6,135,85,72,129.9,236.9,Elective,8,Discharged
+P101592,45,,Healthy,28.2,119,87,93,,145.6,Elective,12,Discharged
+P101593,19,Female,Hypertension,27.8,133,95,78,105.3,188.8,Elective,1,Discharged
+P101594,68,Female,Hypertension,22,155,85,87,123.1,,Urgent,7,Discharged
+P101595,29,Male,Kidney Disease,18.3,132,75,82,151,231.1,Elective,10,Discharged
+P101596,65,Female,,22.6,99,77,76,141,,Emergency,2,Discharged
+P101597,70,Female,Diabetes,26.8,132,65,67,129,238.6,Elective,3,Transferred
+P101598,78,Male,Hypertension,16.5,165,101,76,101.5,232.1,Elective,1,Discharged
+P101599,68,M,Hypertension,24.3,105,75,88,106.9,298.1,Emergency,7,Discharged
+P101600,39,Female,Asthma,25.8,129,93,72,148.4,201.7,Urgent,8,Discharged
+P101601,71,Male,,25.9,124,84,83,155.1,187,Emergency,7,Discharged
+P101602,77,Female,Kidney Disease,23.7,130,85,65,93,204.7,Emergency,1,Discharged
+P101603,40,Male,Asthma,25.3,131,80,87,,163.2,Elective,7,Discharged
+P101604,26,Female,Healthy,35.6,149,72,82,83.1,200.6,Emergency,13,Discharged
+P101605,82,Female,Hypertension,30.3,130,69,64,138.6,132.4,Urgent,1,Discharged
+P101606,28,Male,Healthy,24.2,151,102,75,82.3,177.9,Emergency,11,Discharged
+P101607,60,Female,Hypertension,26.7,126,82,89,138.2,193.6,Elective,4,Discharged
+P101608,35,Male,Diabetes,26.9,122,95,63,129.5,234.1,Emergency,2,Discharged
+P101609,27,female,Kidney Disease,23.2,116,98,65,94.6,240.2,Elective,1,Discharged
+P101610,73,Male,Healthy,23.2,95,76,77,162,161.4,Urgent,1,Transferred
+P101611,28,Male,Hypertension,32.1,133,86,104,65.2,276.9,Elective,6,Follow-up
+P101612,66,Female,Asthma,24.9,165,82,70,165.1,203.6,Elective,7,Discharged
+P101613,,Male,Heart Disease,21.5,136,67,84,122.2,207.1,Emergency,9,Discharged
+P101614,22,Female,Hypertension,26.8,140,79,81,45.6,136.5,Emergency,2,Discharged
+P101615,30,,Hypertension,27.6,121,88,71,162.9,174.4,Elective,10,Discharged
+P101616,75,Female,Diabetes,17.1,124,75,80,143.1,237.9,Elective,11,Discharged
+P101617,54,Male,Heart Disease,26.8,146,77,73,98.3,204.5,Emergency,1,Transferred
+P101618,26,Male,Heart Disease,31.3,164,79,74,81.1,,Urgent,10,Discharged
+P101619,89,Male,Heart Disease,29.3,155,106,58,61.8,206.6,Elective,2,Discharged
+P101620,37,Male,Hypertension,38.1,142,59,78,189.3,143.2,Emergency,7,Transferred
+P101621,18,Male,Kidney Disease,33.3,129,87,89,82.5,194.3,Emergency,10,Discharged
+P101622,84,Female,Asthma,34.2,132,78,79,71.6,251.5,Elective,13,Discharged
+P101623,19,Male,Kidney Disease,41,114,73,91,null,239.3,Elective,8,Discharged
+P101624,57,Male,Diabetes,,102,78,85,59.6,193.2,Urgent,7,Discharged
+P101625,89,Female,N/A,27.8,108,89,77,,257.4,Elective,12,Discharged
+P101626,59,Male,Healthy,,129,90,70,,,Elective,4,Discharged
+P101627,60,Female,Hypertension,24.2,123,83,72,126.9,161.1,Urgent,3,Discharged
+P101628,45,Female,Diabtes,27.5,102,94,60,99.6,268.8,Elective,7,Discharged
+P101629,27,Female,Hypertension,23.8,127,96,75,112.6,220,Urgent,2,Follow-up
+P101630,59,Female,Hypertension,29,122,91,80,97.8,187,Elective,1,Discharged
+P101631,82,Female,Heart Disease,23.7,107,74,99,110,195.9,Urgent,6,Discharged
+P101632,24,Male,Hypertension,23.6,121,87,84,87.6,167.3,Elective,3,Discharged
+P101633,81,Male,Hypertension,29.1,122,87,68,93.4,208.5,Urgent,9,Discharged
+P101634,47,Female,Asthma,26.3,117,71,61,92.5,205.5,Urgent,8,Transferred
+P101635,56,Female,null,17.4,145,62,76,88.8,198.8,Elective,7,Follow-up
+P101636,29,FEMALE,Hypertension,19.7,94,57,88,,153.9,Emergency,7,Transferred
+P101637,62,Female,Asthma,21.3,92,82,75,136.6,208.1,Emergency,2,Follow-up
+P101638,31,Male,Diabetes,22.6,128,85,85,82.2,177.9,Emergency,6,Discharged
+P101639,37,Female,Hypertension,29.1,130,67,76,73.8,160.5,Emergency,1,Discharged
+P101640,69,Male,,28.1,135,94,87,107,246.1,Elective,5,Discharged
+P101641,,Male,Diabetes,32.3,118,83,59,181,280.4,Emergency,10,Follow-up
+P101642,50,Male,Heart Disease,30.8,111,97,97,79.1,271.8,Emergency,14,Discharged
+P101643,60,Male,Diabetes,32.4,128,85,65,106.8,222.7,Emergency,5,Discharged
+P101644,27,Female,Hypertension,30,120,68,88,114.8,187.9,Emergency,4,Transferred
+P101645,39,Male,Kidney Disease,28,156,86,75,108.5,195.3,Elective,10,Discharged
+P101646,42,Male,Kidney Disease,32.5,122,89,77,97.3,213.4,Urgent,13,Follow-up
+P101647,65,Male,Hypertension,31.6,127,74,75,149,182,Urgent,5,Discharged
+P101648,88,Male,Hypertension,28.9,173,64,81,126.5,248.1,Urgent,12,Follow-up
+P101649,78,Male,Heart Disease,33.4,124,82,83,139.1,120.6,Urgent,5,Discharged
+P101650,31,Male,Healthy,15.3,138,69,91,,186.8,Urgent,9,Discharged
+P101651,19,Female,Healthy,25.5,140,94,95,140.6,228.4,Emergency,3,Discharged
+P101652,21,Male,Diabetes,,141,76,82,162.7,165.9,Emergency,4,Discharged
+P101653,60,Male,Diabetes,32.8,133,102,99,154.6,188.9,Elective,14,Discharged
+P101654,29,Female,Hypertension,34.9,131,56,79,186.4,,Emergency,6,Follow-up
+P101655,34,,Kidney Disease,19.7,130,83,91,151,255.7,Emergency,1,Follow-up
+P101656,79,Female,Kidney Disease,,118,98,83,90.6,148.8,Urgent,11,Follow-up
+P101657,80,Male,Diabetes,21.1,134,70,71,139.1,146,Elective,2,Discharged
+P101658,78,Female,Asthma,21.3,165,79,80,134.7,162.1,Urgent,2,Discharged
+P101659,36,Female,Diabetes,25.8,150,76,84,173.4,139.6,Elective,12,Follow-up
+P101660,62,Male,Asthma,,133,73,78,81.1,142.3,Elective,5,Discharged
+P101661,61,Female,Kidney Disease,19.2,143,84,83,129.9,161,Emergency,2,Discharged
+P101662,31,Female,Heart Disease,30.2,112,65,88,,244.9,Emergency,14,Discharged
+P101663,57,Female,Diabetes,30.4,123,80,78,128.4,186.1,Emergency,4,Follow-up
+P101664,55,Female,N/A,,145,87,43,105.1,199.2,Urgent,9,Discharged
+P101665,46,Male,Hypertension,24.8,155,78,98,127.3,161.7,Urgent,4,Discharged
+P101666,72,Male,hypertension,26.8,114,69,74,66.9,222.1,Emergency,9,Discharged
+P101667,66,Female,Hypertension,26.8,119,93,68,137.4,269.3,Elective,10,Discharged
+P101668,56,Male,Kidney Disease,35.4,167,90,65,118.6,164.3,Elective,11,Discharged
+P101669,70,Female,Hypertension,12.8,130,69,74,116.9,263.5,Elective,6,Discharged
+P101670,72,Male,Diabetes,22.2,161,65,71,174.4,211.8,Emergency,9,Discharged
+P101671,58,Female,,27,132,70,69,99.8,,Emergency,12,Discharged
+P101672,37,Female,Diabetes,21.6,132,88,70,123,213.2,Emergency,12,Discharged
+P101673,72,Female,Hypertension,25.7,123,84,84,115.2,212.8,Emergency,11,Discharged
+P101674,69,Male,Asthma,26.4,145,90,102,118.3,268.6,Emergency,6,Follow-up
+P101675,88,Female,Diabetes,23.7,152,77,88,183.1,,Elective,8,Discharged
+P101676,28,Female,Diabetes,27.3,109,70,91,114,218.6,Urgent,14,Discharged
+P101677,48,Male,Diabetes,30.1,122,92,73,93.8,182,Urgent,4,Discharged
+P101678,84,Male,Diabetes,25.8,144,74,79,,229.9,Elective,10,Follow-up
+P101679,55,Female,Kidney Disease,24.7,126,83,83,102.2,161.6,Emergency,12,Transferred
+P101680,85,Male,Kidney Disease,26.2,119,62,70,60.6,202.1,Elective,7,Discharged
+P101681,18,Male,Diabetes,27,146,74,73,88.3,307.6,Emergency,13,Discharged
+P101682,20,Female,Healthy,18.3,148,93,88,72.1,102.8,Emergency,6,Discharged
+P101683,75,Male,Healthy,29.3,120,72,91,54.4,206.9,Urgent,12,Transferred
+P101684,43,Female,Kidney Disease,24.7,132,91,79,100.4,,Elective,10,Follow-up
+P101685,55,Male,Hypertension,33.3,106,53,64,109.8,189.3,Elective,1,Discharged
+P101686,48,Female,Hypertension,30,112,74,74,149.8,190.2,Elective,12,Follow-up
+P101687,47,Male,Heart Disease,32.9,130,79,61,132.1,201.5,Emergency,10,Discharged
+P101688,85,Female,Healthy,21.9,129,102,79,130.7,188.4,Elective,4,Discharged
+P101689,,Female,Healthy,25.1,111,67,81,83.4,206.4,Elective,10,Discharged
+P101690,73,Male,Heart Disease,20.8,115,89,75,140.3,179.5,Urgent,8,Discharged
+P101691,82,Female,Hypertension,23.5,109,94,81,156.5,274.9,Elective,14,Discharged
+P101692,65,Male,Healthy,33.3,136,72,83,124.6,188.4,Emergency,5,Discharged
+P101693,46,Male,Healthy,34.4,93,77,81,,,Urgent,4,Discharged
+P101694,29,Male,Hypertension,21.3,110,83,64,71.5,172.6,Emergency,1,Discharged
+P101695,67,Female,Asthma,24.7,94,63,75,145.7,233.5,Emergency,12,Follow-up
+P101696,51,Male,Hypertension,26.6,136,76,83,169,225.9,Elective,14,Discharged
+P101697,28,Female,Heart Disease,,96,96,97,122.3,213.9,Urgent,10,Transferred
+P101698,43,Female,Heart Disease,18.2,129,87,75,93,159,Emergency,6,Discharged
+P101699,87,Male,,,158,79,85,106.8,169.4,Emergency,13,Discharged
+P101700,37,Male,Kidney Disease,29.4,158,82,89,98.5,262.1,Emergency,4,Follow-up
+P101701,30,,Heart Disease,17.3,95,88,76,100.5,169,Urgent,10,Transferred
+P101702,67,Female,Hypertension,24.8,133,90,92,132.7,,Urgent,9,Transferred
+P101703,32,Male,Hypertension,27.8,110,74,92,120.9,162.1,Urgent,12,Discharged
+P101704,84,Male,Diabetes,29.1,107,99,95,144.1,236.3,Emergency,14,Discharged
+P101705,79,Female,Hypertension,26.3,126,97,84,,171.9,Urgent,6,Discharged
+P101706,88,Male,Diabetes,,150,89,106,84.3,161.4,Emergency,2,Discharged
+P101707,83,Female,Heart Disease,31.2,139,71,71,96,170.9,Urgent,3,Transferred
+P101708,35,Female,Diabetes,28.4,115,69,103,94,177,Urgent,11,Discharged
+P101709,,Male,Hypertension,23.8,141,77,87,106,213.4,Urgent,6,Discharged
+P101710,42,Male,Healthy,27.2,88,82,94,169.4,200.6,Urgent,2,Discharged
+P101711,51,Female,Hypertension,28.9,114,60,74,174.6,156.4,Emergency,12,Follow-up
+P101712,81,Female,Asthma,35.6,113,87,88,138.8,196.9,Elective,10,Discharged
+P101713,70,Female,diabetes,30.9,129,96,95,115.8,154.5,Emergency,2,Discharged
+P101714,,Male,Heart Disease,33.1,124,88,65,,222.5,Elective,10,Discharged
+P101715,81,Female,Diabetes,23.9,125,73,76,119,229.4,Elective,9,
+P101716,64,Female,Hypertension,24.4,125,71,52,86.7,197.1,Urgent,14,Follow-up
+P101717,45,Male,Asthma,25.8,128,85,76,164.2,208.3,Elective,14,Discharged
+P101718,47,Female,Heart Disease,26.3,138,79,68,60.6,264.6,Urgent,14,Follow-up
+P101719,55,Male,Diabetes,22,131,86,75,,192,Emergency,13,Discharged
+P101720,24,Female,Heart Disease,33.3,123,88,113,84,162.1,Emergency,12,Discharged
+P101721,71,Male,Heart Disease,31.4,135,94,99,111.7,220,Urgent,10,Transferred
+P101722,64,Female,Hypertension,25.5,143,67,61,unknown,155,Emergency,8,Discharged
+P101723,70,Female,Asthma,30.2,118,84,85,144.7,190,Urgent,12,Discharged
+P101724,56,Female,Diabetes,28.1,127,77,88,110.1,175.2,Elective,14,Discharged
+P101725,74,Male,Hypertension,30.6,149,80,74,136.4,171.3,Urgent,2,Follow-up
+P101726,86,Male,Healthy,20.3,108,91,80,90.8,188.5,Elective,2,Discharged
+P101727,59,Female,Hypertension,26.3,160,93,81,119.9,232.2,Elective,7,Discharged
+P101728,49,Female,Asthma,26.7,104,98,62,144.1,240,Urgent,5,Discharged
+P101729,25,Male,Hypertension,30.1,122,86,66,122.6,233.2,Urgent,8,Discharged
+P101730,74,Female,Hypertension,23.9,111,80,80,95.1,210.8,Emergency,5,Discharged
+P101731,83,Female,Kidney Disease,14.5,167,78,79,103.1,188.2,Urgent,11,Discharged
+P101732,68,Male,Hypertension,21.6,119,60,69,144.5,108.4,Elective,13,Transferred
+P101733,80,Female,Hypertension,26.7,119,97,68,77.1,212,Urgent,4,Discharged
+P101734,80,Female,Kidney Disease,27.3,121,77,77,81.8,111.4,Elective,11,Follow-up
+P101735,75,Female,Healthy,35.4,130,87,89,131.3,124.9,Urgent,2,Transferred
+P101736,54,Female,Asthma,29.9,122,89,77,97.9,191.9,Elective,12,Discharged
+P101737,25,Female,Diabetes,27.4,126,66,97,65.5,208.1,Emergency,10,Discharged
+P101738,18,Male,Diabetes,26.8,64,70,70,155.2,180.9,Urgent,10,Discharged
+P101739,32,Male,Diabtes,32.5,129,100,80,76.8,256.4,Emergency,7,Discharged
+P101740,49,Female,Hypertension,24,128,84,74,105.6,215.6,Elective,2,Discharged
+P101741,71,,Hypertension,26.3,147,74,85,92.2,188.5,Urgent,12,Discharged
+P101742,,Female,Healthy,21.6,152,79,69,102.5,250.7,Urgent,2,Discharged
+P101743,19,Male,Hypertension,34.1,125,94,101,83.7,257.5,Urgent,7,Discharged
+P101744,33,Female,Diabetes,29,143,92,58,134.9,217.5,Elective,3,Discharged
+P101745,88,Male,Diabetes,23.5,108,63,99,115.5,168.5,Urgent,12,Discharged
+P101746,89,Female,Heart Disease,26.4,142,101,79,143.5,177.1,Emergency,9,Follow-up
+P101747,45,Female,Asthma,29.5,118,93,85,92.5,143,Urgent,8,Discharged
+P101748,75,Female,Healthy,25.7,107,79,94,180.3,196.4,Emergency,5,Discharged
+P101749,,Female,Diabetes,24.3,125,67,88,51.1,158.1,Urgent,11,Discharged
+P101750,85,Female,Diabetes,23.7,153,94,69,61.3,185.5,Elective,3,Discharged
+P101751,81,Male,Heart Disease,28.7,131,87,85,168.1,207.9,Urgent,11,Discharged
+P101752,63,Male,,25.2,155,64,100,127.2,122.6,Elective,14,Discharged
+P101753,46,Female,Heart Disease,24.7,115,78,67,122.9,150,Urgent,4,Discharged
+P101754,63,Male,Kidney Disease,20.3,147,119,103,125.8,178.7,Urgent,10,Discharged
+P101755,40,Male,Heart Disease,27.4,116,81,83,130.3,196,Urgent,5,Discharged
+P101756,43,Male,Hypertension,26.1,132,72,73,121.6,179.2,Emergency,14,Transferred
+P101757,61,,Kidney Disease,25.4,132,69,67,81.1,187.7,Elective,13,Discharged
+P101758,59,Male,Diabetes,28,140,102,75,138.2,171.2,Elective,5,Discharged
+P101759,59,Female,Kidney Disease,30.7,133,91,55,133.1,142.9,Emergency,4,Discharged
+P101760,45,Male,Heart Disease,30.5,115,98,73,157.7,177.7,Emergency,2,Transferred
+P101761,47,Male,Heart Disease,29.8,144,84,75,168.5,189.9,Emergency,10,Discharged
+P101762,18,Female,Kidney Disease,25.8,159,96,65,122.6,186.2,Urgent,13,Discharged
+P101763,61,Female,Heart Disease,,117,71,87,72.7,202.2,Elective,3,Discharged
+P101764,59,Female,Heart Disease,21.8,95,83,75,168.7,213.9,Urgent,12,Follow-up
+P101765,85,Male,Hypertension,,137,84,70,79.4,223.9,Urgent,11,Discharged
+P101766,54,Female,Asthma,27.1,122,98,74,122.8,173.9,Emergency,7,Discharged
+P101767,51,Male,Heart Disease,23.1,126,85,82,103.8,138.1,Urgent,4,Discharged
+P101768,22,Male,Hypertension,27.5,138,73,79,98.2,246.3,Emergency,10,Discharged
+P101769,32,Male,Healthy,22.2,120,82,70,136.5,212.6,Elective,9,Discharged
+P101770,42,Female,Asthma,18.7,123,61,80,119.8,161.7,Urgent,12,Discharged
+P101771,45,Male,Hypertension,31.1,126,53,77,128.4,208.6,Emergency,8,Discharged
+P101772,44,Male,Diabetes,24.6,154,91,64,85.9,238.6,Urgent,1,Discharged
+P101773,46,Female,Heart Disease,22.8,129,77,75,106.4,263.7,Elective,3,Discharged
+P101774,73,Male,Diabetes,21.5,106,78,85,87.4,207.5,Emergency,6,Follow-up
+P101775,27,Female,Diabetes,29.1,106,91,85,105.6,238.3,Urgent,7,Discharged
+P101776,41,Male,Heart Disease,33.9,131,98,75,108.2,152,Emergency,5,Transferred
+P101777,29,Female,Diabetes,25,108,87,86,171,196.6,Elective,13,Transferred
+P101778,40,Female,Hypertension,25.9,100,104,66,103.7,185.3,Elective,4,Discharged
+P101779,67,Female,Asthma,32.4,139,87,67,44,211,Emergency,10,Discharged
+P101780,21,Female,Hypertension,17.9,140,85,75,156.6,259.2,Elective,6,Discharged
+P101781,42,Female,Kidney Disease,36.8,121,84,96,126.4,207.5,Elective,14,Discharged
+P101782,19,Male,Kidney Disease,39.2,133,66,80,107.8,162.4,Emergency,13,Discharged
+P101783,86,Female,Asthma,13.5,131,92,75,98,150,Elective,11,Discharged
+P101784,70,Female,,26.5,139,52,97,81.7,260.5,Emergency,11,Discharged
+P101785,35,Male,Healthy,23.4,139,74,75,174,217.5,Elective,10,Discharged
+P101786,32,Male,Hypertension,25.7,81,81,105,113.7,215,Emergency,9,Discharged
+P101787,25,Female,Healthy,24.9,124,72,72,56.4,184.9,Urgent,8,Follow-up
+P101788,52,Male,Heart disease,31.1,137,76,66,,208.2,Urgent,1,Discharged
+P101789,72,Female,Asthma,26.4,121,103,76,150.6,160.5,Urgent,14,Discharged
+P101790,60,Male,Heart Disease,22.4,129,94,75,117,212.7,Urgent,14,Discharged
+P101791,81,Female,Diabetes,26.1,142,73,68,83.1,153.4,Emergency,8,Discharged
+P101792,42,Male,Hypertension,29.6,129,75,109,80.3,184.3,Elective,13,Follow-up
+P101793,38,Male,Kidney Disease,21.1,155,66,82,82.6,173.6,Emergency,6,Discharged
+P101794,52,Male,Hypertension,18.8,148,89,84,160.7,74.2,Emergency,2,Follow-up
+P101795,32,Male,Diabetes,37,126,78,72,109.7,184.8,Elective,12,Follow-up
+P101796,88,Male,Diabetes,23.8,124,57,71,58.3,163.8,Elective,8,Discharged
+P101797,31,Female,Heart Disease,26.3,77,82,90,124.3,190,Emergency,14,Discharged
+P101798,52,Male,Heart disease,25,122,86,58,116.5,198.1,Emergency,3,Discharged
+P101799,55,Male,Healthy,29.7,104,93,64,97.6,265.2,Elective,7,Discharged
+P101800,,Male,Heart Disease,35.9,132,80,75,79.3,209.6,Emergency,10,Follow-up
+P101801,51,Female,Hypertension,29.9,131,77,94,78,210.7,Emergency,2,Discharged
+P101802,50,,Diabtes,19.4,141,105,74,,216.8,Elective,14,Follow-up
+P101803,36,Male,Heart Disease,20.1,153,81,83,119.9,231.1,Emergency,9,Discharged
+P101804,27,Female,Healthy,25,128,90,78,127.3,215.3,Urgent,3,Discharged
+P101805,21,Female,Healthy,25.7,169,75,94,119.8,,Urgent,11,Discharged
+P101806,18,Female,Hypertension,18.4,132,89,59,122.5,225,Urgent,13,Discharged
+P101807,52,Male,Asthma,31.1,104,64,87,,105.8,Emergency,6,Discharged
+P101808,24,Female,Heart Disease,21.6,118,75,76,105.4,277.4,Elective,9,Discharged
+P101809,87,Female,Asthma,34.5,121,67,89,149.3,258.4,Urgent,11,Discharged
+P101810,35,Female,Heart Disease,36.1,139,74,68,157.3,206.3,Elective,3,Follow-up
+P101811,64,Male,Asthma,25.8,111,96,78,72.9,144.3,Emergency,8,Discharged
+P101812,66,Male,Heart Disease,29.2,123,74,77,105.3,244,Urgent,8,Discharged
+P101813,53,Female,Kidney Disease,20.8,125,90,66,138.9,171.6,Emergency,5,Discharged
+P101814,81,Female,Heart Disease,30.1,120,99,63,172.2,218.3,Urgent,5,Discharged
+P101815,25,Male,Diabetes,24.5,143,81,71,169,149.2,Emergency,9,Discharged
+P101816,34,Female,Hypertension,21.6,140,93,80,86.5,282.6,Urgent,11,Discharged
+P101817,36,Male,Heart Disease,25.6,149,87,69,152.8,143.2,Emergency,6,Discharged
+P101818,27,Female,Heart Disease,24.7,122,82,74,113.9,200.6,Urgent,3,Discharged
+P101819,39,Male,Heart Disease,25.4,150,90,55,145.4,117.4,Elective,12,Discharged
+P101820,40,Female,Healthy,,103,103,74,137.2,196.4,Emergency,3,Discharged
+P101821,73,M,Hypertension,23.1,103,73,90,71.6,181.8,Urgent,1,Discharged
+P101822,39,,Asthma,35.7,106,69,86,129.6,241.2,Urgent,5,Discharged
+P101823,81,Male,Healthy,20.4,128,69,77,144.2,181.8,Urgent,12,Discharged
+P101824,73,Male,Hypertension,35.1,150,93,81,111.4,241.3,Elective,11,Discharged
+P101825,82,,Hypertension,21.9,117,95,68,104.1,159.1,Emergency,5,Discharged
+P101826,25,Female,Diabetes,,119,75,97,61.7,187.3,Emergency,8,Discharged
+P101827,88,Female,Hypertension,24.5,124,55,103,133.9,188,Emergency,14,Discharged
+P101828,62,Male,Healthy,25.3,138,73,80,118.7,,Emergency,11,Follow-up
+P101829,88,Male,Kidney Disease,31,119,88,109,82.5,212,Emergency,11,Transferred
+P101830,43,Female,Asthma,34.5,118,80,70,101.6,225.4,Elective,2,Discharged
+P101831,86,Female,Hypertension,33,104,83,63,116.9,208.1,Urgent,4,Discharged
+P101832,60,Female,Asthma,25,118,75,69,null,223.1,Elective,2,Discharged
+P101833,23,Male,Healthy,27.9,149,93,75,112.1,,Emergency,14,Discharged
+P101834,47,Male,Hypertension,23.1,130,85,106,56,212.8,Elective,5,Transferred
+P101835,27,Male,Healthy,22,115,88,75,155.2,259.1,Emergency,7,Discharged
+P101836,85,Male,Diabetes,21.3,150,83,68,112.5,134.2,Elective,8,Discharged
+P101837,39,Female,Diabetes,24.8,117,87,67,,216.6,Urgent,8,Discharged
+P101838,34,Female,Diabetes,28.2,154,87,92,33.3,223.7,Emergency,1,Discharged
+P101839,57,Female,Diabetes,17.4,153,70,90,144.9,253.5,Urgent,13,Discharged
+P101840,48,Male,Kidney Disease,,129,85,72,129.9,225.6,Emergency,6,Discharged
+P101841,24,Female,Heart Disease,34.6,101,90,55,118.7,201.8,Urgent,13,Follow-up
+P101842,76,Female,Hypertension,32.6,169,95,64,139.6,214.3,Emergency,11,Discharged
+P101843,78,Female,Heart Disease,24.1,135,86,99,139.5,170.1,Emergency,10,Follow-up
+P101844,71,Female,Hypertension,20,122,69,86,118.2,183.3,Elective,10,Discharged
+P101845,62,Male,Hypertension,29.3,145,71,79,103.9,147.2,Elective,14,Follow-up
+P101846,46,Female,Diabetes,,141,76,100,98.7,254.5,Elective,5,Follow-up
+P101847,57,Female,Asthma,32.6,152,83,101,125.5,215.1,Emergency,5,Discharged
+P101848,55,Male,Diabetes,25.9,116,80,78,,163.2,Urgent,10,Transferred
+P101849,29,M,Healthy,,134,68,78,108.7,208.3,Urgent,4,Discharged
+P101850,23,Female,Hypertension,,107,67,71,159.2,242.1,Urgent,12,Discharged
+P101851,36,Female,Healthy,31.6,140,56,75,123.9,235.7,Urgent,1,Discharged
+P101852,50,Male,Healthy,26.5,128,44,60,,162.7,Urgent,13,Discharged
+P101853,29,Female,Diabetes,25.3,133,79,60,189,78.9,Emergency,5,Discharged
+P101854,25,Male,Diabetes,20.2,125,109,57,164.9,213,Elective,1,Discharged
+P101855,79,Male,Kidney Disease,30,123,500,91,165.7,164.3,Urgent,9,Follow-up
+P101856,44,Male,Heart Disease,30.4,112,69,59,86.5,221.6,Emergency,4,Transferred
+P101857,60,Female,Asthma,35.9,142,83,101,182.1,234.1,Elective,5,Discharged
+P101858,55,Male,Diabetes,,155,63,69,,240.3,Emergency,7,Discharged
+P101859,70,Female,Hypertension,24,118,65,99,104.7,264.3,Urgent,9,Discharged
+P101860,71,Female,Heart Disease,22,138,67,74,42.9,245,Urgent,2,Discharged
+P101861,39,Female,Kidney Disease,20.2,136,78,59,122.4,264.5,Emergency,1,Follow-up
+P101862,79,Female,Hypertension,34.4,128,79,93,77.3,250.4,Urgent,7,Follow-up
+P101863,44,Female,Healthy,23.1,101,84,95,125.1,253.7,Elective,5,Discharged
+P101864,78,Female,hypertension,34.4,105,89,67,74.8,196.4,Urgent,9,Discharged
+P101865,47,Female,Diabetes,29.6,114,77,74,169.5,149,Emergency,11,Discharged
+P101866,25,Female,Hypertension,28.6,89,81,67,129.7,292.3,Emergency,9,Discharged
+P101867,72,Male,Hypertension,25.5,153,68,77,,200.4,Urgent,2,Discharged
+P101868,20,Male,Heart Disease,30.3,135,65,79,79.3,244.7,Urgent,14,Discharged
+P101869,73,Female,Asthma,26.9,127,63,74,161.6,177.1,Emergency,11,Discharged
+P101870,21,Male,Heart Disease,25.2,89,89,56,,234.6,Emergency,1,Discharged
+P101871,32,Female,,30.5,95,77,71,118.7,105.1,Elective,11,Transferred
+P101872,61,Female,Healthy,26.3,128,59,86,91.8,182.4,Emergency,13,Discharged
+P101873,85,Female,Asthma,23,163,80,75,97.7,,Urgent,8,Discharged
+P101874,47,Female,Heart Disease,30,115,66,74,95.5,215.6,Urgent,12,Discharged
+P101875,26,Female,Heart Disease,26.7,144,101,67,82.7,238.7,Urgent,13,Transferred
+P101876,34,Female,Hypertension,29.4,119,74,71,71.7,156.4,Elective,14,
+P101877,82,Female,Diabtes,24.7,129,89,95,97.8,223.1,Elective,14,Follow-up
+P101878,70,Female,Hypertension,21,150,94,64,115.7,244.6,Elective,3,Discharged
+P101879,25,,Hypertension,35.7,122,70,87,149.2,287.1,Urgent,1,Follow-up
+P101880,45,Female,Diabetes,34.7,116,82,79,121.5,224.9,Elective,10,Discharged
+P101881,37,Female,Asthma,31.4,154,88,81,149.3 mg/dL,180.5,Elective,10,Transferred
+P101882,30,Female,Asthma,25.1,129,82,69,64.7,149.7,Elective,8,Discharged
+P101883,78,Female,Hypertension,25.5,148,85,74,98.1,267.5,Elective,4,Transferred
+P101884,150,M,Healthy,33.9,116,65,78,134.8,226,Urgent,14,Discharged
+P101885,,Female,Healthy,25.2,153,88,72,123,,Elective,6,Discharged
+P101886,64,Female,Diabetes,23.8,133,75,82,,136.4,Urgent,11,Discharged
+P101887,47,Male,Healthy,36.4,136,85,83,141.9,162.6,Emergency,9,
+P101888,22,Female,Hypertension,26.8,130,92,104,95,222,Elective,13,Discharged
+P101889,50,Female,Kidney Disease,,119,89,81,87.1,211.4,Elective,10,Discharged
+P101890,31,female,Hypertension,20,128,85,55,127.6,124,Urgent,9,Discharged
+P101891,,Male,Hypertension,29.6,120,89,92,112.2,222,Emergency,12,Transferred
+P101892,81,Male,Heart Disease,37.4,145,89,76,,138.4,Emergency,1,Discharged
+P101893,69,Male,Hypertension,27.1,124,99,102,94.2,249.5,Elective,10,Discharged
+P101894,27,Male,Healthy,25.7,101,81,96,,205.9,Urgent,9,Follow-up
+P101895,,Female,Heart Disease,21.2,98,83,72,99.3,180.4,Elective,11,Discharged
+P101896,59,Male,Hypertension,32.4,97,92,87,147.2,235.6,Elective,4,Discharged
+P101897,80,Female,Heart Disease,23.1,139,75,71,-,211.4,Emergency,9,Discharged
+P101898,,Male,Kidney Disease,26.5,107,65,78,142.7,248.3,Urgent,4,Discharged
+P101899,42,Female,Healthy,20.8,133,87,86,128.5,,Urgent,2,Discharged
+P101900,56,Female,Heart Disease,34.8,130,79,91,92.4,203.3,Emergency,9,Discharged
+P101901,56,Male,Hypertension,32.8,127,67,89,59.2,187.2,Urgent,1,Transferred
+P101902,69,Female,Diabetes,26.8,136,87,79,82.3,208,Emergency,2,Discharged
+P101903,35,Male,Kidney Disease,21.2,131,98,108,90.5,262.5,Elective,8,Discharged
+P101904,41,Female,Healthy,,79,61,74,88,178.9,Urgent,13,Discharged
+P101905,35,Male,Asthma,25.2,122,93,59,143.4,222.6,Urgent,11,Discharged
+P101906,39,Male,Kidney Disease,21.5,136,51,61,143.1,164.5,Emergency,1,Transferred
+P101907,29,Female,Diabetes,18.2,158,76,96,182.8,119.5,Emergency,2,Discharged
+P101908,20,Male,Asthma,23.8,158,103,77,87.6,205.9,Urgent,7,Follow-up
+P101909,85,Male,Hypertension,19.7,103,77,80,163.1,212.1,Emergency,7,Discharged
+P101910,23,Male,Diabetes,23.9,122,82,71,162.9,193.8,Urgent,1,Discharged
+P101911,81,Female,Heart Disease,30.7,100,90,73,104.6,141.2,Emergency,4,Discharged
+P101912,18,Female,Hypertension,25.1,155,60,69,127.2,209.6,Emergency,2,Discharged
+P101913,73,Male,Kidney Disease,28.8,146,82,84,151.7,208.1,Elective,8,Discharged
+P101914,41,Female,Hypertension,23.4,134,82,77,110.1,164.2,Urgent,10,Discharged
+P101915,55,Female,Healthy,27.3,131,103,83,107.6,146.6,Emergency,6,Discharged
+P101916,38,Female,Healthy,36.6,153,66,82,91.9,188.4,Urgent,9,Discharged
+P101917,53,Male,Asthma,25.3,150,76,73,36.5,222.8,Urgent,3,Discharged
+P101918,50,Female,Kidney Disease,28.9,149,70,60,114.3,213.8,Emergency,12,Discharged
+P101919,56,female,Hypertension,19.2,136,69,59,89.3,164.5,Emergency,1,Discharged
+P101920,46,Male,Hypertension,34.6,122,95,114,77.6,203.2,Elective,8,Discharged
+P101921,56,Female,Diabetes,24.6,142,81,96,125.5,231.7,Elective,5,Transferred
+P101922,77,Female,,,143,74,94,65.6,153.4,Emergency,7,Discharged
+P101923,49,Male,Kidney Disease,26.4,125,75,70,137.8,200.4,Elective,8,Discharged
+P101924,44,Female,Heart Disease,30.1,122,74,78,127.5,248.9,Urgent,10,Discharged
+P101925,27,Male,Hypertension,30.4,148,75,68,99.2,149.6,Emergency,14,Discharged
+P101926,43,Male,Hypertension,24.7,158,66,62,110,241.9,Emergency,8,Discharged
+P101927,27,Male,Heart Disease,32.5,115,78,71,73.9,259.5,Urgent,4,Follow-up
+P101928,31,Female,Healthy,23.2,123,77,94,136,189.6,Elective,8,Transferred
+P101929,86,Male,Hypertension,30.9,134,72,88,118,185,Urgent,8,Discharged
+P101930,24,Male,Healthy,25,137,83,66,120.4,237.3,Elective,13,Discharged
+P101931,52,Female,Asthma,28.7,119,84,74,128.1,190.9,Urgent,8,Discharged
+P101932,78,Male,Healthy,24.7,162,74,87,91.4,,Urgent,13,Discharged
+P101933,86,Male,Hypertension,27.2,136,79,71,63.4,194.2,Elective,10,Discharged
+P101934,28,Male,Asthma,,138,107,79,142.6,215.9,Elective,9,Discharged
+P101935,29,Female,Diabetes,28.2,160,106,83,134,226.1,Elective,5,Discharged
+P101936,44,Female,Hypertension,27.2,120,68,83,94.9,164.5,Emergency,4,Discharged
+P101937,57,Female,Healthy,24.3,126,70,81,125.1,187.7,Elective,2,Discharged
+P101938,87,Female,Asthma,26.7,105,68,70,152.3,235.1,Elective,8,Discharged
+P101939,32,Female,Diabetes,27.7,125,94,71,148.4,195.7,Urgent,13,Discharged
+P101940,29,Male,Healthy,23.9,101,76,64,93.9,139.9,Urgent,1,Discharged
+P101941,36,Female,Diabetes,26.4 kg/m2,141,84,59,64.4,245,Elective,14,Discharged
+P101942,80,Male,Asthma,22,136,105,77,69.8,189.9,Urgent,13,Discharged
+P101943,20,Female,Kidney Disease,38.7,123,81,88,102,239.5,Elective,7,Follow-up
+P101944,45,Female,Heart Disease,32.3,126,89,61,158.8,145,Elective,5,Discharged
+P101945,26,Female,Healthy,28.4,142,87,81,88.7,193.4,Emergency,9,Discharged
+P101946,29,Female,Asthma,32.9,108,74,87,92.9,217.4,Emergency,12,Discharged
+P101947,84,Male,Healthy,17.1,132,94,56,92.3,194.7,Urgent,1,Discharged
+P101948,18,Male,Asthma,14.2,141,71,75,95,153,Emergency,7,Discharged
+P101949,41,Male,,25,96,97,98,111.6,107.3,Emergency,1,Discharged
+P101950,83,Female,Hypertension,20.1,140,74,85,71,255.9,Emergency,10,Follow-up
+P101951,61,Male,Healthy,,98,75,56,146.7,207.4,Urgent,2,Discharged
+P101952,23,Female,Hypertension,28,126,68,86,107.4,242.3,Emergency,5,Discharged
+P101953,51,Male,Kidney Disease,31.6,107,70,69,191.3,,Emergency,11,Transferred
+P101954,87,Female,Hypertension,21.3,154,76,86,74.4,220.7,Elective,11,Discharged
+P101955,46,Female,Hypertension,29,107,52,70,162.9,185.8,Elective,4,
+P101956,56,Female,Healthy,27.1,98,78,77,156.5,216.6,Urgent,8,Transferred
+P101957,56,Female,Hypertension,28.7,130,75,72,98.8,252.4,Emergency,3,Discharged
+P101958,65,Female,Hypertension,24.4,121,90,78,,201.2,Elective,9,Discharged
+P101959,31,Male,Healthy,33.9,101,86,71,82.5,270.3,Emergency,1,Discharged
+P101960,78,Male,Diabetes,26.5,137,73,75,82.9,141,Emergency,12,Discharged
+P101961,89,Male,Diabetes,35.9,92,75,64,112,136.9,Emergency,1,Follow-up
+P101962,28,Female,Heart Disease,23,109,78,84,112.7,235.5,Emergency,9,Discharged
+P101963,76,Male,Hypertension,,118,99,80,60.7,166.9,Urgent,6,Discharged
+P101964,76,Female,Hypertension,26.7,142,71,59,185.4,275.6,Urgent,4,Discharged
+P101965,71,Female,Diabetes,25.4,151,72,90,103.7,248.8,Emergency,8,Discharged
+P101966,44,Female,Hypertension,30.2,148,67,76,114.1,258.3,Elective,2,Discharged
+P101967,51,Female,Hypertension,25.5,125,63,80,92,231.6,Emergency,9,Discharged
+P101968,78,,,13.7,84,85,87,103.5,163,Urgent,10,Discharged
+P101969,29,Female,Asthma,11.7,135,83,82,100.5,134.9,Emergency,7,Discharged
+P100000,24,Female,Healthy,21.5,130,71,64,,162.6,Emergency,5,
+P100001,73,Female,Asthma,24.3,97,75,72,102.3,195.9,Elective,4,Discharged
+P100002,65,Female,Hypertension,28.4,124,80,97,161.6,183.6,Emergency,8,Discharged
+P100003,,Female,Healthy,23.9,142,69,87,80.7,229.2,Elective,5,Follow-up
+P100004,49,Male,Diabetes,25.6,121,100,67,113.7,,Emergency,1,Discharged
+P100005,79,Female,Healthy,29.2,124,87,75,126.8,128.3,Emergency,12,Follow-up
+P100006,24,Male,Asthma,25.3,131,103,75,84.4,237.7,Urgent,2,Follow-up
+P100007,68,Female,Diabetes,28.1,126,79,72,91.7,174.8,Emergency,3,Follow-up
+P100008,32,Male,Diabetes,35,109,74,57,89.2,207,Emergency,14,Follow-up
+P100009,24,Female,Healthy,,127,102,70,157.3,162.3,Emergency,11,Discharged
+P100010,55,Male,Hypertension,32.9,146,74,95,173.3,212.1,Urgent,9,Discharged
+P100011,88,Male,Kidney Disease,29.8,109,79,73,115.7,295,Elective,2,Discharged
+P100012,70,Female,Healthy,19.7,121,90,77,103.4,202.8,Emergency,4,Discharged
+P100013,72,Male,Healthy,21.5,103,66,80,92.8,180.5,Elective,3,Discharged
+P100014,69,Female,Hypertension,22.8,145,90,105,112.1,189.2,Elective,9,Discharged
+P100015,74,Female,Healthy,22.7,126,88,78,94.4,,Elective,8,Transferred
+P100016,54,Male,Kidney Disease,26.5,113,96,91,108.9,253.1,Emergency,6,Transferred
+P100017,27,Male,Diabetes,30.1,130,92,71,125.2,209.9,Urgent,11,Discharged
+P100018,78,Female,Hypertension,33.3,106,97,75,99,158.1,Urgent,11,Discharged
+P100019,50,Female,Hypertension,88.8,109,80,78,105.9,159.4,Urgent,11,Discharged
+P100020,54,Male,Hypertension,24.8,102,71,69,900,198.6,Urgent,2,Discharged
+P100021,44,Male,Healthy,16.6,109,106,76,101.8,233.4,Emergency,9,Discharged
+P100022,31,Male,Heart Disease,27.4,152,63,89,97.9,154.3,Elective,3,Discharged
+P100023,84,Female,Asthma,27.1,115,64,68,136.4,240.3,Urgent,4,Discharged
+P100024,74,Male,Hypertension,27.9,136,88,78,55.3,194.5,Elective,14,Discharged
+P100025,64,Female,Diabetes,,113,100,87,162.4,162.7,Urgent,6,Discharged
+P100026,46,Male,Hypertension,,142,83,68,116.3,180.2,Elective,12,Discharged
+P100027,77,Female,Healthy,30.9,110,93,91,131.5,264.4,Urgent,4,Discharged
+P100028,57,Male,Asthma,22.2,129,57,79,135.2,145.2,Emergency,14,Follow-up
+P100029,49,Female,Hypertension,24.4,129,75,76,89.3,170.2,Urgent,4,Discharged
